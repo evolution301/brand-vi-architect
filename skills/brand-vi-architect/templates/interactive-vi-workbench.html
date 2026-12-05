@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN" data-preset="architect" data-font="preset">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand VI Architect — 交互式品牌 VI 2.0 选型与签字确认工作台</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A1E19'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Cpath d='M10 21L16 10L22 21' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='square'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Inter+Tight:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Jost:wght@300;400;500;600;700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       BRAND VI ARCHITECT — INTERACTIVE CLIENT SELECTION & SIGN-OFF WORKBENCH
+       3 Distinct De-identified Industry Presets (A: Factory / B: Gallery / C: Tech)
+       ========================================================================== */
+    :root {
+      /* Preset A Default: Architectural B2B Factory (KRONOS ATELIER) */
+      --bg: #FFFFFF;
+      --surface: #F6F6F3;
+      --surface-2: #ECEEE9;
+      --dark-bg: #1A1E19;
+      --dark-floor: #121511;
+      --brand: #3D473C;
+      --brand-hover: #2D352C;
+      --brand-soft: #C5CFC2;
+      --ink: #1A1D19;
+      --ink-body: #3D413C;
+      --ink-muted: #6C716A;
+      --line: rgba(26, 29, 25, 0.14);
+      --line-strong: rgba(26, 29, 25, 0.36);
+      --line-dark: rgba(255, 255, 255, 0.16);
+      --radius: 0px;
+      --radius-lg: 0px;
+      --shadow: none;
+      --font-h1: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-h2: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --weight-h1: 300;
+      --weight-h2: 300;
+      --cover-bg: #FFFFFF;
+      --cover-ink: #1A1D19;
+      --cover-muted: #3D413C;
+      --cover-line: rgba(26, 29, 25, 0.14);
+      --ok-t: #24513A; --ok-b: #EFF5F1; --ok-l: #9EC0AD;
+      --warn-t: #7A5618; --warn-b: #FAF6EC; --warn-l: #D7BF8A;
+      --err-t: #9B2C2C; --err-b: #FDF2F2; --err-l: #DFA4A4;
+      --info-t: #3D473C; --info-b: #F2F4F1; --info-l: #B8C1B6;
+      --max: 1340px;
+      --gutter: clamp(18px, 4vw, 48px);
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Preset B: Editorial Luxury Showroom (MAISON VERA) */
+    html[data-preset="editorial"] {
+      --bg: #FFFFFF;
+      --surface: #F9F9F9;
+      --surface-2: #F0EFEA;
+      --dark-bg: #111111;
+      --dark-floor: #000000;
+      --brand: #000000;
+      --brand-hover: #8B7355;
+      --brand-soft: #D6CFC5;
+      --ink: #000000;
+      --ink-body: #2E2E2E;
+      --ink-muted: #666666;
+      --line: #E8E8E8;
+      --line-strong: #111111;
+      --line-dark: rgba(255, 255, 255, 0.18);
+      --radius: 3px;
+      --radius-lg: 6px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+      --font-h1: 'Bodoni Moda', Georgia, serif;
+      --font-h2: 'Playfair Display', Georgia, serif;
+      --font-body: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+      --weight-h1: 700;
+      --weight-h2: 700;
+      --cover-bg: #0E0E0E;
+      --cover-ink: #FFFFFF;
+      --cover-muted: rgba(255, 255, 255, 0.76);
+      --cover-line: rgba(255, 255, 255, 0.16);
+      --info-t: #111111; --info-b: #F4F4F4; --info-l: #CCCCCC;
+    }
+
+    /* Preset C: Modern Precision Tech / SaaS (VERITAS OS) */
+    html[data-preset="tech"] {
+      --bg: #FFFFFF;
+      --surface: #F7F8FA;
+      --surface-2: #EBEEF3;
+      --dark-bg: #0F172A;
+      --dark-floor: #090E1A;
+      --brand: #0F766E;
+      --brand-hover: #115E59;
+      --brand-soft: #99F6E4;
+      --ink: #0F172A;
+      --ink-body: #334155;
+      --ink-muted: #64748B;
+      --line: #E2E8F0;
+      --line-strong: #94A3B8;
+      --line-dark: rgba(255, 255, 255, 0.14);
+      --radius: 6px;
+      --radius-lg: 10px;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --font-h1: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-h2: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --weight-h1: 600;
+      --weight-h2: 600;
+      --cover-bg: #F7F8FA;
+      --cover-ink: #0F172A;
+      --cover-muted: #475569;
+      --cover-line: #E2E8F0;
+      --info-t: #0F766E; --info-b: #F0FDFA; --info-l: #99F6E4;
+    }
+
+    /* Optional Manual Typography Override */
+    html[data-font="sans"] {
+      --font-h1: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-h2: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --weight-h1: 400; --weight-h2: 400;
+    }
+    html[data-font="serif"] {
+      --font-h1: 'Bodoni Moda', Georgia, serif;
+      --font-h2: 'Playfair Display', Georgia, serif;
+      --font-body: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+      --weight-h1: 700; --weight-h2: 700;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 118px; overflow-x: clip; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: var(--font-body); font-size: 15px; line-height: 1.7;
+      overflow-x: clip; -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+
+    /* Sticky Interactive Decision Console */
+    .workbench-bar {
+      position: sticky; top: 0; z-index: 950;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .workbench-bar__top {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px 18px; padding-block: 12px;
+    }
+    .wb-brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 14px; color: var(--ink); }
+    .wb-brand__badge {
+      padding: 2px 8px; border: 1px solid var(--line-strong); font-size: 11px;
+      letter-spacing: 0.08em; text-transform: uppercase; border-radius: var(--radius);
+    }
+    .wb-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .seg-group {
+      display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden;
+      background: var(--bg);
+    }
+    .seg-btn {
+      appearance: none; background: transparent; border: 0; padding: 7px 12px;
+      font-family: var(--font-body); font-size: 12px; font-weight: 500; color: var(--ink-muted);
+      cursor: pointer; white-space: nowrap;
+      transition: background-color 180ms var(--ease), color 180ms var(--ease);
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--line); }
+    .seg-btn[aria-pressed="true"] { background: var(--brand); color: #FFFFFF; }
+    .workbench-bar__nav {
+      display: flex; align-items: center; gap: 18px; overflow-x: auto; scrollbar-width: none;
+      padding-block: 8px; border-top: 1px solid var(--line); font-size: 13px;
+    }
+    .workbench-bar__nav::-webkit-scrollbar { display: none; }
+    .workbench-bar__nav a { color: var(--ink-muted); text-decoration: none; white-space: nowrap; }
+    .workbench-bar__nav a:hover { color: var(--ink); }
+
+    /* Cover */
+    .cover {
+      position: relative; overflow: hidden; background: var(--cover-bg); color: var(--cover-ink);
+      padding-block: clamp(64px, 8vw, 118px) clamp(84px, 9vw, 132px);
+      border-bottom: 1px solid var(--cover-line);
+    }
+    .cover__motif {
+      position: absolute; right: 0; bottom: 0; top: 0; width: min(280px, 26vw);
+      pointer-events: none; display: flex; align-items: flex-end; justify-content: flex-end;
+    }
+    .cover__grid {
+      position: relative; z-index: 1; display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr); gap: 40px; align-items: end;
+      padding-right: min(120px, 10vw);
+    }
+    .cover h1 {
+      margin: 0; font-family: var(--font-h1); font-weight: var(--weight-h1);
+      font-size: clamp(2.3rem, 4.5vw, 4.1rem); line-height: 1.07; letter-spacing: -0.025em;
+    }
+    .cover__desc { margin: 0 0 22px; color: var(--cover-muted); max-width: 54ch; }
+    .cover__kv {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px;
+      padding-top: 20px; border-top: 1px solid var(--cover-line);
+    }
+    .kv-k { font-size: 12px; opacity: 0.7; }
+    .kv-v { font-size: 14px; font-weight: 500; margin-top: 2px; }
+
+    /* Bands & Panels */
+    .band { padding-block: clamp(64px, 7vw, 108px); border-bottom: 1px solid var(--line); }
+    .band--surface { background: var(--surface); }
+    .band--dark { background: var(--dark-bg); color: #FFFFFF; border-bottom-color: var(--line-dark); }
+    .sec-head {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 32px;
+      margin-bottom: clamp(32px, 4vw, 52px); padding-bottom: 18px; border-bottom: 1px solid var(--line);
+    }
+    .band--dark .sec-head { border-bottom-color: var(--line-dark); }
+    .sec-head h2 {
+      margin: 0; font-family: var(--font-h2); font-weight: var(--weight-h2);
+      font-size: clamp(1.75rem, 2.8vw, 2.45rem); line-height: 1.16; letter-spacing: -0.02em;
+    }
+    .sec-head p { margin: 0; max-width: 56ch; color: var(--ink-muted); font-size: 14px; }
+    .band--dark .sec-head p { color: rgba(255, 255, 255, 0.72); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .panel {
+      background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: 24px; box-shadow: var(--shadow);
+    }
+    .band--dark .panel { background: rgba(255, 255, 255, 0.04); border-color: var(--line-dark); box-shadow: none; }
+    .panel h3 {
+      margin: 0 0 16px; font-family: var(--font-h2); font-size: 18px; font-weight: 500;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+    }
+    .panel__tag { font-family: var(--font-body); font-size: 12px; color: var(--ink-muted); font-weight: 400; }
+    .band--dark .panel__tag { color: rgba(255, 255, 255, 0.65); }
+
+    .ai-note {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--ink-muted); line-height: 1.6;
+    }
+    .band--dark .ai-note { border-top-color: var(--line-dark); color: rgba(255, 255, 255, 0.72); }
+    .ai-note strong { color: var(--ink); font-weight: 600; }
+    .band--dark .ai-note strong { color: #FFFFFF; }
+
+    /* Buttons */
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .vi-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 44px; padding: 0 22px; border-radius: var(--radius); cursor: pointer;
+      font-family: var(--font-body); font-size: 13px; font-weight: 600; text-decoration: none;
+      border: 1px solid var(--brand); background: var(--brand); color: #FFFFFF;
+      transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+    }
+    .vi-btn:hover { background: var(--brand-hover); border-color: var(--brand-hover); color: #FFFFFF; }
+    .vi-btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+    .vi-btn--outline { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+    .vi-btn--outline:hover { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+    .vi-btn--disabled { background: var(--surface-2); color: var(--ink-muted); border-color: var(--line); cursor: not-allowed; }
+
+    /* Swatches */
+    .ratio-bar {
+      display: grid; grid-template-columns: 75fr 15fr 10fr; height: 44px;
+      border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 18px; font-size: 13px;
+    }
+    .ratio-bar > div { display: flex; align-items: center; padding-inline: 14px; white-space: nowrap; overflow: hidden; }
+    .swatch-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .swatch {
+      appearance: none; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 0; text-align: left; cursor: pointer; overflow: hidden;
+      transition: border-color 180ms var(--ease);
+    }
+    .swatch:hover { border-color: var(--ink); }
+    .swatch__chip { height: 60px; border-bottom: 1px solid var(--line); }
+    .swatch__meta { padding: 10px 12px; }
+    .swatch__name { display: block; font-size: 13px; font-weight: 600; color: var(--ink); }
+    .swatch__hex { display: block; font-size: 12px; color: var(--brand); margin-top: 2px; }
+
+    /* Forms, Alerts, Empty, Skeleton */
+    .vi-field label { display: block; font-size: 12px; color: var(--ink-muted); margin-bottom: 4px; }
+    .vi-field input, .vi-field select, .vi-field textarea {
+      width: 100%; min-height: 42px; padding: 8px 10px; background: var(--surface);
+      border: 1px solid var(--line-strong); border-radius: var(--radius);
+      font-family: var(--font-body); font-size: 14px; color: var(--ink);
+    }
+    .vi-field input:focus, .vi-field select:focus, .vi-field textarea:focus { outline: none; border-color: var(--brand); background: var(--bg); }
+    .vi-select {
+      appearance: none; -webkit-appearance: none; padding-right: 32px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%231A1D19' stroke-width='1.6'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 10px center;
+    }
+    .vi-alert {
+      padding: 11px 14px; border: 1px solid; border-radius: var(--radius); font-size: 13px;
+      display: flex; justify-content: space-between; gap: 10px;
+    }
+    .vi-alert--ok { background: var(--ok-b); border-color: var(--ok-l); color: var(--ok-t); }
+    .vi-alert--warn { background: var(--warn-b); border-color: var(--warn-l); color: var(--warn-t); }
+    .vi-alert--err { background: var(--err-b); border-color: var(--err-l); color: var(--err-t); }
+    .vi-alert--info { background: var(--info-b); border-color: var(--info-l); color: var(--info-t); }
+
+    /* Accessible Tabs (modern-web-guidance + grid-area pointer-events fix) */
+    .vi-tabs__list {
+      display: flex; overflow-x: auto; gap: 24px; border-bottom: 1px solid var(--line);
+      scroll-snap-type: inline proximity; scrollbar-width: none;
+    }
+    .vi-tabs__list::-webkit-scrollbar { display: none; }
+    .vi-tabs__tab {
+      position: relative; flex: none; scroll-snap-align: start;
+      appearance: none; background: transparent; border: 0; padding: 12px 2px;
+      font-family: var(--font-body); font-size: 14px; font-weight: 500; color: var(--ink-muted); cursor: pointer;
+    }
+    .vi-tabs__tab[aria-selected="true"] { color: var(--ink); }
+    .vi-tabs__tab[aria-selected="true"]::after {
+      content: ""; position: absolute; inset: auto 0 0; border-block-end: 2px solid var(--brand);
+    }
+    .vi-tabs__stage { display: grid; }
+    .vi-tabs__panel { grid-area: 1 / 1; }
+    .vi-tabs__panel[hidden] { pointer-events: none; z-index: 0; }
+    .vi-tabs__panel:not([hidden]) { position: relative; z-index: 1; }
+    .vi-tabs__inner { padding-top: 20px; }
+
+    /* Tables */
+    .vi-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .vi-table th, .vi-table td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .vi-table th { background: var(--surface); font-weight: 600; color: var(--ink); }
+    .band--dark .vi-table th, .band--dark .vi-table td { background: transparent; border-bottom-color: var(--line-dark); color: rgba(255, 255, 255, 0.86); }
+    .band--dark .vi-table th { color: var(--brand-soft); width: 84px; }
+
+    /* Cross-Media Four Formats */
+    .format-grid { display: grid; grid-template-columns: 1.5fr 1fr 0.72fr 0.95fr; gap: 18px; align-items: end; }
+    .format-box {
+      position: relative; overflow: hidden; border: 1px solid var(--line-dark); border-radius: var(--radius);
+      background: var(--dark-floor); color: #FFFFFF; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .format-box--light { background: #FFFFFF; color: var(--ink); border-color: var(--line); }
+    .format-box--16-9 { aspect-ratio: 16 / 9; }
+    .format-box--3-4 { aspect-ratio: 3 / 4; }
+    .format-box--9-16 { aspect-ratio: 9 / 16; }
+    .format-box--a4 { aspect-ratio: 210 / 297; }
+
+    /* Native Details Accordion */
+    .vi-acc { border-top: 1px solid var(--line); }
+    .vi-acc details { border-bottom: 1px solid var(--line); }
+    .vi-acc summary {
+      list-style: none; display: flex; align-items: center; gap: 10px;
+      padding: 15px 4px; cursor: pointer; font-weight: 500; color: var(--ink);
+    }
+    .vi-acc summary::-webkit-details-marker { display: none; }
+    .vi-acc summary::before {
+      content: ""; inline-size: 13px; block-size: 13px; flex-shrink: 0; background-color: var(--brand);
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='2' d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+    .vi-acc details[open] > summary::before { rotate: 0deg; }
+    .vi-acc details::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; }
+    .vi-acc details:not([open])::details-content { block-size: 0; }
+    .vi-acc__body { padding: 0 4px 16px 24px; font-size: 14px; color: var(--ink-body); }
+    @media (prefers-reduced-motion: no-preference) {
+      .vi-acc summary::before { transition: rotate 180ms var(--ease); }
+      .vi-acc details::details-content { transition: block-size 240ms var(--ease), content-visibility 240ms allow-discrete; }
+    }
+
+    /* PPT Narrative Matrix */
+    .ppt-slide {
+      aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: var(--radius);
+      background: var(--dark-bg); color: #FFFFFF; padding: 14px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .ppt-slide--light { background: #FFFFFF; color: var(--ink); }
+
+    /* Sign-Off Builder Box */
+    .signoff-box {
+      background: var(--bg); border: 2px solid var(--brand); border-radius: var(--radius-lg); padding: 28px;
+    }
+    .check-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-block: 14px 18px; }
+    .check-item {
+      display: flex; align-items: center; gap: 8px; padding: 10px 12px;
+      border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+      font-size: 13px; cursor: pointer;
+    }
+    .prompt-out {
+      width: 100%; min-height: 120px; padding: 14px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 12.5px; line-height: 1.6; background: var(--surface); color: var(--ink);
+      border: 1px solid var(--line-strong); border-radius: var(--radius); resize: vertical;
+    }
+
+    /* Native Dialog */
+    dialog.vi-dialog {
+      width: min(560px, calc(100vw - 32px)); padding: 0; border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg); background: var(--bg); color: var(--ink);
+    }
+    dialog.vi-dialog:modal { overscroll-behavior: contain; }
+    dialog.vi-dialog::backdrop { background: rgba(0, 0, 0, 0.72); overflow: hidden; overscroll-behavior: contain; }
+
+    .vi-toast {
+      position: fixed; right: 20px; bottom: 20px; z-index: 1200;
+      background: var(--dark-bg); color: #FFFFFF; padding: 11px 16px; border-radius: var(--radius);
+      font-size: 13px; opacity: 0; transform: translateY(8px); pointer-events: none;
+      transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+    }
+    .vi-toast.is-show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1024px) {
+      .cover__grid { grid-template-columns: 1fr; padding-right: 0; }
+      .grid-3, .grid-4, .format-grid, .check-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .swatch-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .grid-2, .grid-3, .grid-4, .swatch-grid, .format-grid, .check-grid { grid-template-columns: 1fr; }
+      .ratio-bar { grid-template-columns: 1fr; height: auto; }
+      .ratio-bar > div { padding: 8px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Interactive Decision & Sign-off Console -->
+  <header class="workbench-bar">
+    <div class="wrap">
+      <div class="workbench-bar__top">
+        <div class="wb-brand">
+          <span id="wbBrandTitle">KRONOS ATELIER</span>
+          <span class="wb-brand__badge">VI 2.0 选型工作台</span>
+        </div>
+        <div class="wb-controls">
+          <div class="seg-group" role="group" aria-label="选择视觉方案">
+            <button type="button" class="seg-btn" aria-pressed="true" data-set-preset="architect">方案 A · 建筑制造</button>
+            <button type="button" class="seg-btn" aria-pressed="false" data-set-preset="editorial">方案 B · 时尚画廊</button>
+            <button type="button" class="seg-btn" aria-pressed="false" data-set-preset="tech">方案 C · 克制科技</button>
+          </div>
+          <div class="seg-group" role="group" aria-label="字体微调">
+            <button type="button" class="seg-btn" aria-pressed="true" data-set-font="preset">预设字体</button>
+            <button type="button" class="seg-btn" aria-pressed="false" data-set-font="sans">建筑无衬线</button>
+            <button type="button" class="seg-btn" aria-pressed="false" data-set-font="serif">杂志衬线</button>
+          </div>
+          <a href="#signoff" class="vi-btn" style="min-height:34px; padding:0 14px; font-size:12px;">去签字定稿 &darr;</a>
+        </div>
+      </div>
+      <nav class="workbench-bar__nav" aria-label="VI Sections">
+        <a href="#vi-01">01 标志与补偿</a>
+        <a href="#vi-02">02 色彩比例</a>
+        <a href="#vi-03">03 排印字阶</a>
+        <a href="#vi-04">04 辅助图形 5 铁律</a>
+        <a href="#vi-05">05 四画幅版式</a>
+        <a href="#c-01">06 饱和组件库</a>
+        <a href="#p-01">07 提案 PPT 句型</a>
+        <a href="#signoff">08 确认签字导出</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- DYNAMIC COVER -->
+    <section class="cover">
+      <div class="cover__motif" id="coverMotif" aria-hidden="true"></div>
+      <div class="wrap cover__grid">
+        <div>
+          <h1 id="coverH1">Blueprint precision for direct industrial manufacturing.</h1>
+        </div>
+        <div>
+          <p class="cover__desc" id="coverDesc">
+            在上方点击切换「方案 A / B / C」与字体开关，实时对比不同行业定位的配色比例、几何圆角、辅助图形与饱和组件手感。选定后滑到底部一键生成定稿指令发回给 AI，即可自动冻结为你的站点专属 Skill。
+          </p>
+          <div class="cover__kv tabular">
+            <div><div class="kv-k">当前示例品牌</div><div class="kv-v" id="kvBrand">KRONOS ATELIER（B2B 建筑制造）</div></div>
+            <div><div class="kv-k">色彩比例</div><div class="kv-v" id="kvRatio">75% 画廊白 / 15% 橄榄绿 / 10% 墨线</div></div>
+            <div><div class="kv-k">几何法则</div><div class="kv-v" id="kvGeom">0px 尖锐直角 · 零投影 · 1px 细线</div></div>
+            <div><div class="kv-k">专属辅助图形</div><div class="kv-v" id="kvMotif">正交蓝图折线格（5 线折角）</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 LOGO MATH & <48PX COMPENSATION -->
+    <section id="vi-01" class="band band--surface">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>01 · 标志数学网格与 &lt;48px 视觉补偿</h2>
+          <p>用绝对单位 <code>X</code> 锁死标志留白，并规定 <code>&lt;48px</code> 小图标（如 32px Favicon）自动切单标放大至画幅 <code>75%</code>。</p>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>标准组合比例尺 <span class="panel__tag tabular">Clearspace ≥ 0.5X</span></h3>
+            <div style="background:var(--surface); border:1px solid var(--line); padding:28px 16px; display:grid; place-items:center;">
+              <svg viewBox="0 0 460 150" width="100%" aria-label="Logo mathematical clearspace diagram">
+                <rect x="28" y="20" width="404" height="110" fill="none" stroke="var(--brand)" stroke-dasharray="4 4"/>
+                <rect x="64" y="46" width="58" height="58" fill="none" stroke="var(--ink)" stroke-width="4"/>
+                <path d="M80 90L93 60L106 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="square"/>
+                <text id="svgWordmark" x="140" y="88" font-family="var(--font-h1)" font-size="38" font-weight="600" fill="var(--ink)">KRONOS</text>
+                <line x1="28" y1="75" x2="64" y2="75" stroke="var(--brand)" stroke-width="1"/>
+                <text x="46" y="69" text-anchor="middle" font-size="10" fill="var(--brand)">0.5X</text>
+                <line x1="64" y1="120" x2="122" y2="120" stroke="var(--brand)" stroke-width="1"/>
+                <text x="93" y="132" text-anchor="middle" font-size="10" fill="var(--brand)">1.0X</text>
+              </svg>
+            </div>
+            <p class="ai-note"><strong>AI 规则：</strong>屏幕宽度低于 <code>108px</code> 自动切换为纯单标，禁止强行挤压完整中英文字标。</p>
+          </div>
+
+          <div class="panel">
+            <h3>头像与 &lt;48px 图标视觉补偿 <span class="panel__tag tabular">50% &rarr; 75%</span></h3>
+            <div class="grid-4" style="align-items:end; text-align:center; padding-block:18px;">
+              <div><div style="width:76px; height:76px; margin:0 auto 8px; background:var(--dark-bg); display:grid; place-items:center; border-radius:var(--radius);"><svg width="38" height="38" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.8"/></svg></div><div style="font-size:12px; color:var(--ink-muted);">方形 · 50%</div></div>
+              <div><div style="width:76px; height:76px; margin:0 auto 8px; background:var(--dark-bg); border-radius:50%; display:grid; place-items:center;"><svg width="38" height="38" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.8"/></svg></div><div style="font-size:12px; color:var(--ink-muted);">圆形 · 50%</div></div>
+              <div><div style="width:68px; height:68px; margin:0 auto 8px; background:var(--brand); display:grid; place-items:center; border-radius:var(--radius);"><svg width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.8"/></svg></div><div style="font-size:12px; color:var(--ink-muted);">品牌标 · 50%</div></div>
+              <div><div style="width:32px; height:32px; margin:0 auto 8px; background:var(--dark-bg); display:grid; place-items:center; border-radius:var(--radius);"><svg width="24" height="24" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="3.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="3.8"/></svg></div><div style="font-size:12px; color:var(--brand); font-weight:600;">32px · 75%</div></div>
+            </div>
+            <p class="ai-note"><strong>补偿铁律：</strong>小于 48px 的 Favicon 必须把单标占比由 50% 提升到 75%，并适度加粗线宽保证像素清晰。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 COLOR RATIO & SWATCHES -->
+    <section id="vi-02" class="band">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>02 · 色彩架构比例与一键复制色卡</h2>
+          <p>严格控制主辅色面积比（不五颜六色），点击任意色卡立即复制 Hex 色值。</p>
+        </div>
+        <div class="ratio-bar tabular" id="ratioBar">
+          <div style="background:var(--bg); color:var(--ink);">75% 主画布与次画布</div>
+          <div style="background:var(--brand); color:#FFFFFF;">15% 品牌主色</div>
+          <div style="background:var(--dark-bg); color:#FFFFFF;">10%</div>
+        </div>
+        <div class="swatch-grid" id="swatchGrid"></div>
+      </div>
+    </section>
+
+    <!-- 03 TYPOGRAPHY -->
+    <section id="vi-03" class="band band--surface">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>03 · 排印字阶与等宽对齐数字（tabular-nums）</h2>
+          <p>最多 2 套字体族 + 严格 3 档正文字号；所有价格、指标、起订量与日期强制开启 <code>tabular-nums</code>。</p>
+        </div>
+        <div class="panel">
+          <div style="padding-bottom:18px; border-bottom:1px solid var(--line); font-family:var(--font-h1); font-weight:var(--weight-h1); font-size:clamp(1.9rem,3.2vw,3rem); line-height:1.1;">Designed once, executed consistently everywhere.</div>
+          <div style="padding-block:16px; border-bottom:1px solid var(--line); font-family:var(--font-h2); font-weight:var(--weight-h2); font-size:clamp(1.35rem,2vw,1.9rem); line-height:1.2;">H2 章节标题 · 从官网到 PPT 保持同一品牌声线</div>
+          <div style="padding-block:14px; border-bottom:1px solid var(--line); color:var(--ink-body); max-width:62ch;">正文段落保持舒适的 15–16px 阅读尺度与 58–65ch 最大行宽，确保长篇产品说明、案例复盘与客户方案在桌面和手机上都具备出版物级的阅读体验。</div>
+          <div class="tabular" style="padding-top:14px; font-size:13px; color:var(--brand); font-weight:500;">Q4 METRICS &nbsp;|&nbsp; 99.2% PASS RATE &nbsp;|&nbsp; LEAD 15 DAYS &nbsp;|&nbsp; 2026-12-06</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 SUPERGRAPHIC & 5 LAWS -->
+    <section id="vi-04" class="band band--dark">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>04 · 专属辅助图形（Supergraphic）与 5 条数学铁律</h2>
+          <p>切换顶部方案 A / B / C，观察不同行业定位如何长出完全不撞车的专属辅助图形。</p>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>辅助图形结构示范 <span class="panel__tag" id="motifTag">Orthogonal 5 Lines</span></h3>
+            <div id="motifDiagram" style="min-height:200px; display:grid; place-items:center;"></div>
+          </div>
+          <div class="panel">
+            <h3>取景五条数学约束 <span class="panel__tag">AI Hard Rules</span></h3>
+            <table class="vi-table">
+              <tbody>
+                <tr><th>大小</th><td id="ruleSize">外跨度须为画幅短边的 0.85–1.3 倍，严禁缩成小装饰图标。</td></tr>
+                <tr><th>位置</th><td id="rulePos">开放端必须向画幅外沿出血，画内绝不出现完整闭合图形。</td></tr>
+                <tr><th>方向</th><td id="ruleDir">严格锁定合法角度（仅 0°/180° 或垂直），禁止任意斜切或镜像。</td></tr>
+                <tr><th>留白</th><td>与主体文字隔 ≥ 1 个页面边距，与标志隔 ≥ 0.5X。</td></tr>
+                <tr><th>数量</th><td>单一画幅（海报/单页 PPT/封面）<strong>仅允许使用 1 组</strong>，禁平铺。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 CROSS-MEDIA 4 FORMATS -->
+    <section id="vi-05" class="band band--dark" style="padding-top:0;">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>05 · 跨媒介四画幅版式统一网格</h2>
+          <p>同一套 VI 规则直接横向铺平到横屏官网/PPT、竖版社媒画册、短视频封面与 A4 方案书。</p>
+        </div>
+        <div class="format-grid">
+          <div><div class="format-box format-box--16-9"><div style="font-family:var(--font-h1); font-weight:var(--weight-h1); font-size:18px; line-height:1.15;">2026 Brand Proposal</div><div style="font-size:11px; opacity:.75;">16:9 横版 · 标志宽 = 短边 1/4</div></div></div>
+          <div><div class="format-box format-box--light format-box--3-4"><div style="font-size:10px; font-weight:600; color:var(--brand);">BRAND LOOKBOOK</div><div style="font-family:var(--font-h1); font-weight:var(--weight-h1); font-size:17px; line-height:1.15; margin-top:auto;">3:4 竖版社媒卡片</div></div></div>
+          <div><div class="format-box format-box--9-16"><div style="font-size:10px; opacity:.7;">SHORT VIDEO</div><div style="font-family:var(--font-h1); font-weight:var(--weight-h1); font-size:15px;">9:16 封面安全区</div></div></div>
+          <div><div class="format-box format-box--light format-box--a4"><div style="font-size:10px; border-bottom:1px solid var(--line); padding-bottom:6px;">SPEC SHEET · A4</div><div style="font-family:var(--font-h2); font-weight:var(--weight-h2); font-size:15px; margin-block:12px auto;">A4 产品规格书与报价单</div><div style="font-size:10px; color:var(--ink-muted);">210 × 297 mm</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 SATURATED UI COMPONENT LIBRARY -->
+    <section id="c-01" class="band band--surface">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>06 · 饱和式 UI 组件库（原子 + 状态 + 行业数据）</h2>
+          <p>所有交互控件遵循现代无障碍标准，每块底部附带 AI 可读的用法与禁用边界。</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:24px;">
+          <div class="panel">
+            <h3>按钮全态与原生模态弹窗 <span class="panel__tag">Native &lt;dialog&gt;</span></h3>
+            <div class="btn-row" style="margin-bottom:16px;">
+              <button type="button" class="vi-btn" command="show-modal" commandfor="wbModal" data-open-dialog="wbModal">打开原生弹窗演示</button>
+              <button type="button" class="vi-btn vi-btn--outline" data-toast="已触发次级操作反馈。">次级线框按钮</button>
+              <button type="button" class="vi-btn vi-btn--disabled" disabled>禁用状态</button>
+            </div>
+            <div style="display:grid; gap:8px;">
+              <div class="vi-alert vi-alert--ok"><span>提交成功：您的定制需求与附件已进入排期。</span><strong>PASS</strong></div>
+              <div class="vi-alert vi-alert--warn"><span>提醒：旺季定制色卡打样需额外预留 5 个工作日。</span><strong>WARN</strong></div>
+              <div class="vi-alert vi-alert--err"><span>校验失败：请填写有效企业邮箱或上传小于 10MB 的图纸。</span><strong>ERR</strong></div>
+            </div>
+            <p class="ai-note"><strong>禁用规则：</strong>单个内容区块最多放 <code>1 个实心主按钮</code>；语义提示色仅用于系统反馈，严禁作营销装饰。</p>
+          </div>
+
+          <div class="panel">
+            <h3>表单输入、单箭头 Select 与单色数据图 <span class="panel__tag">Monochrome Viz</span></h3>
+            <div class="grid-2" style="gap:12px; margin-bottom:16px;">
+              <div class="vi-field"><label for="wb-name">联系人 / 公司</label><input id="wb-name" type="text" placeholder="Alex Chen · Studio" /></div>
+              <div class="vi-field"><label for="wb-sel">核心合作场景</label><select id="wb-sel" class="vi-select"><option>新建官网 + VI 定稿</option><option>旧站规范重构</option><option>品牌提案 PPT 模板</option></select></div>
+            </div>
+            <div class="tabular" style="display:grid; gap:10px; font-size:13px;">
+              <div><div style="display:flex; justify-content:space-between;"><span>视觉一致性达标率</span><strong>98%</strong></div><div style="height:8px; background:var(--surface-2); border-radius:var(--radius); margin-top:4px;"><div style="width:98%; height:100%; background:var(--brand); border-radius:var(--radius);"></div></div></div>
+              <div><div style="display:flex; justify-content:space-between;"><span>页面复用组件覆盖率</span><strong>86%</strong></div><div style="height:8px; background:var(--surface-2); border-radius:var(--radius); margin-top:4px;"><div style="width:86%; height:100%; background:var(--ink-muted); border-radius:var(--radius);"></div></div></div>
+            </div>
+            <p class="ai-note"><strong>图表规则：</strong>数据可视化严格克制在品牌同色阶 + 灰阶，杜绝廉价五彩渐变。</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Accessible Tabs -->
+          <div class="panel">
+            <h3>无障碍分段 Tabs 切换 <span class="panel__tag">hidden="until-found"</span></h3>
+            <div data-wb-tabs>
+              <div class="vi-tabs__list" focusgroup="tablist nomemory" role="tablist" aria-label="Component tabs demo">
+                <button type="button" role="tab" id="t-spec" aria-selected="true" focusgroupstart class="vi-tabs__tab">规格参数表</button>
+                <button type="button" role="tab" id="t-empty" aria-selected="false" class="vi-tabs__tab">空状态与骨架屏</button>
+              </div>
+              <div class="vi-tabs__stage">
+                <div role="tabpanel" aria-labelledby="t-spec" tabindex="0" class="vi-tabs__panel">
+                  <div class="vi-tabs__inner">
+                    <table class="vi-table tabular">
+                      <thead><tr><th>模块</th><th>交付产物</th><th>状态</th></tr></thead>
+                      <tbody>
+                        <tr><td>VI 规范</td><td>BRAND_VI_SYSTEM.md</td><td>SSOT 锁定</td></tr>
+                        <tr><td>生产变量</td><td>tokens.css + 组件样例</td><td>可直接上线</td></tr>
+                        <tr><td>AI 技能</td><td>&lt;brand&gt;-vi-ui Skill</td><td>自动触发</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div role="tabpanel" aria-labelledby="t-empty" hidden="until-found" class="vi-tabs__panel">
+                  <div class="vi-tabs__inner">
+                    <div style="border:1px dashed var(--line-strong); padding:20px; text-align:center; border-radius:var(--radius); background:var(--surface);">
+                      <strong style="display:block; margin-bottom:6px;">暂无符合筛选条件的记录</strong>
+                      <p style="margin:0 0 12px; font-size:13px; color:var(--ink-muted);">请尝试放宽筛选条件，或一键恢复全部默认展示。</p>
+                      <button type="button" class="vi-btn vi-btn--outline" style="min-height:36px; padding:0 16px;" data-toast="空状态按钮可正常点击！">重置筛选</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="ai-note"><strong>防坑铁律：</strong>共享 <code>grid-area: 1/1</code> 的隐藏面板必配 <code>pointer-events: none</code>，防止拦截当前可见面板点击。</p>
+          </div>
+
+          <!-- Native Accordion -->
+          <div class="panel">
+            <h3>原生 &lt;details&gt; FAQ 手风琴 <span class="panel__tag">::details-content</span></h3>
+            <div class="vi-acc">
+              <details open>
+                <summary>为什么做网站或改旧站前必须先定 VI 和组件库？</summary>
+                <div class="vi-acc__body">如果不先定唯一规范，AI 每次写新页面都会重新发挥，很快变成“首页一套色、产品页一套字体、博客又一套圆角”。先花 20 分钟用本工作台签字定稿，后续所有页面都能一轮直出、风格零漂移。</div>
+              </details>
+              <details>
+                <summary>我可以把方案 A 的配色和方案 B 的衬线字体混搭吗？</summary>
+                <div class="vi-acc__body">可以！用顶部「字体微调」按钮实时预览混搭效果，或者在下方签字备注框写清你的定制要求，AI 会按你的最终选择冻结生成专属 Skill。</div>
+              </details>
+              <details>
+                <summary>定稿后如何保证团队和所有 AI 工具都遵守？</summary>
+                <div class="vi-acc__body">Stage 3 会自动把定稿打包成项目专属 Skill，并同步写入项目根目录的 <code>AGENTS.md</code> / <code>CLAUDE.md</code>，以后任何人用 AI 改站都会自动遵守。</div>
+              </details>
+            </div>
+            <p class="ai-note"><strong>无障碍红线：</strong>严禁在 <code>&lt;summary&gt;</code> 内嵌套 <code>&lt;h3&gt;</code> 标题标签。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 PPT NARRATIVE MATRIX -->
+    <section id="p-01" class="band">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>07 · 按表达句型拆分的品牌 PPT / 画册版式矩阵</h2>
+          <p>按演讲与客户沟通的信息结构拆分 8 类高频页面，彻底告别杂乱拼凑的商务演示。</p>
+        </div>
+        <div class="grid-4">
+          <div><div class="ppt-slide"><span style="font-size:10px; opacity:.7;">01 COVER</span><strong style="font-family:var(--font-h1); font-size:17px;">品牌年度/客户提案封面</strong></div></div>
+          <div><div class="ppt-slide ppt-slide--light"><span style="font-size:10px; color:var(--brand);">02 STATEMENT</span><strong style="font-family:var(--font-h2); font-size:15px;">一句核心价值主张</strong></div></div>
+          <div><div class="ppt-slide"><span style="font-size:10px; opacity:.7;">03 NUMBER</span><strong class="tabular" style="font-family:var(--font-h1); font-size:28px;">99.2%</strong></div></div>
+          <div><div class="ppt-slide ppt-slide--light"><span style="font-size:10px; color:var(--brand);">04 CONTRAST</span><span style="font-size:12px;">传统做法 vs 我们的标准</span></div></div>
+          <div><div class="ppt-slide ppt-slide--light"><span style="font-size:10px; color:var(--brand);">05 SPEC</span><span style="font-size:12px;">左图右表规格解剖页</span></div></div>
+          <div><div class="ppt-slide"><span style="font-size:10px; opacity:.7;">06 FLOW</span><span class="tabular" style="font-size:11px;">01 &rarr; 02 &rarr; 03 &rarr; 04</span></div></div>
+          <div><div class="ppt-slide ppt-slide--light"><span style="font-size:10px; color:var(--brand);">07 CASE</span><span style="font-size:12px;">真实客户落地案例</span></div></div>
+          <div><div class="ppt-slide"><span style="font-size:10px; opacity:.7;">08 CTA</span><strong style="font-family:var(--font-h1); font-size:15px;">预约参观 / 获取报价</strong></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 SIGN-OFF & EXPORT PROMPT -->
+    <section id="signoff" class="band band--surface">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>08 · 确认签字并一键复制定稿指令发给 AI</h2>
+          <p>勾选你本次站点需要的业务模块与补充偏好，点击复制后直接粘贴回 AI 对话框，即可进入 Stage 3 自动冻结定稿。</p>
+        </div>
+
+        <div class="signoff-box">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:center;">
+            <strong style="font-size:16px;">请选择你的站点高频业务组件（可多选）：</strong>
+            <span class="tabular" style="font-size:13px; color:var(--brand);" id="signoffSummary">当前选定：方案 A · 建筑制造 / 预设字体</span>
+          </div>
+
+          <div class="check-grid" id="modChecks">
+            <label class="check-item"><input type="checkbox" value="产品规格参数台账" checked /> 产品规格参数台账</label>
+            <label class="check-item"><input type="checkbox" value="材质/SKU色卡选择器" checked /> 材质 / SKU 色卡选择器</label>
+            <label class="check-item"><input type="checkbox" value="真实案例Lookbook与灯箱" /> 真实案例 Lookbook 与灯箱</label>
+            <label class="check-item"><input type="checkbox" value="多附件图纸询盘弹窗" checked /> 多附件图纸询盘弹窗</label>
+            <label class="check-item"><input type="checkbox" value="品牌单色数据可视化" /> 品牌单色数据可视化</label>
+            <label class="check-item"><input type="checkbox" value="多语言与阿拉伯语RTL适配" /> 多语言与 RTL 镜像适配</label>
+          </div>
+
+          <div class="vi-field" style="margin-bottom:14px;">
+            <label for="customNote">补充微调意见（可选，如：保留我的品牌色 #1E3A5F / 禁用金色 / 需附带 16:9 提案 PPT）</label>
+            <input id="customNote" type="text" placeholder="例如：主色改用我们品牌色 #1E3A5F，严禁出现大圆角，需要同步产出 A4 规格书规范。" />
+          </div>
+
+          <label for="promptOutput" style="display:block; font-size:12px; color:var(--ink-muted); margin-bottom:6px;">生成的签字定稿指令（自动实时同步）：</label>
+          <textarea id="promptOutput" class="prompt-out" readonly></textarea>
+
+          <div class="btn-row" style="margin-top:14px;">
+            <button type="button" class="vi-btn" id="copySignoffBtn">一键复制定稿指令发给 AI</button>
+            <span style="font-size:13px; color:var(--ink-muted);">粘贴发回对话框后，AI 将生成 BRAND_VI_SYSTEM.md、tokens.css、专属 Skill 并同步写入 AGENTS.md。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="background:var(--dark-floor); color:rgba(255,255,255,0.72); padding-block:32px; font-size:13px;">
+    <div class="wrap" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px;">
+      <span>Brand VI Architect · Open-Source Interactive VI 2.0 &amp; Component Workbench</span>
+      <span>GitHub: evolution301/brand-vi-architect · MIT License</span>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog -->
+  <dialog id="wbModal" class="vi-dialog" closedby="any" aria-labelledby="wbModalTitle">
+    <div style="display:flex; justify-content:space-between; align-items:center; padding:18px 24px; border-bottom:1px solid var(--line);">
+      <h1 id="wbModalTitle" style="margin:0; font-family:var(--font-h2); font-size:20px;">原生 &lt;dialog&gt; 弹窗组件示范</h1>
+      <form method="dialog"><button type="submit" value="cancel" aria-label="关闭弹窗" class="vi-btn vi-btn--outline" style="min-height:34px; padding:0 12px;">&times;</button></form>
+    </div>
+    <div style="padding:22px 24px;">
+      <p style="margin:0 0 16px; font-size:14px; color:var(--ink-body);">本弹窗采用现代浏览器原生 <code>&lt;dialog closedby="any"&gt;</code> 实现：支持点击遮罩或按 Esc 关闭、自动焦点管理与防止背景穿透滚动。</p>
+      <form method="dialog" style="display:flex; justify-content:flex-end; gap:10px;">
+        <button type="submit" value="cancel" class="vi-btn vi-btn--outline">关闭</button>
+        <button type="submit" value="ok" class="vi-btn">确认体验</button>
+      </form>
+    </div>
+  </dialog>
+
+  <div id="wbToast" class="vi-toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const presets = {
+        architect: {
+          label: '方案 A · 建筑制造',
+          brand: 'KRONOS ATELIER',
+          kvBrand: 'KRONOS ATELIER（B2B 建筑制造）',
+          kvRatio: '75% 画廊白 / 15% 橄榄绿 / 10% 墨线',
+          kvGeom: '0px 尖锐直角 · 零投影 · 1px 细线',
+          kvMotif: '正交蓝图折线格（5 线折角）',
+          wordmark: 'KRONOS',
+          h1: 'Blueprint precision for direct industrial manufacturing.',
+          motifTag: 'Orthogonal 5 Lines',
+          ruleSize: '折线外跨度须为画幅短边的 0.85–1.3 倍，严禁缩成小装饰角标。',
+          rulePos: '开放线端向画幅外沿出血，画幅内绝不出现完整闭合方框。',
+          ruleDir: '严格正交，仅允许 0° 或 180° 对角翻转，禁任意斜转与镜像。',
+          swatches: [
+            { n: 'Gallery White', h: '#FFFFFF' },
+            { n: 'Limestone', h: '#F6F6F3' },
+            { n: 'Brand Olive', h: '#3D473C' },
+            { n: 'Olive Deep', h: '#2D352C' },
+            { n: 'Basalt Ink', h: '#1A1E19' }
+          ],
+          coverSvg: '<svg viewBox="0 0 260 220" width="260" fill="none"><path d="M260 24H46V220" stroke="#3D473C" stroke-opacity=".28"/><path d="M260 60H82V220" stroke="#3D473C" stroke-opacity=".46"/><path d="M260 96H118V220" stroke="#3D473C" stroke-opacity=".68"/><path d="M260 132H154V220" stroke="#3D473C" stroke-width="2.2"/><rect x="149" y="127" width="10" height="10" fill="#3D473C"/></svg>',
+          diagramSvg: '<svg viewBox="0 0 380 180" width="100%" fill="none"><rect x="16" y="16" width="348" height="148" fill="#121511" stroke="rgba(255,255,255,0.16)"/><path d="M364 46H170V164" stroke="#FFF" stroke-opacity=".25"/><path d="M364 70H194V164" stroke="#FFF" stroke-opacity=".45"/><path d="M364 94H218V164" stroke="#FFF" stroke-opacity=".7"/><path d="M364 118H242V164" stroke="#C5CFC2" stroke-width="2.4"/><rect x="237" y="113" width="10" height="10" fill="#C5CFC2"/></svg>'
+        },
+        editorial: {
+          label: '方案 B · 时尚画廊',
+          brand: 'MAISON VERA',
+          kvBrand: 'MAISON VERA（高端时尚展厅）',
+          kvRatio: '80% 纯白轻灰 / 18% 曜石黑 / 2% 暖灰褐',
+          kvGeom: '3px 锐角 · 轻质感阴影 · 无低对比金色',
+          kvMotif: '展厅光影柱廊（1px + 1:2:4 竖条）',
+          wordmark: 'MAISON VERA',
+          h1: 'Curated gallery living in stark monochrome.',
+          motifTag: 'Gallery Monolith 1:2:4',
+          ruleSize: '竖条高度须贯通画幅短边的 1.0–1.4 倍，至少一端出血。',
+          rulePos: '只贴合画幅最左或最右单侧边缘，绝不居中割裂视觉。',
+          ruleDir: '严格 0° 垂直站立，粗细由内向外 1:2:4 递增，禁横放斜切。',
+          swatches: [
+            { n: 'Pure White', h: '#FFFFFF' },
+            { n: 'Gallery Soft', h: '#F9F9F9' },
+            { n: 'Brand Black', h: '#000000' },
+            { n: 'Obsidian', h: '#111111' },
+            { n: 'Warm Taupe', h: '#8B7355' }
+          ],
+          coverSvg: '<svg viewBox="0 0 200 320" width="200" height="100%" preserveAspectRatio="none"><line x1="20" y1="0" x2="20" y2="320" stroke="rgba(255,255,255,0.28)"/><rect x="44" y="0" width="16" height="320" fill="rgba(255,255,255,0.1)"/><rect x="76" y="0" width="32" height="320" fill="rgba(255,255,255,0.18)"/><rect x="124" y="0" width="64" height="320" fill="rgba(255,255,255,0.28)"/></svg>',
+          diagramSvg: '<svg viewBox="0 0 380 180" width="100%"><rect x="16" y="16" width="348" height="148" fill="#000" stroke="rgba(255,255,255,0.2)"/><line x1="250" y1="16" x2="250" y2="164" stroke="rgba(255,255,255,0.35)"/><rect x="268" y="16" width="12" height="148" fill="rgba(255,255,255,0.16)"/><rect x="292" y="16" width="24" height="148" fill="rgba(255,255,255,0.28)"/><rect x="328" y="16" width="36" height="148" fill="rgba(255,255,255,0.44)"/></svg>'
+        },
+        tech: {
+          label: '方案 C · 克制科技',
+          brand: 'VERITAS OS',
+          kvBrand: 'VERITAS OS（现代 SaaS 与企业中台）',
+          kvRatio: '82% 冷白灰 / 12% 深石墨 / 6% 深松青',
+          kvGeom: '6px 精准小圆角 · 1px 清晰边框 · 高信息效率',
+          kvMotif: '渐进弧环（7 道由实入虚弧线）',
+          wordmark: 'VERITAS',
+          h1: 'Clarity at scale for modern software teams.',
+          motifTag: 'Progressive Arc (45°)',
+          ruleSize: '外弧半径须为画幅短边的 1.0–1.5 倍，只取局部弧段经过。',
+          rulePos: '圆心必须落在画幅之外，画内绝不出现完整圆环。',
+          ruleDir: '切口锁定 45°，仅允许整体旋转 180°，禁止任意角度或镜像。',
+          swatches: [
+            { n: 'Pure White', h: '#FFFFFF' },
+            { n: 'Cloud Slate', h: '#F7F8FA' },
+            { n: 'Deep Teal', h: '#0F766E' },
+            { n: 'Slate 900', h: '#0F172A' },
+            { n: 'Mint Soft', h: '#99F6E4' }
+          ],
+          coverSvg: '<svg viewBox="0 0 240 220" width="240" fill="none"><circle cx="240" cy="220" r="190" stroke="#0F766E" stroke-opacity=".22" stroke-width="1"/><circle cx="240" cy="220" r="165" stroke="#0F766E" stroke-opacity=".35" stroke-width="1.3"/><circle cx="240" cy="220" r="140" stroke="#0F766E" stroke-opacity=".55" stroke-width="1.7"/><circle cx="240" cy="220" r="115" stroke="#0F766E" stroke-opacity=".85" stroke-width="2.4"/></svg>',
+          diagramSvg: '<svg viewBox="0 0 380 180" width="100%" fill="none"><rect x="16" y="16" width="348" height="148" fill="#090E1A" stroke="rgba(255,255,255,0.16)"/><clipPath id="cpArc"><rect x="16" y="16" width="348" height="148"/></clipPath><g clip-path="url(#cpArc)"><circle cx="364" cy="164" r="136" stroke="#99F6E4" stroke-opacity=".24" stroke-width="1"/><circle cx="364" cy="164" r="116" stroke="#99F6E4" stroke-opacity=".42" stroke-width="1.5"/><circle cx="364" cy="164" r="96" stroke="#99F6E4" stroke-opacity=".68" stroke-width="2"/><circle cx="364" cy="164" r="76" stroke="#99F6E4" stroke-width="3"/></g></svg>'
+        }
+      };
+
+      const fontLabels = { preset: '预设推荐字体', sans: '建筑无衬线（Inter Tight + Inter）', serif: '杂志高对比衬线（Bodoni + Playfair + Jost）' };
+      let currentPreset = 'architect';
+      let currentFont = 'preset';
+
+      const toast = document.getElementById('wbToast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('is-show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-show'), 2200);
+      }
+
+      function renderSwatches(list) {
+        const wrap = document.getElementById('swatchGrid');
+        wrap.innerHTML = list.map(s =>
+          '<button type="button" class="swatch" data-copy="' + s.h + '">' +
+          '<div class="swatch__chip" style="background:' + s.h + ';"></div>' +
+          '<div class="swatch__meta"><span class="swatch__name">' + s.n + '</span><span class="swatch__hex tabular">' + s.h + '</span></div>' +
+          '</button>'
+        ).join('');
+        wrap.querySelectorAll('[data-copy]').forEach(b => {
+          b.addEventListener('click', () => {
+            const hex = b.getAttribute('data-copy');
+            if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
+            showToast('已复制色值 ' + hex);
+          });
+        });
+      }
+
+      function updateSignoffPrompt() {
+        const p = presets[currentPreset];
+        const mods = Array.from(document.querySelectorAll('#modChecks input:checked')).map(i => i.value);
+        const note = document.getElementById('customNote').value.trim();
+        document.getElementById('signoffSummary').textContent = '当前选定：' + p.label + ' / ' + fontLabels[currentFont];
+        const lines = [
+          '我已在 Brand VI Architect 交互工作台完成预览与签字确认，请立即进入 Stage 3 定稿冻结：',
+          '- 选定视觉方向：' + p.label + '（参考：' + p.kvRatio + '；' + p.kvGeom + '）',
+          '- 选定字体声线：' + fontLabels[currentFont],
+          '- 专属辅助图形方向：' + p.kvMotif + '（严格附带 5 条数学取景约束）',
+          '- 必须纳入饱和组件库的模块：' + (mods.length ? mods.join('、') : '标准基础原子组件')
+        ];
+        if (note) lines.push('- 我的个性化微调要求：' + note);
+        lines.push('请归档旧冲突设计文档，生成最终版 vi-system/BRAND_VI_SYSTEM.md、vi-system/tokens.css、定稿版 vi-system/index.html、站点专属 SKILL.md，并同步写入本项目 AGENTS.md / CLAUDE.md。');
+        document.getElementById('promptOutput').value = lines.join('\n');
+      }
+
+      function applyPreset(key) {
+        currentPreset = key;
+        document.documentElement.setAttribute('data-preset', key);
+        const p = presets[key];
+        document.getElementById('wbBrandTitle').textContent = p.brand;
+        document.getElementById('coverH1').textContent = p.h1;
+        document.getElementById('kvBrand').textContent = p.kvBrand;
+        document.getElementById('kvRatio').textContent = p.kvRatio;
+        document.getElementById('kvGeom').textContent = p.kvGeom;
+        document.getElementById('kvMotif').textContent = p.kvMotif;
+        document.getElementById('svgWordmark').textContent = p.wordmark;
+        document.getElementById('motifTag').textContent = p.motifTag;
+        document.getElementById('ruleSize').textContent = p.ruleSize;
+        document.getElementById('rulePos').textContent = p.rulePos;
+        document.getElementById('ruleDir').textContent = p.ruleDir;
+        document.getElementById('coverMotif').innerHTML = p.coverSvg;
+        document.getElementById('motifDiagram').innerHTML = p.diagramSvg;
+        renderSwatches(p.swatches);
+        document.querySelectorAll('[data-set-preset]').forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-set-preset') === key)));
+        updateSignoffPrompt();
+      }
+
+      document.querySelectorAll('[data-set-preset]').forEach(b => {
+        b.addEventListener('click', () => applyPreset(b.getAttribute('data-set-preset')));
+      });
+
+      document.querySelectorAll('[data-set-font]').forEach(b => {
+        b.addEventListener('click', () => {
+          currentFont = b.getAttribute('data-set-font');
+          document.documentElement.setAttribute('data-font', currentFont);
+          document.querySelectorAll('[data-set-font]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+          updateSignoffPrompt();
+        });
+      });
+
+      document.querySelectorAll('#modChecks input').forEach(i => i.addEventListener('change', updateSignoffPrompt));
+      document.getElementById('customNote').addEventListener('input', updateSignoffPrompt);
+
+      document.getElementById('copySignoffBtn').addEventListener('click', () => {
+        const txt = document.getElementById('promptOutput').value;
+        if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+        showToast('定稿签字指令已复制！直接粘贴发给 AI 即可冻结。');
+      });
+
+      document.querySelectorAll('[data-toast]').forEach(b => {
+        b.addEventListener('click', () => showToast(b.getAttribute('data-toast')));
+      });
+
+      // Accessible Tabs
+      document.querySelectorAll('[data-wb-tabs]').forEach(root => {
+        const tabs = Array.from(root.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(root.querySelectorAll('[role="tabpanel"]'));
+        function activate(idx) {
+          tabs.forEach((t, i) => {
+            const on = i === idx;
+            t.setAttribute('aria-selected', String(on));
+            t.toggleAttribute('focusgroupstart', on);
+          });
+          panels.forEach((p, i) => {
+            if (i === idx) { p.removeAttribute('hidden'); p.setAttribute('tabindex', '0'); }
+            else { p.setAttribute('hidden', 'until-found'); p.removeAttribute('tabindex'); }
+          });
+        }
+        tabs.forEach((t, i) => {
+          t.addEventListener('click', () => activate(i));
+          t.addEventListener('keydown', e => {
+            if (e.key === 'ArrowRight') { e.preventDefault(); const n = (i + 1) % tabs.length; tabs[n].focus(); activate(n); }
+            if (e.key === 'ArrowLeft') { e.preventDefault(); const n = (i - 1 + tabs.length) % tabs.length; tabs[n].focus(); activate(n); }
+          });
+        });
+        panels.forEach((p, i) => p.addEventListener('beforematch', () => activate(i)));
+      });
+
+      // Native Dialog fallback
+      const dlg = document.getElementById('wbModal');
+      if (dlg) {
+        if (!('commandForElement' in HTMLButtonElement.prototype)) {
+          document.querySelectorAll('[data-open-dialog]').forEach(b => {
+            b.addEventListener('click', () => { if (!dlg.open) dlg.showModal(); });
+          });
+        }
+        if (!('closedBy' in HTMLDialogElement.prototype)) {
+          let downOut = false;
+          const out = (e) => {
+            const r = dlg.getBoundingClientRect();
+            return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+          };
+          dlg.addEventListener('pointerdown', e => { downOut = out(e); });
+          dlg.addEventListener('pointerup', e => { if (downOut && out(e)) dlg.close(); });
+        }
+        dlg.addEventListener('close', () => {
+          if (dlg.returnValue === 'ok') showToast('原生弹窗确认成功！');
+          dlg.returnValue = '';
+        });
+      }
+
+      applyPreset('architect');
+    })();
+  </script>
+</body>
+</html>
