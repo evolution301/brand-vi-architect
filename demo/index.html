@@ -3,37 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brand VI Architect — 品牌视觉识别与界面组件选型工作台（60 套方案）</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181A'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3Cpath d='M10 21L16 10L22 21' fill='none' stroke='%23FFFFFF' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <title>Brand VI Architect — 品牌视觉识别与界面设计系统选型工作台（v5.0）</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141413'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23FAF8F4' stroke-width='2.4'/%3E%3Cpath d='M10 21L16 10L22 21' fill='none' stroke='%23FAF8F4' stroke-width='2.4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&family=Inter+Tight:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Jost:wght@300;400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     /* ==========================================================================
-       BRAND VI ARCHITECT v4.0 — 11 MODULES × 5-6 DISTINCT VARIANTS (60 OPTIONS)
+       BRAND VI ARCHITECT v5.0 — STORYBOOK SIDEBAR + VIEWPORT SIM + 60 OPTIONS
        ========================================================================== */
     :root {
-      /* Palette V1: Architectural Mineral */
       --bg: #FFFFFF; --surface: #F6F6F3; --surface-2: #EAECE7;
       --dark: #1A1E19; --floor: #121511;
       --brand: #3D473C; --brand-hover: #2B332A; --brand-soft: #C5CFC2;
       --ink: #1A1D19; --ink-body: #3E423D; --ink-muted: #6C716A;
-      --line: rgba(26, 29, 25, 0.14); --line-strong: rgba(26, 29, 25, 0.36); --line-dark: rgba(255, 255, 255, 0.16);
+      --line: rgba(26,29,25,0.14); --line-strong: rgba(26,29,25,0.34); --line-dark: rgba(255,255,255,0.16);
       --ok-t: #1F5135; --ok-b: #EFF6F1; --ok-l: #A3CBB3;
+      --warn-t: #7A5416; --warn-b: #FAF6EC; --warn-l: #D8BE88;
       --err-t: #9B2C2C; --err-b: #FDF2F2; --err-l: #E0A3A3;
-      /* Font V1 */
+      --info-t: #1F3B5C; --info-b: #F2F6FA; --info-l: #C2D3E6;
       --font-h1: 'Inter Tight', -apple-system, sans-serif;
       --font-h2: 'Inter Tight', -apple-system, sans-serif;
       --font-body: 'Inter', -apple-system, sans-serif;
       --w-h1: 300; --w-h2: 400;
-      /* Button / Geometry V1 */
       --btn-r: 0px; --card-r: 0px; --shadow: none;
       --btn-bg: var(--brand); --btn-fg: #FFFFFF; --btn-bd: var(--brand); --btn-sh: none;
-      --max: 1360px; --gutter: clamp(18px, 4vw, 48px); --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --sidebar-w: 276px; --topbar-h: 60px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     /* 6 Palettes */
-    html[data-palette="p2"] { --bg:#FFFFFF; --surface:#F9F9F9; --surface-2:#EFEFEF; --dark:#111111; --floor:#000000; --brand:#000000; --brand-hover:#8B7355; --brand-soft:#D6CFC5; --ink:#000000; --ink-body:#303030; --ink-muted:#666666; --line:#E6E6E6; --line-strong:#111111; }
+    html[data-palette="p2"] { --bg:#FFFFFF; --surface:#FAF8F4; --surface-2:#F2EFE9; --dark:#141413; --floor:#0E0E0D; --brand:#141413; --brand-hover:#8B7355; --brand-soft:#CFC3B3; --ink:#141413; --ink-body:#2E2D2A; --ink-muted:#6B665E; --line:#E6E1D8; --line-strong:#D3CCC0; }
     html[data-palette="p3"] { --bg:#FFFFFF; --surface:#F7F8FA; --surface-2:#E8ECF2; --dark:#0F172A; --floor:#090E1A; --brand:#0F766E; --brand-hover:#115E59; --brand-soft:#99F6E4; --ink:#0F172A; --ink-body:#334155; --ink-muted:#64748B; --line:#E2E8F0; --line-strong:#94A3B8; }
     html[data-palette="p4"] { --bg:#FDFCFB; --surface:#F4F0EA; --surface-2:#E9E2D8; --dark:#231F1D; --floor:#171412; --brand:#9C523B; --brand-hover:#7D3F2C; --brand-soft:#E8C7BB; --ink:#231F1D; --ink-body:#4A423E; --ink-muted:#786F6A; --line:#E3DBD1; --line-strong:#9E9286; }
     html[data-palette="p5"] { --bg:#FFFFFF; --surface:#F4F6F9; --surface-2:#E5EAF1; --dark:#112238; --floor:#0A1524; --brand:#1E3A5F; --brand-hover:#152A47; --brand-soft:#BFD2E8; --ink:#112238; --ink-body:#34475E; --ink-muted:#64748B; --line:#DCE3EC; --line-strong:#7D91AA; }
@@ -53,37 +52,98 @@
     html[data-btn="b5"] { --btn-r:2px; --card-r:2px; --shadow:4px 4px 0 var(--ink); --btn-sh:3px 3px 0 var(--ink); }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 108px; overflow-x: clip; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.68; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.68; overflow-x: clip; -webkit-font-smoothing: antialiased; }
     svg { display: block; max-width: 100%; }
     .tabular { font-variant-numeric: tabular-nums; }
-    .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); border: 0; }
 
-    /* Sticky Bar */
-    .top-bar { position: sticky; top: 0; z-index: 950; background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-    .top-bar__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 11px; }
-    .top-bar__nav { display: flex; align-items: center; gap: 14px; overflow-x: auto; scrollbar-width: none; padding-block: 8px; border-top: 1px solid var(--line); font-size: 12.5px; }
-    .top-bar__nav::-webkit-scrollbar { display: none; }
-    .top-bar__nav a { color: var(--ink-muted); text-decoration: none; white-space: nowrap; }
-    .top-bar__nav a:hover { color: var(--brand); }
+    /* ==================== STORYBOOK SIDEBAR + WORKSPACE SHELL ==================== */
+    .ds-shell { display: grid; grid-template-columns: var(--sidebar-w) minmax(0, 1fr); min-height: 100vh; }
 
-    /* Editorial Opening */
-    .intro { background: var(--surface); border-bottom: 1px solid var(--line); padding-block: clamp(44px, 5.5vw, 72px); }
-    .intro h1 { margin: 0 0 14px; font-family: var(--font-h1); font-weight: var(--w-h1); font-size: clamp(1.95rem, 3.5vw, 3.1rem); line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; }
-    .intro p { margin: 0; max-width: 64ch; color: var(--ink-body); font-size: 15px; line-height: 1.75; text-wrap: pretty; }
+    .ds-side {
+      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+      background: var(--bg); border-right: 1px solid var(--line);
+      display: flex; flex-direction: column; z-index: 60;
+      scrollbar-width: thin;
+    }
+    .ds-side__head { padding: 18px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+    .ds-side__brand { font-family: var(--font-h1); font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; }
+    .ds-side__sub { display: block; font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand); margin-top: 2px; }
+    .ds-side__close { display: none; width: 32px; height: 32px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 18px; cursor: pointer; }
 
-    /* Module Bands & Per-Module 5-6 Variant Pickers */
-    .mod { padding-block: clamp(50px, 5.8vw, 82px); border-bottom: 1px solid var(--line); }
-    .mod--alt { background: var(--surface); }
-    .mod-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 24px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
-    .mod-head h2 { margin: 0 0 4px; font-family: var(--font-h2); font-weight: var(--w-h2); font-size: clamp(1.45rem, 2.3vw, 2rem); line-height: 1.18; }
-    .mod-head p { margin: 0; font-size: 13.5px; color: var(--ink-muted); max-width: 56ch; }
+    .ds-nav { padding: 14px 12px 24px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
+    .ds-nav__group { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-muted); padding: 0 10px 5px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+    .ds-nav__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+    .ds-nav__btn {
+      width: 100%; appearance: none; background: transparent; border: 0; border-left: 2px solid transparent;
+      padding: 8px 10px; text-align: left; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-family: var(--font-body); font-size: 13px; font-weight: 500; color: var(--ink-muted);
+      transition: background-color 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
+    }
+    .ds-nav__btn:hover { background: var(--surface); color: var(--ink); }
+    .ds-nav__btn[aria-current="page"] { background: var(--surface); color: var(--ink); font-weight: 600; border-left-color: var(--brand); }
+    .ds-nav__num { font-size: 11px; opacity: 0.65; margin-right: 5px; }
+    .ds-nav__tag { font-size: 10px; font-weight: 600; padding: 1px 6px; border: 1px solid var(--line); background: var(--bg); color: var(--brand); border-radius: var(--btn-r); flex-shrink: 0; }
+    .ds-side__foot { padding: 14px 18px; border-top: 1px solid var(--line); background: var(--surface); font-size: 11.5px; color: var(--ink-muted); }
 
-    .vp { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-strong); border-radius: var(--btn-r); overflow: hidden; background: var(--bg); max-width: 100%; }
+    /* Right Workspace + Topbar + True Viewport Simulator */
+    .ds-main { min-width: 0; display: flex; flex-direction: column; }
+    .ds-topbar {
+      position: sticky; top: 0; z-index: 50; height: var(--topbar-h);
+      background: rgba(255,255,255,0.94); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line); padding: 0 clamp(16px, 3vw, 32px);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .ds-menu-btn { display: none; width: 36px; height: 36px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); cursor: pointer; align-items: center; justify-content: center; }
+    .ds-crumb { font-size: 13px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ds-crumb span { color: var(--ink-muted); font-weight: 400; margin-right: 8px; }
+    .ds-tools { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .ds-seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--btn-r); overflow: hidden; background: var(--bg); }
+    .ds-seg button {
+      appearance: none; background: transparent; border: 0; padding: 6px 10px;
+      font-family: var(--font-body); font-size: 11.5px; font-weight: 600; color: var(--ink-muted); cursor: pointer; white-space: nowrap;
+    }
+    .ds-seg button + button { border-left: 1px solid var(--line); }
+    .ds-seg button[aria-pressed="true"] { background: var(--brand); color: #FFFFFF; }
+
+    .ds-canvas {
+      padding: clamp(24px, 3.2vw, 42px) clamp(16px, 3.2vw, 42px) 64px;
+      max-width: 1220px; width: 100%; margin-inline: auto;
+      transition: max-width 320ms var(--ease);
+    }
+    .ds-vp-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 8px 14px; margin-bottom: 18px; background: var(--dark); color: #FFFFFF;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .ds-canvas.vp-tablet { max-width: 768px; margin-block: 18px 44px; padding: 20px 18px 48px; background: var(--surface); border: 1px solid var(--line-strong); box-shadow: 0 20px 50px rgba(0,0,0,0.12); }
+    .ds-canvas.vp-mobile { max-width: 390px; margin-block: 18px 44px; padding: 14px 12px 44px; background: var(--surface); border: 2px solid var(--ink); box-shadow: 0 20px 50px rgba(0,0,0,0.16); }
+    .ds-canvas.vp-tablet .ds-vp-banner, .ds-canvas.vp-mobile .ds-vp-banner { display: flex; }
+
+    /* True Responsive Collapse inside Simulated Tablet / Mobile Canvas */
+    .ds-canvas.vp-tablet .split-3, .ds-canvas.vp-tablet .split-2 { grid-template-columns: 1fr !important; }
+    .ds-canvas.vp-tablet .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    .ds-canvas.vp-mobile .grid-2, .ds-canvas.vp-mobile .grid-3, .ds-canvas.vp-mobile .grid-4,
+    .ds-canvas.vp-mobile .split-2, .ds-canvas.vp-mobile .split-3 { grid-template-columns: 1fr !important; }
+    .ds-canvas.vp-mobile .p-head h1 { font-size: 24px !important; }
+    .ds-canvas.vp-mobile .hide-mob { display: none !important; }
+
+    /* Panels */
+    .ds-panel { display: none; }
+    .ds-panel.is-active { display: block; }
+    .p-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 28px; padding-bottom: 20px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .p-kicker { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand); margin-bottom: 6px; }
+    .p-head h1 { margin: 0; font-family: var(--font-h1); font-weight: var(--w-h1); font-size: clamp(1.7rem, 3vw, 2.55rem); line-height: 1.14; letter-spacing: -0.02em; text-wrap: balance; }
+    .p-head p { margin: 0; max-width: 56ch; font-size: 14px; color: var(--ink-muted); }
+
+    /* Variant Picker */
+    .vp { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-strong); border-radius: var(--btn-r); overflow: hidden; background: var(--bg); margin-bottom: 20px; }
     .vp button {
-      appearance: none; background: transparent; border: 0; padding: 7px 12px;
-      font-family: var(--font-body); font-size: 12px; font-weight: 500; color: var(--ink-muted); cursor: pointer;
-      border-right: 1px solid var(--line); border-bottom: 1px solid transparent;
+      appearance: none; background: transparent; border: 0; padding: 8px 13px;
+      font-family: var(--font-body); font-size: 12.5px; font-weight: 500; color: var(--ink-muted); cursor: pointer;
+      border-right: 1px solid var(--line);
       transition: background-color 160ms var(--ease), color 160ms var(--ease);
     }
     .vp button:last-child { border-right: 0; }
@@ -91,13 +151,13 @@
     .vp button:hover:not([aria-pressed="true"]) { color: var(--ink); background: var(--surface); }
     .v-pane[hidden] { display: none; }
 
-    /* Layout Helpers */
-    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    /* Primitives */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
     .card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--card-r); padding: 22px; box-shadow: var(--shadow); }
     .stage-frame { border: 1px solid var(--line-strong); border-radius: var(--card-r); overflow: hidden; background: var(--bg); box-shadow: var(--shadow); }
-    .stage-chrome { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 14px; background: var(--surface-2); border-bottom: 1px solid var(--line); font-size: 12px; color: var(--ink-muted); }
+    .stage-chrome { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; background: var(--surface-2); border-bottom: 1px solid var(--line); font-size: 12px; color: var(--ink-muted); }
     .dots { display: flex; gap: 5px; }
     .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line-strong); display: block; }
 
@@ -108,15 +168,14 @@
       min-height: 42px; padding: 0 20px; border-radius: var(--btn-r); cursor: pointer;
       font-family: var(--font-body); font-size: 13px; font-weight: 600; text-decoration: none;
       border: 1px solid var(--btn-bd); background: var(--btn-bg); color: var(--btn-fg); box-shadow: var(--btn-sh);
-      transition: background-color 160ms var(--ease), border-color 160ms var(--ease), color 160ms var(--ease), transform 140ms var(--ease);
+      transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
     }
     .btn:hover { background: var(--brand-hover); border-color: var(--brand-hover); color: #FFFFFF; }
     .btn--sm { min-height: 34px; padding: 0 13px; font-size: 12px; }
-    .btn--lg { min-height: 50px; padding: 0 28px; font-size: 14px; }
+    .btn--lg { min-height: 50px; padding: 0 26px; font-size: 14px; }
     .btn--outline { background: transparent; color: var(--ink); border-color: var(--line-strong); box-shadow: none; }
     .btn--outline:hover { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
     .btn--ghost { background: var(--surface); color: var(--ink); border-color: transparent; box-shadow: none; }
-    .btn--ghost:hover { background: var(--surface-2); border-color: var(--line); color: var(--ink); }
     .btn--inv { background: #FFFFFF; color: #111111; border-color: #FFFFFF; box-shadow: none; }
     .btn--inv:hover { background: var(--brand-soft); border-color: var(--brand-soft); color: #111111; }
     .btn--inv-out { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,0.45); box-shadow: none; }
@@ -126,31 +185,37 @@
     .btn-link { color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; border-bottom: 1px solid var(--line-strong); padding-bottom: 2px; }
     .btn-link:hover { color: var(--brand); border-bottom-color: var(--brand); }
 
-    /* Form Controls */
+    /* Motion Lab Bar */
+    .motion-track { height: 34px; background: var(--surface); border: 1px solid var(--line); position: relative; overflow: hidden; margin-top: 8px; }
+    .motion-dot { position: absolute; left: 6px; top: 5px; width: 22px; height: 22px; background: var(--brand); border-radius: var(--btn-r); }
+    .motion-dot.is-lux { transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .motion-dot.is-bounce { transition: transform 680ms cubic-bezier(0.34, 1.56, 0.64, 1); background: var(--err-t); }
+    .motion-dot.is-go { transform: translateX(calc(100% * 8)); }
+
+    /* Forms, Tables, Alerts, Floating Chat */
     .fld { display: flex; flex-direction: column; gap: 4px; }
     .fld label { font-size: 12px; font-weight: 500; color: var(--ink); }
-    .fld input, .fld select, .fld textarea {
-      width: 100%; min-height: 42px; padding: 8px 11px; background: var(--surface);
-      border: 1px solid var(--line-strong); border-radius: var(--btn-r);
-      font-family: var(--font-body); font-size: 13.5px; color: var(--ink);
-    }
+    .fld input, .fld select, .fld textarea { width: 100%; min-height: 42px; padding: 8px 11px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--btn-r); font-family: var(--font-body); font-size: 13.5px; color: var(--ink); }
     .fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--brand); background: var(--bg); }
     .fld-ul input, .fld-ul select, .fld-ul textarea { background: transparent; border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; padding-inline: 2px; }
-    .fld-ul input:focus, .fld-ul select:focus, .fld-ul textarea:focus { border-bottom-color: var(--brand); background: transparent; }
-
-    /* Table & Alerts */
     .tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
     .tbl th, .tbl td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); }
     .tbl th { background: var(--surface); font-weight: 600; }
     .al { padding: 10px 14px; border: 1px solid; border-radius: var(--card-r); font-size: 13px; display: flex; justify-content: space-between; gap: 10px; }
     .al--ok { background: var(--ok-b); border-color: var(--ok-l); color: var(--ok-t); }
+    .al--warn { background: var(--warn-b); border-color: var(--warn-l); color: var(--warn-t); }
+    .al--err { background: var(--err-b); border-color: var(--err-l); color: var(--err-t); }
+    .al--info { background: var(--info-b); border-color: var(--info-l); color: var(--info-t); }
+
+    /* Bottom Prev/Next Pager */
+    .ds-pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); }
 
     /* Sign-off */
-    .signoff { background: var(--bg); border: 2px solid var(--brand); border-radius: var(--card-r); padding: 26px; }
+    .signoff { background: var(--bg); border: 2px solid var(--brand); border-radius: var(--card-r); padding: 24px; }
     .summary-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px 16px; }
     .s-chip { padding: 5px 10px; border: 1px solid var(--line); background: var(--surface); border-radius: var(--btn-r); font-size: 12px; color: var(--ink-body); }
     .s-chip strong { color: var(--brand); }
-    .prompt-out { width: 100%; min-height: 155px; padding: 14px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; line-height: 1.6; background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--card-r); resize: vertical; }
+    .prompt-out { width: 100%; min-height: 160px; padding: 14px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.6; background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--card-r); resize: vertical; }
 
     dialog.wb-dlg { width: min(520px, calc(100vw - 32px)); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--card-r); background: var(--bg); color: var(--ink); }
     dialog.wb-dlg:modal { overscroll-behavior: contain; }
@@ -159,506 +224,442 @@
     .toast { position: fixed; right: 20px; bottom: 20px; z-index: 1200; background: var(--dark); color: #FFFFFF; padding: 10px 16px; border-radius: var(--btn-r); font-size: 13px; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity 180ms var(--ease), transform 180ms var(--ease); }
     .toast.is-show { opacity: 1; transform: translateY(0); }
 
-    @media (max-width: 960px) {
-      .grid-2, .grid-3, .grid-4, .split-3, .split-2 { grid-template-columns: 1fr !important; }
+    @media (max-width: 1040px) {
+      .ds-shell { grid-template-columns: 1fr; }
+      .ds-side { position: fixed; left: -100%; top: 0; width: min(300px, 86vw); transition: left 260ms var(--ease); box-shadow: 0 20px 50px rgba(0,0,0,0.22); }
+      .ds-side.is-open { left: 0; }
+      .ds-side__close, .ds-menu-btn { display: inline-flex; }
+      .grid-2, .grid-3, .grid-4, .split-2, .split-3 { grid-template-columns: 1fr !important; }
     }
   </style>
 </head>
 <body>
-
-  <header class="top-bar">
-    <div class="wrap">
-      <div class="top-bar__row">
-        <div style="display:flex; align-items:center; gap:12px;">
-          <strong style="font-size:14.5px; letter-spacing:0.01em;">Brand VI Architect</strong>
-          <span style="font-size:12.5px; color:var(--ink-muted); border-left:1px solid var(--line); padding-left:12px;">品牌视觉识别与界面组件选型工作台 · 60 套结构方案</span>
-        </div>
-        <a href="#sec-signoff" class="btn btn--sm">确认方案并导出 &darr;</a>
+  <div class="ds-shell">
+    <!-- FIXED LEFT STORYBOOK SIDEBAR -->
+    <aside class="ds-side" id="dsSidebar" aria-label="Brand VI Architect Directory">
+      <div class="ds-side__head">
+        <a class="ds-side__brand" href="#top" data-goto="p-palette">
+          Brand VI Architect
+          <span class="ds-side__sub">v5.0 · 13 Panels · 60 Options</span>
+        </a>
+        <button type="button" class="ds-side__close" id="sideCloseBtn" aria-label="Close menu">&times;</button>
       </div>
-      <nav class="top-bar__nav" aria-label="选型目录">
-        <a href="#m-palette">01 色彩</a>
-        <a href="#m-font">02 排印</a>
-        <a href="#m-motif">03 辅助图形</a>
-        <a href="#m-buttons">04 按钮与几何</a>
-        <a href="#m-header">05 导航栏</a>
-        <a href="#m-hero">06 首屏构图</a>
-        <a href="#m-form">07 表单体系</a>
-        <a href="#m-footer">08 页脚</a>
-        <a href="#m-post">09 文章详情</a>
-        <a href="#m-404">10 404 页面</a>
-        <a href="#m-ty">11 确认页</a>
-        <a href="#sec-signoff">12 定稿导出</a>
+
+      <nav class="ds-nav" aria-label="Design system panels">
+        <div>
+          <div class="ds-nav__group">I · Brand Foundation</div>
+          <ul class="ds-nav__list">
+            <li><button type="button" class="ds-nav__btn" data-panel="p-palette" aria-current="page"><span><span class="ds-nav__num">01</span>色彩体系 (6)</span><span class="ds-nav__tag" data-badge="palette">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-font"><span><span class="ds-nav__num">02</span>排印与字阶 (6)</span><span class="ds-nav__tag" data-badge="font">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-motif"><span><span class="ds-nav__num">03</span>辅助图形与补偿 (5)</span><span class="ds-nav__tag" data-badge="motif">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-buttons"><span><span class="ds-nav__num">04</span>栅格·动效·按钮 (5)</span><span class="ds-nav__tag" data-badge="btn">V1</span></button></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ds-nav__group">II · Forms &amp; Global Chrome</div>
+          <ul class="ds-nav__list">
+            <li><button type="button" class="ds-nav__btn" data-panel="p-header"><span><span class="ds-nav__num">05</span>全局导航栏 Header (6)</span><span class="ds-nav__tag" data-badge="header">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-hero"><span><span class="ds-nav__num">06</span>首屏构图 Hero (6)</span><span class="ds-nav__tag" data-badge="hero">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-form"><span><span class="ds-nav__num">07</span>表单与校验体系 (6)</span><span class="ds-nav__tag" data-badge="form">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-feedback"><span><span class="ds-nav__num">08</span>系统反馈·弹窗·客服</span><span class="ds-nav__tag">STD</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-footer"><span><span class="ds-nav__num">09</span>全局页脚 Footer (5)</span><span class="ds-nav__tag" data-badge="footer">V1</span></button></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ds-nav__group">III · Full-Page Templates</div>
+          <ul class="ds-nav__list">
+            <li><button type="button" class="ds-nav__btn" data-panel="p-post"><span><span class="ds-nav__num">10</span>文章 Post + GEO (5)</span><span class="ds-nav__tag" data-badge="post">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-404"><span><span class="ds-nav__num">11</span>404 错误恢复页 (5)</span><span class="ds-nav__tag" data-badge="p404">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-ty"><span><span class="ds-nav__num">12</span>提交确认页 Thank You (5)</span><span class="ds-nav__tag" data-badge="ty">V1</span></button></li>
+          </ul>
+        </div>
+        <div>
+          <div class="ds-nav__group">IV · Review &amp; Sign-Off</div>
+          <ul class="ds-nav__list">
+            <li><button type="button" class="ds-nav__btn" data-panel="p-signoff"><span><span class="ds-nav__num">13</span>定稿总览与规范导出</span><span class="ds-nav__tag">GO</span></button></li>
+          </ul>
+        </div>
       </nav>
-    </div>
-  </header>
 
-  <section class="intro">
-    <div class="wrap">
-      <h1>为您的品牌，定义每一处视觉与交互标准。</h1>
-      <p>以下 11 个核心视觉与页面模块，均提供 5 至 6 套结构各异的专业方案。请在浏览器中逐项审阅、自由组合，并于页面底部一键导出定稿规范，供团队与 AI 在全站开发中严格执行。</p>
-    </div>
-  </section>
+      <div class="ds-side__foot">
+        <strong>Brand VI Architect v5.0</strong><br />
+        逐项选定 · 实时模拟 768/390/RTL · 一键导出定稿规范
+      </div>
+    </aside>
 
-  <main>
-    <!-- 01 PALETTE (6 OPTIONS) -->
-    <section id="m-palette" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>01 · 色彩体系</h2>
-            <p>提供 6 套高对比度品牌色板，选定后全页组件同步呈现。点击色卡可复制色值。</p>
+    <!-- RIGHT IMMERSIVE WORKSPACE -->
+    <div class="ds-main" id="top">
+      <header class="ds-topbar">
+        <div style="display:flex; align-items:center; gap:10px; min-width:0;">
+          <button type="button" class="ds-menu-btn" id="sideOpenBtn" aria-label="Open directory">&#9776;</button>
+          <div class="ds-crumb"><span id="activeChap">I · Brand Foundation</span><strong id="activeTitle">01 · 色彩体系</strong></div>
+        </div>
+        <div class="ds-tools">
+          <div class="ds-seg" role="group" aria-label="Viewport simulator">
+            <button type="button" data-vp="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" data-vp="tablet" aria-pressed="false">768px</button>
+            <button type="button" data-vp="mobile" aria-pressed="false">390px</button>
+          </div>
+          <div class="ds-seg" role="group" aria-label="Text direction">
+            <button type="button" data-dir="ltr" aria-pressed="true">LTR</button>
+            <button type="button" data-dir="rtl" aria-pressed="false">AR RTL</button>
+          </div>
+          <button type="button" class="btn btn--sm hide-mob" data-goto="p-signoff">定稿导出</button>
+        </div>
+      </header>
+
+      <main class="ds-canvas" id="dsCanvas">
+        <div class="ds-vp-banner">
+          <span id="vpLabel">MOBILE PREVIEW · 390PX</span>
+          <button type="button" id="vpExitBtn" style="background:transparent; border:1px solid rgba(255,255,255,0.45); color:#FFF; padding:3px 10px; font-size:10.5px; cursor:pointer;">退出模拟</button>
+        </div>
+
+        <!-- 01 PALETTE (6) -->
+        <section class="ds-panel is-active" id="p-palette" data-chap="I · Brand Foundation" data-title="01 · 色彩体系">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter I · Color System</span><h1>为您的品牌，定义每一处视觉与交互标准。</h1></div>
+            <p>提供 6 套高对比度色板，选定后全部 13 个面板即时同步呈现；点击任意色卡即可复制色值。</p>
           </div>
           <div class="vp" role="group" aria-label="选择色彩体系">
-            <button type="button" aria-pressed="true" data-pick="palette" data-val="p1" data-label="V1 建筑矿物绿(75/15/10)">V1 建筑矿物</button>
-            <button type="button" aria-pressed="false" data-pick="palette" data-val="p2" data-label="V2 杂志纯黑白+暖灰褐(80/18/2)">V2 杂志黑白</button>
-            <button type="button" aria-pressed="false" data-pick="palette" data-val="p3" data-label="V3 现代科技松青(82/12/6)">V3 现代科技</button>
-            <button type="button" aria-pressed="false" data-pick="palette" data-val="p4" data-label="V4 温润砂岩赤陶(78/14/8)">V4 砂岩赤陶</button>
-            <button type="button" aria-pressed="false" data-pick="palette" data-val="p5" data-label="V5 学院深海蓝(80/14/6)">V5 深海学院</button>
-            <button type="button" aria-pressed="false" data-pick="palette" data-val="p6" data-label="V6 典雅勃艮第酒红(80/14/6)">V6 典雅酒红</button>
+            <button type="button" aria-pressed="true" data-pick="palette" data-val="p1" data-short="V1" data-label="V1 建筑矿物绿(75/15/10)">V1 建筑矿物</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p2" data-short="V2" data-label="V2 温润静奢黑白+暖灰褐(80/18/2)">V2 温润静奢</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p3" data-short="V3" data-label="V3 现代科技松青(82/12/6)">V3 现代科技</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p4" data-short="V4" data-label="V4 砂岩赤陶工艺(78/14/8)">V4 砂岩赤陶</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p5" data-short="V5" data-label="V5 学院深海蓝(80/14/6)">V5 深海学院</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p6" data-short="V6" data-label="V6 典雅勃艮第酒红(80/14/6)">V6 典雅酒红</button>
           </div>
-        </div>
-        <div class="grid-4" id="paletteCards"></div>
-      </div>
-    </section>
+          <div class="grid-4" id="paletteCards" style="margin-bottom:20px;"></div>
+          <div class="card">
+            <strong style="display:block; margin-bottom:8px;">色彩比例与无障碍红线</strong>
+            <div style="display:grid; grid-template-columns:78fr 15fr 7fr; height:40px; border:1px solid var(--line); border-radius:var(--btn-r); overflow:hidden; font-size:12px;" class="tabular">
+              <div style="background:var(--bg); display:flex; align-items:center; padding-inline:12px;">75–82% 主画布与次画布</div>
+              <div style="background:var(--brand); color:#FFF; display:flex; align-items:center; padding-inline:10px;">12–18% 主色</div>
+              <div style="background:var(--dark); color:#FFF; display:flex; align-items:center; justify-content:center;">墨</div>
+            </div>
+          </div>
+        </section>
 
-    <!-- 02 TYPOGRAPHY (6 OPTIONS) -->
-    <section id="m-font" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>02 · 排印与字阶</h2>
-            <p>提供 6 套跨媒介双字体声线，统一启用 <code>tabular-nums</code> 等宽数字对齐。</p>
+        <!-- 02 TYPOGRAPHY (6) -->
+        <section class="ds-panel" id="p-font" data-chap="I · Brand Foundation" data-title="02 · 排印与字阶">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter I · Typography</span><h1>排印声线与等宽数字对齐</h1></div>
+            <p>提供 6 套跨媒介双字体方案，全站严格限定 3 档正文字阶并启用 <code>tabular-nums</code>。</p>
           </div>
           <div class="vp" role="group" aria-label="选择排印声线">
-            <button type="button" aria-pressed="true" data-pick="font" data-val="f1" data-label="V1 轻字重建筑无衬线(Inter Tight+Inter)">V1 建筑细无衬线</button>
-            <button type="button" aria-pressed="false" data-pick="font" data-val="f2" data-label="V2 高对比时尚衬线(Bodoni+Playfair+Jost)">V2 时尚高对比衬线</button>
-            <button type="button" aria-pressed="false" data-pick="font" data-val="f3" data-label="V3 现代几何无衬线(Plus Jakarta+Inter)">V3 现代几何无衬线</button>
-            <button type="button" aria-pressed="false" data-pick="font" data-val="f4" data-label="V4 温润人文衬线(Cormorant+DM Sans)">V4 温润人文衬线</button>
-            <button type="button" aria-pressed="false" data-pick="font" data-val="f5" data-label="V5 报刊编辑衬线(Newsreader+Inter)">V5 报刊编辑体</button>
-            <button type="button" aria-pressed="false" data-pick="font" data-val="f6" data-label="V6 工业现代宽体(Space Grotesk+Inter)">V6 工业宽体无衬线</button>
+            <button type="button" aria-pressed="true" data-pick="font" data-val="f1" data-short="V1" data-label="V1 轻字重建筑无衬线(Inter Tight+Inter)">V1 建筑细无衬线</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f2" data-short="V2" data-label="V2 高对比时尚衬线(Bodoni+Playfair+Jost)">V2 时尚高对比衬线</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f3" data-short="V3" data-label="V3 现代几何无衬线(Plus Jakarta+Inter)">V3 现代几何无衬线</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f4" data-short="V4" data-label="V4 温润人文衬线(Cormorant+DM Sans)">V4 温润人文衬线</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f5" data-short="V5" data-label="V5 报刊编辑体(Newsreader+Inter)">V5 报刊编辑体</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f6" data-short="V6" data-label="V6 工业宽体无衬线(Space Grotesk+Inter)">V6 工业宽体无衬线</button>
           </div>
-        </div>
-        <div class="card">
-          <div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,3rem); line-height:1.1; padding-bottom:14px; border-bottom:1px solid var(--line);">Build a brand people recognize in half a second.</div>
-          <div style="font-family:var(--font-h2); font-weight:var(--w-h2); font-size:22px; padding-block:12px; border-bottom:1px solid var(--line);">H2 章节标题 · 全站跨页统一的视觉声线</div>
-          <div style="padding-top:12px; color:var(--ink-body); max-width:64ch;">正文保持 15–16px 舒适阅读尺度与 65ch 最大行宽，关键数据与价格 <span class="tabular" style="color:var(--brand); font-weight:600;">$1,480.00 · 99.4% · 2026-12-06</span> 保持等宽对齐。</div>
-        </div>
-      </div>
-    </section>
+          <div class="card">
+            <div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.9rem,3.4vw,3.1rem); line-height:1.1; padding-bottom:16px; border-bottom:1px solid var(--line);">Build a brand people recognize in half a second.</div>
+            <div style="font-family:var(--font-h2); font-weight:var(--w-h2); font-size:22px; padding-block:14px; border-bottom:1px solid var(--line);">H2 章节标题 · 跨页与多语种统一的视觉声线</div>
+            <div style="padding-block:14px; color:var(--ink-body); max-width:64ch; border-bottom:1px solid var(--line);">正文保持 15–16px 舒适阅读尺度与 65ch 最大行宽，数字 <span class="tabular" style="color:var(--brand); font-weight:600;">$1,480.00 · 99.4% · 2026-12-06</span> 严格对齐。</div>
+            <div style="padding-top:14px; font-size:13.5px; color:var(--ink-muted);">多语种混排校验：English Editorial · 简体中文排印 · <span dir="rtl">العربية من اليمين إلى اليسار</span></div>
+          </div>
+        </section>
 
-    <!-- 03 SUPERGRAPHIC (5 OPTIONS) -->
-    <section id="m-motif" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>03 · 辅助图形与标志补偿</h2>
-            <p>提供 5 套原创几何辅助图形，均遵循尺度、出血、角度、留白与单幅唯一五项取景约束，并内置 <code>&lt;48px</code> 图标 75% 补偿。</p>
+        <!-- 03 SUPERGRAPHIC (5) -->
+        <section class="ds-panel" id="p-motif" data-chap="I · Brand Foundation" data-title="03 · 辅助图形与标志补偿">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter I · Supergraphic &amp; Logo Math</span><h1>辅助图形与小尺寸视觉补偿</h1></div>
+            <p>提供 5 套原创几何辅助图形，遵循五项取景硬约束并锁定 <code>&lt;48px</code> 图标 75% 补偿。</p>
           </div>
           <div class="vp" role="group" aria-label="选择辅助图形">
-            <button type="button" aria-pressed="true" data-pick="motif" data-val="m1" data-label="V1 正交蓝图折线格(5线折角)">V1 正交折线格</button>
-            <button type="button" aria-pressed="false" data-pick="motif" data-val="m2" data-label="V2 垂直光影柱廊(1:2:4单侧出血)">V2 垂直光影柱廊</button>
-            <button type="button" aria-pressed="false" data-pick="motif" data-val="m3" data-label="V3 由实入虚渐进弧环(45°切口)">V3 渐进弧环</button>
-            <button type="button" aria-pressed="false" data-pick="motif" data-val="m4" data-label="V4 瑞士坐标十字阵(结构标尺)">V4 瑞士坐标阵</button>
-            <button type="button" aria-pressed="false" data-pick="motif" data-val="m5" data-label="V5 器物大曲率轮廓双弧">V5 器物轮廓双弧</button>
+            <button type="button" aria-pressed="true" data-pick="motif" data-val="m1" data-short="V1" data-label="V1 正交蓝图折线格(5线折角)">V1 正交折线格</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m2" data-short="V2" data-label="V2 垂直光影柱廊(1:2:4单侧出血)">V2 垂直光影柱廊</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m3" data-short="V3" data-label="V3 由实入虚渐进弧环(45°切口)">V3 渐进弧环</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m4" data-short="V4" data-label="V4 瑞士坐标十字阵">V4 瑞士坐标阵</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m5" data-short="V5" data-label="V5 器物大曲率轮廓双弧">V5 器物轮廓双弧</button>
           </div>
-        </div>
-        <div class="grid-2">
-          <div class="card" style="background:var(--dark); color:#FFFFFF; border-color:var(--line-dark);">
-            <div class="v-pane" data-group="motif" data-id="m1">
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:10px;">V1 · 正交蓝图折线格</div>
-              <svg viewBox="0 0 400 170" width="100%" fill="none"><rect x="8" y="8" width="384" height="154" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><path d="M392 36H170V162" stroke="#FFF" stroke-opacity=".28"/><path d="M392 64H198V162" stroke="#FFF" stroke-opacity=".48"/><path d="M392 92H226V162" stroke="#FFF" stroke-opacity=".72"/><path d="M392 120H254V162" stroke="var(--brand-soft)" stroke-width="2.4"/><rect x="249" y="115" width="10" height="10" fill="var(--brand-soft)"/></svg>
+          <div class="grid-2">
+            <div class="card" style="background:var(--dark); color:#FFF; border-color:var(--line-dark);">
+              <div class="v-pane" data-group="motif" data-id="m1"><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><path d="M392 38H170V172" stroke="#FFF" stroke-opacity=".28"/><path d="M392 68H200V172" stroke="#FFF" stroke-opacity=".48"/><path d="M392 98H230V172" stroke="#FFF" stroke-opacity=".72"/><path d="M392 128H260V172" stroke="var(--brand-soft)" stroke-width="2.4"/><rect x="255" y="123" width="10" height="10" fill="var(--brand-soft)"/></svg></div>
+              <div class="v-pane" data-group="motif" data-id="m2" hidden><svg viewBox="0 0 400 180" width="100%"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><line x1="270" y1="8" x2="270" y2="172" stroke="rgba(255,255,255,0.35)"/><rect x="288" y="8" width="12" height="164" fill="rgba(255,255,255,0.16)"/><rect x="312" y="8" width="24" height="164" fill="rgba(255,255,255,0.28)"/><rect x="348" y="8" width="44" height="164" fill="rgba(255,255,255,0.44)"/></svg></div>
+              <div class="v-pane" data-group="motif" data-id="m3" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><clipPath id="cp3"><rect x="8" y="8" width="384" height="164"/></clipPath><g clip-path="url(#cp3)"><circle cx="392" cy="172" r="146" stroke="var(--brand-soft)" stroke-opacity=".24" stroke-width="1"/><circle cx="392" cy="172" r="122" stroke="var(--brand-soft)" stroke-opacity=".46" stroke-width="1.5"/><circle cx="392" cy="172" r="98" stroke="var(--brand-soft)" stroke-opacity=".72" stroke-width="2.2"/><circle cx="392" cy="172" r="74" stroke="var(--brand-soft)" stroke-width="3"/></g></svg></div>
+              <div class="v-pane" data-group="motif" data-id="m4" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><g stroke="var(--brand-soft)" stroke-width="1.2"><path d="M250 40v12M244 46h12M300 40v12M294 46h12M350 40v12M344 46h12" stroke-opacity=".35"/><path d="M250 90v12M244 96h12M300 90v12M294 96h12M350 90v12M344 96h12" stroke-opacity=".68"/><path d="M250 140v12M244 146h12M300 140v12M294 146h12M350 140v12M344 146h12"/></g><line x1="220" y1="8" x2="220" y2="172" stroke="rgba(255,255,255,0.2)"/></svg></div>
+              <div class="v-pane" data-group="motif" data-id="m5" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><clipPath id="cp5"><rect x="8" y="8" width="384" height="164"/></clipPath><g clip-path="url(#cp5)"><path d="M180 180 C 200 40, 310 18, 410 34" stroke="var(--brand-soft)" stroke-width="2.2"/><path d="M214 180 C 232 68, 326 48, 410 62" stroke="#FFF" stroke-opacity=".36" stroke-width="1"/></g></svg></div>
             </div>
-            <div class="v-pane" data-group="motif" data-id="m2" hidden>
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:10px;">V2 · 垂直光影柱廊（1:2:4）</div>
-              <svg viewBox="0 0 400 170" width="100%"><rect x="8" y="8" width="384" height="154" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><line x1="270" y1="8" x2="270" y2="162" stroke="rgba(255,255,255,0.35)"/><rect x="288" y="8" width="12" height="154" fill="rgba(255,255,255,0.16)"/><rect x="312" y="8" width="24" height="154" fill="rgba(255,255,255,0.28)"/><rect x="348" y="8" width="44" height="154" fill="rgba(255,255,255,0.44)"/></svg>
+            <div class="card">
+              <strong style="display:block; margin-bottom:10px;">Logo 净空与 &lt;48px 视觉补偿（50% &rarr; 75%）</strong>
+              <div style="display:flex; gap:18px; align-items:end; padding-block:12px;">
+                <div style="text-align:center;"><div style="width:68px; height:68px; background:var(--dark); border-radius:var(--card-r); display:grid; place-items:center;"><svg width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.5"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.6"/></svg></div><span style="font-size:11px; color:var(--ink-muted);">常规 50%</span></div>
+                <div style="text-align:center;"><div style="width:32px; height:32px; background:var(--dark); border-radius:var(--btn-r); display:grid; place-items:center; margin-inline:auto;"><svg width="24" height="24" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="3.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="3.8"/></svg></div><span style="font-size:11px; color:var(--brand); font-weight:600;">32px 75%</span></div>
+                <p style="margin:0; font-size:13px; color:var(--ink-body); flex:1;">标准组合净空 ≥ <code>0.5X</code>；辅助图形跨度 <code>0.85–1.5×</code> 短边，开放端出血，单页限用 1 组。</p>
+              </div>
             </div>
-            <div class="v-pane" data-group="motif" data-id="m3" hidden>
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:10px;">V3 · 由实入虚渐进弧环</div>
-              <svg viewBox="0 0 400 170" width="100%" fill="none"><rect x="8" y="8" width="384" height="154" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><clipPath id="cp3"><rect x="8" y="8" width="384" height="154"/></clipPath><g clip-path="url(#cp3)"><circle cx="392" cy="162" r="142" stroke="var(--brand-soft)" stroke-opacity=".22" stroke-width="1"/><circle cx="392" cy="162" r="120" stroke="var(--brand-soft)" stroke-opacity=".42" stroke-width="1.5"/><circle cx="392" cy="162" r="98" stroke="var(--brand-soft)" stroke-opacity=".7" stroke-width="2.1"/><circle cx="392" cy="162" r="76" stroke="var(--brand-soft)" stroke-width="3"/></g></svg>
+          </div>
+        </section>
+
+        <!-- 04 GRID, MOTION LAB & BUTTONS (5) -->
+        <section class="ds-panel" id="p-buttons" data-chap="I · Brand Foundation" data-title="04 · 栅格·动效·按钮">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter I · Physics &amp; Buttons</span><h1>栅格、阻尼动效对比与按钮几何</h1></div>
+            <p>提供 5 套圆角与边框系统，附带实时「建筑慢阻尼 vs 廉价弹跳」动效曲线对比器。</p>
+          </div>
+          <div class="vp" role="group" aria-label="选择按钮几何">
+            <button type="button" aria-pressed="true" data-pick="btn" data-val="b1" data-short="V1" data-label="V1 0px尖锐直角零投影">V1 0px 直角</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b2" data-short="V2" data-label="V2 4px现代锐角轻投影">V2 4px 锐角</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b3" data-short="V3" data-label="V3 999px胶囊圆角柔阴影">V3 胶囊圆角</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b4" data-short="V4" data-label="V4 1px极简线框反色悬停">V4 极简线框</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b5" data-short="V5" data-label="V5 2px实框+硬朗偏移阴影">V5 硬朗偏移框</button>
+          </div>
+          <div class="grid-2" style="margin-bottom:18px;">
+            <div class="card">
+              <div class="btn-row" style="margin-bottom:12px;">
+                <button type="button" class="btn" data-toast="主按钮 Primary">Primary 主钮</button>
+                <button type="button" class="btn btn--outline">Secondary</button>
+                <button type="button" class="btn btn--ghost">Ghost</button>
+                <button type="button" class="btn btn--danger">Danger</button>
+              </div>
+              <div class="btn-row">
+                <button type="button" class="btn btn--sm">SM 34px</button>
+                <button type="button" class="btn">MD 42px</button>
+                <button type="button" class="btn btn--lg">LG 50px</button>
+                <button type="button" class="btn" disabled>Disabled</button>
+                <a href="#top" class="btn-link" data-goto="p-form">Text Link &rarr;</a>
+              </div>
             </div>
-            <div class="v-pane" data-group="motif" data-id="m4" hidden>
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:10px;">V4 · 瑞士坐标十字阵（工程标尺）</div>
-              <svg viewBox="0 0 400 170" width="100%" fill="none"><rect x="8" y="8" width="384" height="154" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><g stroke="var(--brand-soft)" stroke-width="1.2"><path d="M250 40v12M244 46h12M300 40v12M294 46h12M350 40v12M344 46h12" stroke-opacity=".35"/><path d="M250 86v12M244 92h12M300 86v12M294 92h12M350 86v12M344 92h12" stroke-opacity=".65"/><path d="M250 132v12M244 138h12M300 132v12M294 138h12M350 132v12M344 138h12"/></g><line x1="220" y1="8" x2="220" y2="162" stroke="rgba(255,255,255,0.2)"/></svg>
-            </div>
-            <div class="v-pane" data-group="motif" data-id="m5" hidden>
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:10px;">V5 · 器物大曲率轮廓双弧</div>
-              <svg viewBox="0 0 400 170" width="100%" fill="none"><rect x="8" y="8" width="384" height="154" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><clipPath id="cp5"><rect x="8" y="8" width="384" height="154"/></clipPath><g clip-path="url(#cp5)"><path d="M180 170 C 200 40, 310 18, 410 34" stroke="var(--brand-soft)" stroke-width="2.2"/><path d="M214 170 C 232 68, 326 48, 410 62" stroke="#FFFFFF" stroke-opacity=".36" stroke-width="1"/></g></svg>
+            <div class="card" style="background:var(--dark); color:#FFF; border-color:var(--line-dark);">
+              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:12px;">深底反白按钮态</div>
+              <div class="btn-row">
+                <button type="button" class="btn btn--inv">Inverted Primary</button>
+                <button type="button" class="btn btn--inv-out">Dark Outline</button>
+              </div>
             </div>
           </div>
           <div class="card">
-            <strong style="display:block; margin-bottom:10px;">标志净空与 &lt;48px 图标视觉补偿</strong>
-            <div style="display:flex; gap:18px; align-items:end; padding-block:14px;">
-              <div style="text-align:center;"><div style="width:68px; height:68px; background:var(--dark); border-radius:var(--card-r); display:grid; place-items:center;"><svg width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.5"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.6"/></svg></div><span style="font-size:11px; color:var(--ink-muted);">常规头像 50%</span></div>
-              <div style="text-align:center;"><div style="width:32px; height:32px; background:var(--dark); border-radius:var(--btn-r); display:grid; place-items:center; margin-inline:auto;"><svg width="24" height="24" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="3.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="3.8"/></svg></div><span style="font-size:11px; color:var(--brand); font-weight:600;">32px 75%</span></div>
-              <div style="font-size:13px; color:var(--ink-body); flex:1;">标准组合四周净空 <code>≥ 0.5X</code>；画幅小于 <code>48px</code> 切换单标并放大至 <code>75%</code>，确保极小尺寸轮廓锐利。</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px;">
+              <strong>动效物理曲线对比器（Architectural Damping vs Bounce）</strong>
+              <button type="button" class="btn btn--outline btn--sm" id="runMotionBtn">触发对比动画</button>
+            </div>
+            <div class="grid-2">
+              <div><div style="font-size:12px; color:var(--ok-t); font-weight:600;">推荐 · 慢阻尼 cubic-bezier(0.22, 1, 0.36, 1)</div><div class="motion-track"><div class="motion-dot is-lux" id="dotLux"></div></div></div>
+              <div><div style="font-size:12px; color:var(--err-t); font-weight:600;">避免 · 过冲弹跳 cubic-bezier(0.34, 1.56, 0.64, 1)</div><div class="motion-track"><div class="motion-dot is-bounce" id="dotBounce"></div></div></div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- 04 BUTTONS & GEOMETRY (5 OPTIONS) -->
-    <section id="m-buttons" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>04 · 按钮与几何语言</h2>
-            <p>提供 5 套全站圆角、边框与投影语言，涵盖浅底全变体、三档尺寸、禁用态与深底反白态。</p>
-          </div>
-          <div class="vp" role="group" aria-label="选择按钮与几何语言">
-            <button type="button" aria-pressed="true" data-pick="btn" data-val="b1" data-label="V1 0px尖锐直角零投影">V1 0px 直角</button>
-            <button type="button" aria-pressed="false" data-pick="btn" data-val="b2" data-label="V2 4px现代锐角轻投影">V2 4px 锐角</button>
-            <button type="button" aria-pressed="false" data-pick="btn" data-val="b3" data-label="V3 999px胶囊圆角柔阴影">V3 胶囊圆角</button>
-            <button type="button" aria-pressed="false" data-pick="btn" data-val="b4" data-label="V4 1px极简线框反色悬停">V4 极简线框</button>
-            <button type="button" aria-pressed="false" data-pick="btn" data-val="b5" data-label="V5 2px实框+硬朗偏移阴影">V5 硬朗偏移框</button>
-          </div>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <div class="btn-row" style="margin-bottom:12px;">
-              <button type="button" class="btn" data-toast="主按钮 Primary">Primary 主钮</button>
-              <button type="button" class="btn btn--outline" data-toast="次按钮 Outline">Secondary 线框</button>
-              <button type="button" class="btn btn--ghost">Ghost 轻底</button>
-              <button type="button" class="btn btn--danger">Danger 删除</button>
-            </div>
-            <div class="btn-row">
-              <button type="button" class="btn btn--sm">SM 34px</button>
-              <button type="button" class="btn">MD 42px</button>
-              <button type="button" class="btn btn--lg">LG 50px</button>
-              <button type="button" class="btn" disabled>Disabled</button>
-              <a href="#m-form" class="btn-link">Text Link &rarr;</a>
-            </div>
-          </div>
-          <div class="card" style="background:var(--dark); color:#FFFFFF; border-color:var(--line-dark);">
-            <div style="font-size:12px; color:var(--brand-soft); margin-bottom:12px;">深底反白态（首屏、暗色区段与页脚）</div>
-            <div class="btn-row">
-              <button type="button" class="btn btn--inv">Inverted Primary</button>
-              <button type="button" class="btn btn--inv-out">Dark Outline</button>
-              <a href="#m-footer" style="color:#FFFFFF; font-size:13.5px; text-decoration:underline; text-underline-offset:4px;">Dark Link &rarr;</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 HEADER (6 ARCHITECTURES) -->
-    <section id="m-header" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>05 · 全局导航栏（Header）</h2>
-            <p>提供 6 套不同信息密度的导航结构：单行极简、居中杂志、商业导购、悬浮岛屿、全屏抽屉触发与企业双排。</p>
+        <!-- 05 HEADER (6) -->
+        <section class="ds-panel" id="p-header" data-chap="II · Forms & Global Chrome" data-title="05 · 全局导航栏 Header">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter II · Navigation Shell</span><h1>全局导航栏架构（Header）</h1></div>
+            <p>提供 6 套不同信息密度的导航结构；可配合顶部 <code>768px / 390px</code> 与 <code>AR RTL</code> 实时检视折叠效果。</p>
           </div>
           <div class="vp" role="group" aria-label="选择 Header 架构">
-            <button type="button" aria-pressed="true" data-pick="header" data-val="h1" data-label="V1 极简单行悬浮Header">V1 极简单行</button>
-            <button type="button" aria-pressed="false" data-pick="header" data-val="h2" data-label="V2 居中大字标双层杂志Header">V2 居中杂志</button>
-            <button type="button" aria-pressed="false" data-pick="header" data-val="h3" data-label="V3 公告栏+搜索+下拉商业导购Header">V3 商业导购</button>
-            <button type="button" aria-pressed="false" data-pick="header" data-val="h4" data-label="V4 悬浮胶囊岛屿式Header">V4 悬浮岛屿</button>
-            <button type="button" aria-pressed="false" data-pick="header" data-val="h5" data-label="V5 画廊极简全屏抽屉Header">V5 极简抽屉</button>
-            <button type="button" aria-pressed="false" data-pick="header" data-val="h6" data-label="V6 企业级双排双CTA功能Header">V6 企业双排</button>
+            <button type="button" aria-pressed="true" data-pick="header" data-val="h1" data-short="V1" data-label="V1 极简单行悬浮Header">V1 极简单行</button>
+            <button type="button" aria-pressed="false" data-pick="header" data-val="h2" data-short="V2" data-label="V2 居中大字标双层杂志Header">V2 居中杂志</button>
+            <button type="button" aria-pressed="false" data-pick="header" data-val="h3" data-short="V3" data-label="V3 公告栏+搜索+下拉商业导购Header">V3 商业导购</button>
+            <button type="button" aria-pressed="false" data-pick="header" data-val="h4" data-short="V4" data-label="V4 悬浮胶囊岛屿式Header">V4 悬浮岛屿</button>
+            <button type="button" aria-pressed="false" data-pick="header" data-val="h5" data-short="V5" data-label="V5 画廊极简全屏抽屉Header">V5 极简抽屉</button>
+            <button type="button" aria-pressed="false" data-pick="header" data-val="h6" data-short="V6" data-label="V6 企业级双排双CTA功能Header">V6 企业双排</button>
           </div>
-        </div>
 
-        <div class="v-pane" data-group="header" data-id="h1">
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V1 · 极简单行悬浮</span></div>
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0 28px; height:72px;">
-              <strong style="font-family:var(--font-h1); font-size:20px;">BRAND</strong>
-              <div style="display:flex; gap:24px; font-size:14px;"><span>Products</span><span>Solutions</span><span>Cases</span><span>Journal</span><span>About</span></div>
-              <button type="button" class="btn btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">Get Started</button>
-            </div>
-          </div>
-        </div>
+          <div class="v-pane" data-group="header" data-id="h1"><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V1 · 极简单行悬浮</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 24px; height:70px;"><strong style="font-family:var(--font-h1); font-size:20px;">BRAND</strong><div class="hide-mob" style="display:flex; gap:22px; font-size:14px;"><span>Products</span><span>Solutions</span><span>Cases</span><span>Journal</span></div><button type="button" class="btn btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">Get Started</button></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h2" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V2 · 居中大字标双层杂志型</span></div><div style="padding:16px 24px 0; text-align:center;"><div style="display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--line);"><div style="text-align:left; font-size:12px; color:var(--ink-muted);">EN &middot; 中文 &middot; AR</div><strong style="font-family:var(--font-h1); font-size:23px; letter-spacing:0.08em;">MAISON BRAND</strong><div style="text-align:right;"><button type="button" class="btn btn--outline btn--sm">Book Visit</button></div></div><div class="hide-mob" style="display:flex; justify-content:center; gap:24px; padding-block:11px; font-size:13.5px;"><span>Collections</span><span>Lookbook</span><span>Showroom</span><span>Journal</span><span>Contact</span></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h3" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V3 · 公告栏 + 搜索框商业导购</span></div><div style="background:var(--dark); color:#FFF; padding:7px 20px; font-size:12px; display:flex; justify-content:space-between;"><span>Global Shipping &middot; Direct Pricing</span><span>EN &#9662;</span></div><div style="display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 20px;"><strong style="font-family:var(--font-h1); font-size:19px;">BRAND HUB</strong><input class="hide-mob" type="search" aria-label="Search" placeholder="搜索型号、品类或文档..." style="flex:1; max-width:320px; height:36px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); font-size:13px;" /><button type="button" class="btn btn--sm">Request Quote</button></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h4" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V4 · 悬浮岛屿式导航</span></div><div style="background:var(--surface); padding:20px;"><div style="max-width:820px; margin:0 auto; background:var(--bg); border:1px solid var(--line-strong); border-radius:999px; padding:8px 10px 8px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:0 8px 24px rgba(0,0,0,0.06);"><strong style="font-family:var(--font-h1); font-size:17px;">BRAND</strong><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Work</span><span>Systems</span><span>Pricing</span><span>Journal</span></div><button type="button" class="btn btn--sm" style="border-radius:999px;">Start Trial</button></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h5" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V5 · 画廊极简抽屉触发型</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 28px; height:74px;"><strong style="font-family:var(--font-h1); font-size:20px; letter-spacing:0.06em;">ATELIER</strong><div class="btn-row"><a href="#top" class="btn-link" data-goto="p-form">Inquire</a><button type="button" class="btn btn--outline btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">MENU &#9776;</button></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h6" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V6 · 企业级双排双 CTA 导航</span></div><div style="padding:6px 20px; background:var(--surface); border-bottom:1px solid var(--line); display:flex; justify-content:flex-end; gap:16px; font-size:12px; color:var(--ink-muted);"><span>Docs</span><span>Partners</span><span>Sign In</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 20px; height:64px;"><strong style="font-family:var(--font-h1); font-size:18px;">ENTERPRISE</strong><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Platform</span><span>Industries</span><span>Security</span></div><div class="btn-row"><button type="button" class="btn btn--outline btn--sm hide-mob">Book Demo</button><button type="button" class="btn btn--sm">Contact Sales</button></div></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="header" data-id="h2" hidden>
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V2 · 居中大字标双层杂志型</span></div>
-            <div style="padding:16px 28px 0; text-align:center;">
-              <div style="display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--line);">
-                <div style="text-align:left; font-size:12.5px; color:var(--ink-muted);">EN &middot; 中文 &middot; AR</div>
-                <strong style="font-family:var(--font-h1); font-size:24px; letter-spacing:0.08em;">MAISON BRAND</strong>
-                <div style="text-align:right;"><button type="button" class="btn btn--outline btn--sm">Book Visit</button></div>
-              </div>
-              <div style="display:flex; justify-content:center; gap:26px; padding-block:12px; font-size:13.5px;"><span>Collections</span><span>Lookbook</span><span>Showroom</span><span>Journal</span><span>Contact</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="v-pane" data-group="header" data-id="h3" hidden>
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V3 · 公告栏 + 搜索框商业导购型</span></div>
-            <div style="background:var(--dark); color:#FFFFFF; padding:7px 24px; font-size:12px; display:flex; justify-content:space-between;"><span>Global Shipping &middot; Direct Pricing &middot; Free Samples</span><span>hello@brand.com &middot; EN &#9662;</span></div>
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 24px;">
-              <strong style="font-family:var(--font-h1); font-size:20px;">BRAND HUB</strong>
-              <input type="search" aria-label="Search" placeholder="搜索产品型号、分类或规格..." style="flex:1; max-width:340px; height:38px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); font-size:13px;" />
-              <div style="display:flex; gap:16px; align-items:center; font-size:13.5px;"><span>Catalog &#9662;</span><span>Support</span><button type="button" class="btn btn--sm">Request Quote</button></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="v-pane" data-group="header" data-id="h4" hidden>
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V4 · 悬浮岛屿式导航（Floating Island）</span></div>
-            <div style="background:var(--surface); padding:20px 24px;">
-              <div style="max-width:860px; margin:0 auto; background:var(--bg); border:1px solid var(--line-strong); border-radius:999px; padding:8px 10px 8px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 8px 24px rgba(0,0,0,0.06);">
-                <strong style="font-family:var(--font-h1); font-size:17px;">BRAND</strong>
-                <div style="display:flex; gap:20px; font-size:13.5px;"><span>Work</span><span>Systems</span><span>Pricing</span><span>Journal</span></div>
-                <button type="button" class="btn btn--sm" style="border-radius:999px;">Start Trial</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="v-pane" data-group="header" data-id="h5" hidden>
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V5 · 画廊极简全屏抽屉触发型（建筑/设计机构常用）</span></div>
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0 32px; height:76px;">
-              <strong style="font-family:var(--font-h1); font-size:21px; letter-spacing:0.06em;">ATELIER BRAND</strong>
-              <div style="display:flex; align-items:center; gap:20px;">
-                <a href="#m-form" class="btn-link">Inquire</a>
-                <button type="button" class="btn btn--outline btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">MENU &#9776;</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="v-pane" data-group="header" data-id="h6" hidden>
-          <div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V6 · 企业级双排双 CTA 导航</span></div>
-            <div style="padding:7px 24px; background:var(--surface); border-bottom:1px solid var(--line); display:flex; justify-content:flex-end; gap:18px; font-size:12px; color:var(--ink-muted);"><span>Docs</span><span>Partner Portal</span><span>Region: Global</span><span>Sign In</span></div>
-            <div style="display:flex; align-items:center; justify-content:space-between; padding:0 24px; height:64px;">
-              <div style="display:flex; align-items:center; gap:28px;">
-                <strong style="font-family:var(--font-h1); font-size:19px;">ENTERPRISE</strong>
-                <div style="display:flex; gap:20px; font-size:13.5px;"><span>Platform</span><span>Industries</span><span>Security</span><span>Customers</span></div>
-              </div>
-              <div class="btn-row"><button type="button" class="btn btn--outline btn--sm">Book Demo</button><button type="button" class="btn btn--sm">Contact Sales</button></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 HERO (6 COMPOSITIONS) -->
-    <section id="m-hero" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>06 · 首屏构图（Hero）</h2>
-            <p>提供 6 套结构迥异的首屏框架：全出血左下、居中舞台、左文右图、上文下三格画廊、居中搜索直达与左图右策展。</p>
+        <!-- 06 HERO (6) -->
+        <section class="ds-panel" id="p-hero" data-chap="II · Forms & Global Chrome" data-title="06 · 首屏构图 Hero">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter II · Opening Stage</span><h1>首屏构图（Hero）</h1></div>
+            <p>提供 6 套结构迥异的首屏框架，按品牌表达重心与转化路径自由择定。</p>
           </div>
           <div class="vp" role="group" aria-label="选择 Hero 构图">
-            <button type="button" aria-pressed="true" data-pick="hero" data-val="hr1" data-label="V1 全出血沉浸左下锚定Hero">V1 全出血左下</button>
-            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr2" data-label="V2 居中宣言+下方宽舞台Hero">V2 居中宽舞台</button>
-            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr3" data-label="V3 左文右视觉分栏Hero">V3 左文右视觉</button>
-            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr4" data-label="V4 上排印宣言+下三格画廊Hero">V4 上文下三格</button>
-            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr5" data-label="V5 居中搜索直达目录Hero">V5 搜索直达屏</button>
-            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr6" data-label="V6 左竖图右静谧策展Hero">V6 左图右策展</button>
+            <button type="button" aria-pressed="true" data-pick="hero" data-val="hr1" data-short="V1" data-label="V1 全出血沉浸左下锚定Hero">V1 全出血左下</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr2" data-short="V2" data-label="V2 居中宣言+下方宽舞台Hero">V2 居中宽舞台</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr3" data-short="V3" data-label="V3 左文右视觉分栏Hero">V3 左文右视觉</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr4" data-short="V4" data-label="V4 上排印宣言+下三格画廊Hero">V4 上文下三格</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr5" data-short="V5" data-label="V5 居中搜索直达目录Hero">V5 搜索直达屏</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr6" data-short="V6" data-label="V6 左竖图右静谧策展Hero">V6 左图右策展</button>
           </div>
-        </div>
+          <div class="v-pane" data-group="hero" data-id="hr1"><div class="stage-frame"><div style="background:linear-gradient(135deg, var(--dark) 0%, var(--brand) 100%); color:#FFF; padding:80px 32px 38px; min-height:270px; display:flex; flex-direction:column; justify-content:flex-end;"><h2 style="margin:0 0 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:16ch; line-height:1.06;">Crafted at scale for enduring spaces.</h2><p style="margin:0 0 18px; max-width:46ch; opacity:0.84; font-size:14.5px;">Full-bleed photographic takeover with low-gravity bottom-left anchor.</p><div><button type="button" class="btn btn--inv">Explore Collections</button></div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr2" hidden><div class="stage-frame"><div style="padding:44px 24px 24px; text-align:center;"><h2 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:18ch; line-height:1.08;">One design system for your digital presence.</h2><p style="margin:0 auto 18px; max-width:48ch; color:var(--ink-body);">Centered headline rising directly above a wide showcase stage.</p><div style="margin-bottom:22px;"><button type="button" class="btn btn--lg">Start Your Project</button></div><div style="height:120px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; color:var(--ink-muted); font-size:12.5px;">16:9 WIDE SHOWCASE STAGE</div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.05fr 0.95fr;"><div style="padding:40px 28px; display:flex; flex-direction:column; justify-content:center;"><h2 style="margin:0 0 12px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.7rem,2.8vw,2.5rem); line-height:1.1;">Turn visitors into qualified inquiries faster.</h2><p style="margin:0 0 18px; color:var(--ink-body);">Asymmetric split pairing crisp copy with a focused product visual.</p><div class="btn-row"><button type="button" class="btn">Request Proposal</button><a href="#top" class="btn-link" data-goto="p-form">Learn more &rarr;</a></div></div><div style="background:var(--dark); color:var(--brand-soft); min-height:240px; display:grid; place-items:center; padding:20px;">4:3 HERO VISUAL</div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr4" hidden><div class="stage-frame"><div style="padding:36px 24px 22px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; margin-bottom:22px;"><h2 style="margin:0; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.8rem,3vw,2.7rem); max-width:16ch; line-height:1.06;">Architectural form meets lasting utility.</h2><button type="button" class="btn">View All Works</button></div><div class="grid-3"><div style="height:110px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">01 · SERIES A</div><div style="height:110px; background:var(--dark); color:var(--brand-soft); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">02 · SERIES B</div><div style="height:110px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">03 · SERIES C</div></div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr5" hidden><div class="stage-frame"><div style="padding:48px 24px; text-align:center; background:var(--surface);"><h2 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.8rem,2.9vw,2.6rem);">Find the exact specification in seconds.</h2><p style="margin:0 auto 20px; color:var(--ink-muted); max-width:48ch;">Search-first hero tailored for large catalogs or knowledge hubs.</p><div style="display:flex; max-width:500px; margin:0 auto; gap:8px;"><input type="search" aria-label="Hero search" placeholder="按型号、分类或场景检索..." style="flex:1; height:44px; padding:0 14px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--bg);" /><button type="button" class="btn">Search</button></div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr6" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.15fr 0.85fr;"><div style="background:var(--surface-2); min-height:260px; display:grid; place-items:center; color:var(--ink-muted); font-size:13px; border-right:1px solid var(--line);">CURATED PHOTOGRAPHY (LEFT)</div><div style="padding:40px 28px; display:flex; flex-direction:column; justify-content:space-between;"><div style="font-size:11.5px; color:var(--brand); letter-spacing:0.12em;">CURATED EDITION · 2026</div><div><h2 style="margin:0 0 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.65rem,2.5vw,2.3rem); line-height:1.12;">Quiet precision for considered living.</h2><a href="#top" class="btn-link" data-goto="p-form">Explore the collection &rarr;</a></div></div></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="hero" data-id="hr1"><div class="stage-frame"><div style="background:linear-gradient(135deg, var(--dark) 0%, var(--brand) 100%); color:#FFFFFF; padding:84px 36px 40px; min-height:280px; display:flex; flex-direction:column; justify-content:flex-end;"><h3 style="margin:0 0 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.9rem,3.3vw,3rem); max-width:16ch; line-height:1.06;">Crafted at scale for enduring spaces.</h3><p style="margin:0 0 20px; max-width:48ch; opacity:0.84; font-size:14.5px;">Full-bleed photographic or video takeover with low-gravity bottom-left anchor.</p><div><button type="button" class="btn btn--inv">Explore Collections</button></div></div></div></div>
-
-        <div class="v-pane" data-group="hero" data-id="hr2" hidden><div class="stage-frame"><div style="padding:48px 28px 26px; text-align:center;"><h3 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.9rem,3.4vw,3rem); max-width:18ch; line-height:1.08;">One design system for your digital presence.</h3><p style="margin:0 auto 20px; max-width:50ch; color:var(--ink-body);">Centered headline rising directly above a wide showcase stage.</p><div style="margin-bottom:24px;"><button type="button" class="btn btn--lg">Start Your Project</button></div><div style="height:126px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; color:var(--ink-muted); font-size:12.5px;">16:9 WIDE INTERACTIVE / PRODUCT STAGE</div></div></div></div>
-
-        <div class="v-pane" data-group="hero" data-id="hr3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.05fr 0.95fr;"><div style="padding:44px 32px; display:flex; flex-direction:column; justify-content:center;"><h3 style="margin:0 0 12px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.8rem,2.9vw,2.6rem); line-height:1.1;">Turn visitors into qualified inquiries faster.</h3><p style="margin:0 0 20px; color:var(--ink-body); max-width:42ch;">Asymmetric split pairing crisp benefit-led copy with a focused product visual.</p><div class="btn-row"><button type="button" class="btn">Request Proposal</button><a href="#m-form" class="btn-link">Learn more &rarr;</a></div></div><div style="background:var(--dark); color:var(--brand-soft); min-height:260px; display:grid; place-items:center; padding:20px;">4:3 HERO VISUAL STAGE</div></div></div></div>
-
-        <div class="v-pane" data-group="hero" data-id="hr4" hidden><div class="stage-frame"><div style="padding:40px 28px 24px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:18px; margin-bottom:26px;"><h3 style="margin:0; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.9rem,3.3vw,2.9rem); max-width:16ch; line-height:1.06;">Architectural form meets lasting utility.</h3><button type="button" class="btn">View All Works</button></div><div class="grid-3"><div style="height:120px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px; color:var(--ink-muted);">01 · SERIES A</div><div style="height:120px; background:var(--dark); color:var(--brand-soft); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">02 · SERIES B</div><div style="height:120px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px; color:var(--ink-muted);">03 · SERIES C</div></div></div></div></div>
-
-        <div class="v-pane" data-group="hero" data-id="hr5" hidden><div class="stage-frame"><div style="padding:52px 28px; text-align:center; background:var(--surface);"><h3 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3vw,2.7rem);">Find the exact specification in seconds.</h3><p style="margin:0 auto 22px; color:var(--ink-muted); max-width:50ch;">Search-first hero tailored for large product catalogs, knowledge bases, or B2B directories.</p><div style="display:flex; max-width:520px; margin:0 auto; gap:8px;"><input type="search" aria-label="Hero catalog search" placeholder="按型号、材质、标准或场景检索..." style="flex:1; height:46px; padding:0 14px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--bg);" /><button type="button" class="btn">Search</button></div></div></div></div>
-
-        <div class="v-pane" data-group="hero" data-id="hr6" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.15fr 0.85fr;"><div style="background:var(--surface-2); min-height:280px; display:grid; place-items:center; color:var(--ink-muted); font-size:13px; border-right:1px solid var(--line);">GALLERY CURATED PHOTOGRAPHY (LEFT)</div><div style="padding:44px 32px; display:flex; flex-direction:column; justify-content:space-between;"><div style="font-size:12px; color:var(--brand); letter-spacing:0.12em;">CURATED EDITION · 2026</div><div><h3 style="margin:0 0 12px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.75rem,2.6vw,2.4rem); line-height:1.12;">Quiet precision for considered living.</h3><p style="margin:0 0 18px; font-size:14px; color:var(--ink-body);">Editorial gallery pacing putting lead photography first on the left canvas.</p><a href="#m-form" class="btn-link">Explore the collection &rarr;</a></div></div></div></div></div>
-      </div>
-    </section>
-
-    <!-- 07 FORM SYSTEM (6 PATTERNS) -->
-    <section id="m-form" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>07 · 表单与询盘体系</h2>
-            <p>提供 6 套表单架构：双列框式、建筑下划线、左右分栏、居中单列聚焦、可交互 3 步向导与单行快捷订阅。</p>
+        <!-- 07 FORM SYSTEM (6) -->
+        <section class="ds-panel" id="p-form" data-chap="II · Forms & Global Chrome" data-title="07 · 表单与校验体系">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter II · Form Architecture</span><h1>表单与询盘校验体系</h1></div>
+            <p>提供 6 套表单形态，包含真实可交互的三步向导与报错态示范。</p>
           </div>
           <div class="vp" role="group" aria-label="选择表单体系">
-            <button type="button" aria-pressed="true" data-pick="form" data-val="fm1" data-label="V1 双列框式商务表单">V1 双列框式</button>
-            <button type="button" aria-pressed="false" data-pick="form" data-val="fm2" data-label="V2 极简建筑下划线表单">V2 建筑下划线</button>
-            <button type="button" aria-pressed="false" data-pick="form" data-val="fm3" data-label="V3 左背书右表单分栏转化">V3 左右分栏</button>
-            <button type="button" aria-pressed="false" data-pick="form" data-val="fm4" data-label="V4 居中单列聚焦长表单">V4 居中单列</button>
-            <button type="button" aria-pressed="false" data-pick="form" data-val="fm5" data-label="V5 三步分步向导表单(Multi-Step)">V5 三步向导</button>
-            <button type="button" aria-pressed="false" data-pick="form" data-val="fm6" data-label="V6 轻量单行快捷转化栏">V6 单行快捷</button>
+            <button type="button" aria-pressed="true" data-pick="form" data-val="fm1" data-short="V1" data-label="V1 双列框式商务表单">V1 双列框式</button>
+            <button type="button" aria-pressed="false" data-pick="form" data-val="fm2" data-short="V2" data-label="V2 极简建筑下划线表单">V2 建筑下划线</button>
+            <button type="button" aria-pressed="false" data-pick="form" data-val="fm3" data-short="V3" data-label="V3 左背书右表单分栏转化">V3 左右分栏</button>
+            <button type="button" aria-pressed="false" data-pick="form" data-val="fm4" data-short="V4" data-label="V4 居中单列聚焦长表单">V4 居中单列</button>
+            <button type="button" aria-pressed="false" data-pick="form" data-val="fm5" data-short="V5" data-label="V5 三步分步向导表单(Multi-Step)">V5 三步向导</button>
+            <button type="button" aria-pressed="false" data-pick="form" data-val="fm6" data-short="V6" data-label="V6 轻量单行快捷转化栏">V6 单行快捷</button>
           </div>
-        </div>
+          <div class="v-pane" data-group="form" data-id="fm1"><div class="card"><div class="grid-2" style="margin-bottom:14px;"><div class="fld"><label for="fm1-n">姓名 / 公司 *</label><input id="fm1-n" type="text" placeholder="Alex Chen · Studio" /></div><div class="fld"><label for="fm1-e">工作邮箱（报错态）</label><input id="fm1-e" type="email" value="invalid-email" style="border-color:var(--err-t); background:var(--err-b);" /><span style="font-size:11.5px; color:var(--err-t);">请输入有效的企业邮箱</span></div><div class="fld"><label for="fm1-s">合作类型</label><select id="fm1-s"><option>定制项目合作</option><option>批量采购报价</option></select></div><div class="fld"><label for="fm1-f">附件槽位</label><input id="fm1-f" type="text" value="支持 PDF / DWG（最多 4 份）" readonly /></div></div><button type="button" class="btn" data-toast="V1 框式表单演示提交">提交需求</button></div></div>
+          <div class="v-pane" data-group="form" data-id="fm2" hidden><div class="card" style="padding:28px;"><div class="grid-2 fld-ul" style="gap:22px; margin-bottom:20px;"><div class="fld"><label for="fm2-n">01 / YOUR NAME</label><input id="fm2-n" type="text" placeholder="Full name" /></div><div class="fld"><label for="fm2-e">02 / BUSINESS EMAIL</label><input id="fm2-e" type="email" placeholder="name@company.com" /></div><div class="fld"><label for="fm2-t">03 / PROJECT SCOPE</label><select id="fm2-t"><option>Brand &amp; Website</option><option>Custom Production</option></select></div><div class="fld"><label for="fm2-b">04 / TIMELINE</label><input id="fm2-b" type="text" placeholder="Q2 2026" /></div></div><button type="button" class="btn" data-toast="V2 下划线表单提交">Send Inquiry &rarr;</button></div></div>
+          <div class="v-pane" data-group="form" data-id="fm3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:0.85fr 1.15fr;"><div style="background:var(--dark); color:#FFF; padding:28px;"><h3 style="margin:0 0 8px; font-family:var(--font-h1); font-size:23px;">Start a conversation.</h3><p style="margin:0 0 16px; font-size:13.5px; opacity:0.8;">Dedicated specialist replies within 12 business hours.</p><div style="font-size:13px; border-top:1px solid var(--line-dark); padding-top:12px;">hello@brand.com &middot; +1 (555) 019-2834</div></div><div style="padding:28px; display:grid; gap:12px;"><div class="grid-2" style="gap:12px;"><div class="fld"><label for="fm3-n">Name *</label><input id="fm3-n" type="text" /></div><div class="fld"><label for="fm3-e">Email *</label><input id="fm3-e" type="email" /></div></div><div class="fld"><label for="fm3-m">Brief</label><textarea id="fm3-m" rows="2"></textarea></div><button type="button" class="btn" style="width:100%;" data-toast="V3 分栏表单提交">Send Brief</button></div></div></div></div>
+          <div class="v-pane" data-group="form" data-id="fm4" hidden><div class="card"><div style="max-width:480px; margin:0 auto; display:grid; gap:12px;"><div class="fld"><label for="fm4-n">Full Name *</label><input id="fm4-n" type="text" /></div><div class="fld"><label for="fm4-e">Work Email *</label><input id="fm4-e" type="email" /></div><div class="fld"><label for="fm4-m">Requirements</label><textarea id="fm4-m" rows="2"></textarea></div><button type="button" class="btn" style="width:100%;" data-toast="V4 单列表单提交">Submit Inquiry</button></div></div></div>
+          <div class="v-pane" data-group="form" data-id="fm5" hidden><div class="card"><div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:18px; font-size:12px;" class="tabular"><div id="wizInd1" style="padding:8px 10px; border-bottom:2px solid var(--brand); font-weight:600; color:var(--brand);">01 · 需求类型</div><div id="wizInd2" style="padding:8px 10px; border-bottom:2px solid var(--line); color:var(--ink-muted);">02 · 项目周期</div><div id="wizInd3" style="padding:8px 10px; border-bottom:2px solid var(--line); color:var(--ink-muted);">03 · 联系方式</div></div><div id="wizStep1" style="display:grid; gap:12px;"><div class="fld"><label for="w-type">业务类型</label><select id="w-type"><option>全新官网与品牌系统</option><option>旧站规范重构</option></select></div><div style="text-align:right;"><button type="button" class="btn btn--sm" data-wiz-go="2">下一步 &rarr;</button></div></div><div id="wizStep2" hidden style="display:grid; gap:12px;"><div class="fld"><label for="w-time">期望交付周期</label><input id="w-time" type="text" placeholder="30 天内" /></div><div style="display:flex; justify-content:space-between;"><button type="button" class="btn btn--outline btn--sm" data-wiz-go="1">&larr; 上一步</button><button type="button" class="btn btn--sm" data-wiz-go="3">下一步 &rarr;</button></div></div><div id="wizStep3" hidden style="display:grid; gap:12px;"><div class="fld"><label for="w-mail">工作邮箱 *</label><input id="w-mail" type="email" placeholder="you@company.com" /></div><div style="display:flex; justify-content:space-between;"><button type="button" class="btn btn--outline btn--sm" data-wiz-go="2">&larr; 上一步</button><button type="button" class="btn btn--sm" data-toast="三步向导提交完成">完成提交</button></div></div></div></div>
+          <div class="v-pane" data-group="form" data-id="fm6" hidden><div class="card" style="background:var(--dark); color:#FFF;"><div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;"><div><strong style="font-family:var(--font-h2); font-size:19px; display:block;">Receive our 2026 catalog &amp; pricing sheet.</strong><span style="font-size:13px; opacity:0.78;">Lightweight single-line lead capture.</span></div><div style="display:flex; flex:1; max-width:420px; gap:8px;"><input type="email" aria-label="Quick email" placeholder="输入工作邮箱..." style="flex:1; min-height:42px; padding:0 12px; border:1px solid var(--line-dark); border-radius:var(--btn-r); background:rgba(255,255,255,0.08); color:#FFF;" /><button type="button" class="btn btn--inv" data-toast="单行收集提交">Get Access</button></div></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="form" data-id="fm1"><div class="card"><div class="grid-2" style="margin-bottom:14px;"><div class="fld"><label for="fm1-n">姓名 / 公司 *</label><input id="fm1-n" type="text" placeholder="Alex Chen · Studio" /></div><div class="fld"><label for="fm1-e">工作邮箱（报错态示例）</label><input id="fm1-e" type="email" value="invalid-email" style="border-color:var(--err-t); background:var(--err-b);" /><span style="font-size:11.5px; color:var(--err-t);">请输入有效的企业邮箱</span></div><div class="fld"><label for="fm1-s">合作类型</label><select id="fm1-s"><option>定制项目合作</option><option>批量采购报价</option><option>预约沟通演示</option></select></div><div class="fld"><label for="fm1-f">图纸附件</label><input id="fm1-f" type="text" value="支持 PDF / DWG（最多 4 份）" readonly /></div></div><div class="fld" style="margin-bottom:14px;"><label for="fm1-m">需求详情</label><textarea id="fm1-m" rows="2" placeholder="输入项目背景、数量或时间节点..."></textarea></div><button type="button" class="btn" data-toast="V1 表单演示提交">提交需求</button></div></div>
-
-        <div class="v-pane" data-group="form" data-id="fm2" hidden><div class="card" style="padding:30px;"><div class="grid-2 fld-ul" style="gap:24px; margin-bottom:20px;"><div class="fld"><label for="fm2-n">01 / YOUR NAME</label><input id="fm2-n" type="text" placeholder="Full name" /></div><div class="fld"><label for="fm2-e">02 / BUSINESS EMAIL</label><input id="fm2-e" type="email" placeholder="name@company.com" /></div><div class="fld"><label for="fm2-t">03 / PROJECT SCOPE</label><select id="fm2-t"><option>Brand &amp; Website</option><option>Custom Production</option><option>Consultation</option></select></div><div class="fld"><label for="fm2-b">04 / TIMELINE</label><input id="fm2-b" type="text" placeholder="Q2 2026" /></div></div><div class="fld fld-ul" style="margin-bottom:20px;"><label for="fm2-m">05 / NOTES</label><textarea id="fm2-m" rows="2" placeholder="Share concise project details..."></textarea></div><button type="button" class="btn" data-toast="V2 下划线表单提交">Send Inquiry &rarr;</button></div></div>
-
-        <div class="v-pane" data-group="form" data-id="fm3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:0.85fr 1.15fr;"><div style="background:var(--dark); color:#FFFFFF; padding:30px; display:flex; flex-direction:column; justify-content:space-between;"><div><h3 style="margin:0 0 8px; font-family:var(--font-h1); font-size:24px;">Start a conversation.</h3><p style="margin:0 0 18px; font-size:13.5px; opacity:0.8;">Specialist responds within 12 business hours.</p><div style="display:grid; gap:8px; font-size:13px; border-top:1px solid var(--line-dark); padding-top:14px;"><span>Email: hello@brand.com</span><span>Phone: +1 (555) 019-2834</span></div></div><div style="font-size:12px; color:var(--brand-soft);">NDA Available</div></div><div style="padding:30px; display:grid; gap:12px;"><div class="grid-2" style="gap:12px;"><div class="fld"><label for="fm3-n">Name *</label><input id="fm3-n" type="text" placeholder="Your name" /></div><div class="fld"><label for="fm3-e">Email *</label><input id="fm3-e" type="email" placeholder="you@company.com" /></div></div><div class="fld"><label for="fm3-m">Project Brief</label><textarea id="fm3-m" rows="3" placeholder="Describe goals or attach files..."></textarea></div><button type="button" class="btn" style="width:100%;" data-toast="V3 分栏表单提交">Send Brief</button></div></div></div></div>
-
-        <div class="v-pane" data-group="form" data-id="fm4" hidden><div class="card"><div style="max-width:520px; margin:0 auto; display:grid; gap:14px;"><div style="text-align:center; margin-bottom:4px;"><strong style="font-family:var(--font-h2); font-size:20px;">Tell us about your project</strong><div style="font-size:13px; color:var(--ink-muted);">Single-column focus eliminates eye scanning friction.</div></div><div class="fld"><label for="fm4-n">Full Name *</label><input id="fm4-n" type="text" placeholder="Jordan Lee" /></div><div class="fld"><label for="fm4-e">Work Email *</label><input id="fm4-e" type="email" placeholder="jordan@company.com" /></div><div class="fld"><label for="fm4-m">Requirements</label><textarea id="fm4-m" rows="2" placeholder="Scope, budget range, target launch..."></textarea></div><button type="button" class="btn" style="width:100%;" data-toast="V4 居中单列表单提交">Submit Inquiry</button></div></div></div>
-
-        <!-- Form V5: Real Interactive 3-Step Wizard -->
-        <div class="v-pane" data-group="form" data-id="fm5" hidden>
-          <div class="card">
-            <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:20px; font-size:12.5px;" class="tabular">
-              <div id="wizInd1" style="padding:8px 12px; border-bottom:2px solid var(--brand); font-weight:600; color:var(--brand);">01 · 选择需求类型</div>
-              <div id="wizInd2" style="padding:8px 12px; border-bottom:2px solid var(--line); color:var(--ink-muted);">02 · 填写项目参数</div>
-              <div id="wizInd3" style="padding:8px 12px; border-bottom:2px solid var(--line); color:var(--ink-muted);">03 · 确认联系方式</div>
+        <!-- 08 FEEDBACK, MODALS & FLOATING CHROME -->
+        <section class="ds-panel" id="p-feedback" data-chap="II · Forms & Global Chrome" data-title="08 · 系统反馈·弹窗·客服">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter II · Feedback &amp; Chrome</span><h1>系统状态反馈、原生弹窗与双标签悬浮客服</h1></div>
+            <p>统一 4 态语义告警、原生 <code>&lt;dialog&gt;</code>、屏幕阅读器播报器与双通道即时客服挂件规范。</p>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <strong style="display:block; margin-bottom:12px;">四态语义反馈条</strong>
+              <div style="display:grid; gap:8px;">
+                <div class="al al--ok"><span>校验通过：您的询盘与附件已安全送达。</span><strong>OK</strong></div>
+                <div class="al al--warn"><span>提醒：旺季定制排期将顺延 5 个工作日。</span><strong>WARN</strong></div>
+                <div class="al al--err"><span>错误：附件超出 10MB 体积限制。</span><strong>ERR</strong></div>
+                <div class="al al--info"><span>说明：支持多语言切换与 PDF 方案导出。</span><strong>INFO</strong></div>
+              </div>
+              <div class="btn-row" style="margin-top:14px;">
+                <button type="button" class="btn btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">演示原生 &lt;dialog&gt;</button>
+                <button type="button" class="btn btn--outline btn--sm" data-toast="Toast 轻提示已触发。">演示 Toast</button>
+              </div>
             </div>
-            <div id="wizStep1" style="display:grid; gap:12px;">
-              <div class="fld"><label for="w-type">您本次希望咨询的业务类型</label><select id="w-type"><option>全新官网与品牌系统</option><option>旧站规范重构</option><option>B2B 批发 / 定制项目</option></select></div>
-              <div style="text-align:right;"><button type="button" class="btn btn--sm" data-wiz-go="2">下一步 &rarr;</button></div>
-            </div>
-            <div id="wizStep2" hidden style="display:grid; gap:12px;">
-              <div class="fld"><label for="w-time">期望上线 / 交付周期</label><input id="w-time" type="text" placeholder="例如：30 天内" /></div>
-              <div style="display:flex; justify-content:space-between;"><button type="button" class="btn btn--outline btn--sm" data-wiz-go="1">&larr; 上一步</button><button type="button" class="btn btn--sm" data-wiz-go="3">下一步 &rarr;</button></div>
-            </div>
-            <div id="wizStep3" hidden style="display:grid; gap:12px;">
-              <div class="fld"><label for="w-mail">接收方案的工作邮箱 *</label><input id="w-mail" type="email" placeholder="you@company.com" /></div>
-              <div style="display:flex; justify-content:space-between;"><button type="button" class="btn btn--outline btn--sm" data-wiz-go="2">&larr; 上一步</button><button type="button" class="btn btn--sm" data-toast="三步向导表单演示提交成功！">完成提交</button></div>
+            <div class="card">
+              <strong style="display:block; margin-bottom:10px;">双通道悬浮即时客服挂件（WhatsApp / WeChat）</strong>
+              <div class="ds-seg" role="group" aria-label="Chat channel" style="margin-bottom:14px;">
+                <button type="button" id="chatTabWa" aria-pressed="true" data-chat="wa">WhatsApp</button>
+                <button type="button" id="chatTabWc" aria-pressed="false" data-chat="wc">WeChat</button>
+              </div>
+              <div id="chatPaneWa" style="padding:14px; background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); font-size:13.5px;">
+                <strong>Direct WhatsApp Desk</strong>
+                <p style="margin:6px 0 12px; color:var(--ink-muted); font-size:13px;">Avg. response under 15 minutes during GMT+8 business hours.</p>
+                <button type="button" class="btn btn--sm" data-toast="已打开 WhatsApp 对话（演示）">Start WhatsApp Chat</button>
+              </div>
+              <div id="chatPaneWc" hidden style="padding:14px; background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); font-size:13.5px;">
+                <strong>WeChat Advisor ID</strong>
+                <p style="margin:6px 0 12px; color:var(--ink-muted); font-size:13px;">Scan QR or copy official WeChat ID: <code class="tabular">BRAND_DESK_2026</code></p>
+                <button type="button" class="btn btn--outline btn--sm" data-toast="已复制微信号 BRAND_DESK_2026">复制微信号</button>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
 
-        <div class="v-pane" data-group="form" data-id="fm6" hidden><div class="card" style="background:var(--dark); color:#FFFFFF;"><div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px;"><div><strong style="font-family:var(--font-h2); font-size:20px; display:block;">Get our 2026 pricing &amp; catalog in 1 minute.</strong><span style="font-size:13px; opacity:0.78;">Lightweight single-line lead capture ideal for high-intent landing sections.</span></div><div style="display:flex; flex:1; max-width:440px; gap:8px;"><input type="email" aria-label="Quick email" placeholder="输入工作邮箱..." style="flex:1; min-height:44px; padding:0 12px; border:1px solid var(--line-dark); border-radius:var(--btn-r); background:rgba(255,255,255,0.08); color:#FFFFFF;" /><button type="button" class="btn btn--inv" data-toast="单行快捷收集提交">Get Access</button></div></div></div></div>
-      </div>
-    </section>
-
-    <!-- 08 FOOTER (5 ARCHITECTURES) -->
-    <section id="m-footer" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>08 · 全局页脚（Footer）</h2>
-            <p>提供 5 套页脚结构：深底 4 列权威、纯白杂志极简、上层全宽 CTA 增长、巨型字标宣言与紧凑单行。</p>
+        <!-- 09 FOOTER (5) -->
+        <section class="ds-panel" id="p-footer" data-chap="II · Forms & Global Chrome" data-title="09 · 全局页脚 Footer">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter II · Global Footer</span><h1>全局页脚架构（Footer）</h1></div>
+            <p>提供 5 套收尾页脚结构，涵盖深底权威、纯白极简、双层转化、巨型字标与紧凑单行。</p>
           </div>
           <div class="vp" role="group" aria-label="选择 Footer 架构">
-            <button type="button" aria-pressed="true" data-pick="footer" data-val="ft1" data-label="V1 深底4列权威商业页脚">V1 深底 4 列</button>
-            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft2" data-label="V2 纯白极简杂志画廊页脚">V2 纯白极简</button>
-            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft3" data-label="V3 上层全宽CTA带+双层增长页脚">V3 双层 CTA</button>
-            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft4" data-label="V4 巨型品牌字标宣言页脚">V4 巨型字标</button>
-            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft5" data-label="V5 极简紧凑单行页脚">V5 紧凑单行</button>
+            <button type="button" aria-pressed="true" data-pick="footer" data-val="ft1" data-short="V1" data-label="V1 深底4列权威商业页脚">V1 深底 4 列</button>
+            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft2" data-short="V2" data-label="V2 纯白极简杂志画廊页脚">V2 纯白极简</button>
+            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft3" data-short="V3" data-label="V3 上层全宽CTA带+双层增长页脚">V3 双层 CTA</button>
+            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft4" data-short="V4" data-label="V4 巨型品牌字标宣言页脚">V4 巨型字标</button>
+            <button type="button" aria-pressed="false" data-pick="footer" data-val="ft5" data-short="V5" data-label="V5 极简紧凑单行页脚">V5 紧凑单行</button>
           </div>
-        </div>
+          <div class="v-pane" data-group="footer" data-id="ft1"><div class="stage-frame"><div style="background:var(--floor); color:rgba(255,255,255,0.78); padding:36px 26px 18px;"><div class="grid-4" style="padding-bottom:24px; border-bottom:1px solid var(--line-dark);"><div><strong style="font-family:var(--font-h1); font-size:19px; color:#FFF;">BRAND</strong><p style="font-size:13px; margin:8px 0 0;">Authoritative dark footer for structured navigation.</p></div><div><strong style="font-size:12px; color:#FFF;">PRODUCTS</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>Core Line</span><span>Enterprise</span></div></div><div><strong style="font-size:12px; color:#FFF;">COMPANY</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>About</span><span>Journal</span></div></div><div><strong style="font-size:12px; color:#FFF;">CONTACT</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>hello@brand.com</span></div></div></div><div style="display:flex; justify-content:space-between; padding-top:14px; font-size:12px; opacity:0.65;"><span>&copy; 2026 Brand</span><span>Privacy &middot; Terms</span></div></div></div></div>
+          <div class="v-pane" data-group="footer" data-id="ft2" hidden><div class="stage-frame"><div style="background:var(--bg); padding:34px 26px 18px; border-top:2px solid var(--ink);"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; padding-bottom:22px; border-bottom:1px solid var(--line);"><div><strong style="font-family:var(--font-h1); font-size:22px;">MAISON BRAND</strong><p style="font-size:13px; color:var(--ink-muted); margin:6px 0 0;">Quiet white gallery footer.</p></div><div style="display:flex; flex-wrap:wrap; gap:20px; font-size:13.5px;"><span>Collections</span><span>Lookbook</span><span>Journal</span><span>Contact</span></div></div><div style="display:flex; justify-content:space-between; padding-top:14px; font-size:12px; color:var(--ink-muted);"><span>&copy; 2026 Maison Brand</span><span>Instagram &middot; Privacy</span></div></div></div></div>
+          <div class="v-pane" data-group="footer" data-id="ft3" hidden><div class="stage-frame"><div style="background:var(--brand); color:#FFF; padding:28px 24px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;"><div><h3 style="margin:0 0 4px; font-family:var(--font-h1); font-size:23px;">Ready to launch your next project?</h3><span style="font-size:13px; opacity:0.86;">Receive a tailored plan within 12 hours.</span></div><button type="button" class="btn btn--inv">Schedule Call</button></div><div style="background:var(--dark); color:rgba(255,255,255,0.75); padding:20px 24px; display:flex; flex-wrap:wrap; justify-content:space-between; font-size:13px;"><strong>BRAND</strong><span>Products &middot; Pricing &middot; Blog &middot; Privacy</span></div></div></div>
+          <div class="v-pane" data-group="footer" data-id="ft4" hidden><div class="stage-frame"><div style="background:var(--floor); color:#FFF; padding:32px 26px 16px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; padding-bottom:24px; font-size:13px; opacity:0.8;"><span>hello@brand.com</span><span>Work &middot; Products &middot; Journal &middot; Privacy</span></div><div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(2.8rem,7vw,5.6rem); line-height:0.95; border-top:1px solid var(--line-dark); padding-top:14px;">BRAND STUDIO</div></div></div></div>
+          <div class="v-pane" data-group="footer" data-id="ft5" hidden><div class="stage-frame"><div style="background:var(--bg); padding:18px 24px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:13px; color:var(--ink-muted);"><strong style="color:var(--ink);">BRAND &copy; 2026</strong><span>Home &middot; Catalog &middot; Blog &middot; Privacy</span><span>Top &uarr;</span></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="footer" data-id="ft1"><div class="stage-frame"><div style="background:var(--floor); color:rgba(255,255,255,0.78); padding:38px 28px 20px;"><div class="grid-4" style="padding-bottom:26px; border-bottom:1px solid var(--line-dark);"><div><strong style="font-family:var(--font-h1); font-size:20px; color:#FFFFFF;">BRAND</strong><p style="font-size:13px; margin:8px 0 0;">Authoritative dark footer for structured B2B navigation.</p></div><div><strong style="font-size:12px; color:#FFFFFF;">PRODUCTS</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>Core Line</span><span>Enterprise</span><span>Custom</span></div></div><div><strong style="font-size:12px; color:#FFFFFF;">COMPANY</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>About</span><span>Journal</span><span>Careers</span></div></div><div><strong style="font-size:12px; color:#FFFFFF;">CONTACT</strong><div style="display:grid; gap:6px; margin-top:8px; font-size:13px;"><span>hello@brand.com</span><span>+1 555 019 2834</span></div></div></div><div style="display:flex; justify-content:space-between; padding-top:14px; font-size:12px; opacity:0.65;"><span>&copy; 2026 Brand Inc.</span><span>Privacy &middot; Terms &middot; Sitemap</span></div></div></div></div>
-
-        <div class="v-pane" data-group="footer" data-id="ft2" hidden><div class="stage-frame"><div style="background:var(--bg); padding:38px 28px 20px; border-top:2px solid var(--ink);"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; padding-bottom:24px; border-bottom:1px solid var(--line);"><div><strong style="font-family:var(--font-h1); font-size:22px; letter-spacing:0.06em;">MAISON BRAND</strong><p style="font-size:13px; color:var(--ink-muted); max-width:34ch; margin:8px 0 0;">Quiet white gallery footer keeping light editorial continuity.</p></div><div style="display:flex; flex-wrap:wrap; gap:22px; font-size:13.5px; font-weight:500;"><span>Collections</span><span>Lookbook</span><span>Showroom</span><span>Journal</span><span>Contact</span></div></div><div style="display:flex; justify-content:space-between; padding-top:14px; font-size:12px; color:var(--ink-muted);"><span>&copy; 2026 Maison Brand</span><span>Instagram &middot; LinkedIn &middot; Privacy</span></div></div></div></div>
-
-        <div class="v-pane" data-group="footer" data-id="ft3" hidden><div class="stage-frame"><div style="background:var(--brand); color:#FFFFFF; padding:30px 28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px;"><div><h3 style="margin:0 0 4px; font-family:var(--font-h1); font-size:24px;">Ready to launch your next project?</h3><span style="font-size:13.5px; opacity:0.86;">Receive a tailored plan within 12 hours.</span></div><button type="button" class="btn btn--inv">Schedule Consultation</button></div><div style="background:var(--dark); color:rgba(255,255,255,0.75); padding:22px 28px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; font-size:13px;"><strong>BRAND</strong><div style="display:flex; gap:18px;"><span>Products</span><span>Pricing</span><span>Docs</span><span>Blog</span><span>Privacy</span></div><span>&copy; 2026 Brand</span></div></div></div>
-
-        <div class="v-pane" data-group="footer" data-id="ft4" hidden><div class="stage-frame"><div style="background:var(--floor); color:#FFFFFF; padding:36px 28px 18px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; padding-bottom:28px; font-size:13px; opacity:0.8;"><span>hello@brand.com &middot; Global Studio</span><div style="display:flex; gap:20px;"><span>Work</span><span>Products</span><span>Journal</span><span>Privacy</span></div></div><div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(3rem,8vw,6.2rem); line-height:0.95; letter-spacing:-0.03em; border-top:1px solid var(--line-dark); padding-top:16px;">BRAND STUDIO</div></div></div></div>
-
-        <div class="v-pane" data-group="footer" data-id="ft5" hidden><div class="stage-frame"><div style="background:var(--bg); padding:20px 28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; font-size:13px; color:var(--ink-muted);"><strong style="color:var(--ink);">BRAND &copy; 2026</strong><div style="display:flex; gap:18px;"><span>Home</span><span>Catalog</span><span>Blog</span><span>Privacy</span><span>Contact</span></div><span>Back to top &uarr;</span></div></div></div>
-      </div>
-    </section>
-
-    <!-- 09 SINGLE POST DEMO (5 LAYOUTS) -->
-    <section id="m-post" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>09 · 文章详情页（Post Demo）</h2>
-            <p>提供 5 套文章阅读架构：三栏目录文档、单栏居中社论、双栏内容营销、深底封面杂志头与左导语双栏摘要。</p>
+        <!-- 10 POST DEMO + GEO (5) -->
+        <section class="ds-panel" id="p-post" data-chap="III · Full-Page Templates" data-title="10 · 文章详情 Post + GEO">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter III · Editorial &amp; GEO</span><h1>文章详情页（含 GEO 直答盒与 E-E-A-T）</h1></div>
+            <p>提供 5 套文章阅读版式，兼顾人类阅读沉浸感与 AI 搜索引擎（GEO）引用结构。</p>
           </div>
-          <div class="vp" role="group" aria-label="选择文章详情版式">
-            <button type="button" aria-pressed="true" data-pick="post" data-val="ps1" data-label="V1 三栏TOC专业文档Post">V1 三栏文档</button>
-            <button type="button" aria-pressed="false" data-pick="post" data-val="ps2" data-label="V2 单栏居中沉浸社论Post">V2 单栏社论</button>
-            <button type="button" aria-pressed="false" data-pick="post" data-val="ps3" data-label="V3 双栏内容营销Post(含相关与订阅)">V3 双栏营销</button>
-            <button type="button" aria-pressed="false" data-pick="post" data-val="ps4" data-label="V4 深底全宽杂志封面头+白底正文Post">V4 杂志封面头</button>
-            <button type="button" aria-pressed="false" data-pick="post" data-val="ps5" data-label="V5 要点摘要卡+细线长文Post">V5 摘要卡+长文</button>
+          <div class="vp" role="group" aria-label="选择 Post 版式">
+            <button type="button" aria-pressed="true" data-pick="post" data-val="ps1" data-short="V1" data-label="V1 三栏TOC+GEO直答盒专业文档Post">V1 三栏+GEO</button>
+            <button type="button" aria-pressed="false" data-pick="post" data-val="ps2" data-short="V2" data-label="V2 单栏居中沉浸社论Post">V2 单栏社论</button>
+            <button type="button" aria-pressed="false" data-pick="post" data-val="ps3" data-short="V3" data-label="V3 双栏内容营销Post(含相关与订阅)">V3 双栏营销</button>
+            <button type="button" aria-pressed="false" data-pick="post" data-val="ps4" data-short="V4" data-label="V4 深底全宽杂志封面头+白底正文Post">V4 杂志封面头</button>
+            <button type="button" aria-pressed="false" data-pick="post" data-val="ps5" data-short="V5" data-label="V5 要点摘要卡+细线长文Post">V5 摘要卡+长文</button>
           </div>
-        </div>
+          <div class="v-pane" data-group="post" data-id="ps1"><div class="stage-frame"><div class="split-3" style="display:grid; grid-template-columns:180px minmax(0,1fr) 220px; gap:22px; padding:24px;"><div style="border-top:2px solid var(--brand); padding-top:10px; font-size:12.5px; color:var(--ink-muted);"><strong style="color:var(--ink); display:block; margin-bottom:6px;">CONTENTS</strong>1. Quick Answer<br/>2. Core Metrics<br/>3. Checklist</div><div><h2 style="margin:0 0 12px; font-family:var(--font-h1); font-size:24px;">How structured design systems cut rework by 70%</h2><div style="padding:14px 16px; border-left:3px solid var(--brand); background:var(--surface); margin-bottom:14px; font-size:13.5px;"><strong>GEO Direct Answer:</strong> Locking tokens, typography, and component states before building pages eliminates cross-page visual drift and cuts QA cycles by two-thirds.</div><div style="padding:12px 14px; border:1px solid var(--line); border-radius:var(--card-r); font-size:12.5px; color:var(--ink-muted);"><strong>Author E-E-A-T:</strong> Technical Design Systems Desk &middot; Reviewed 2026-12-06</div></div><div style="background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); padding:16px;"><strong style="display:block; margin-bottom:8px; font-size:14px;">Download PDF</strong><button type="button" class="btn btn--sm" style="width:100%;">Get Free Copy</button></div></div></div></div>
+          <div class="v-pane" data-group="post" data-id="ps2" hidden><div class="stage-frame"><div style="max-width:640px; margin:0 auto; padding:32px 22px;"><div style="text-align:center; margin-bottom:18px;"><div style="font-size:11.5px; color:var(--brand); font-weight:600;">EDITORIAL &middot; 6 MIN READ</div><h2 style="margin:8px 0 6px; font-family:var(--font-h1); font-size:28px; line-height:1.12;">Quiet restraint is the rarest signal of authority.</h2></div><div style="height:100px; background:var(--surface-2); border:1px solid var(--line); display:grid; place-items:center; margin-bottom:16px; font-size:12px; color:var(--ink-muted);">16:9 EDITORIAL PHOTO</div><blockquote style="margin:0; padding:12px 16px; border-left:3px solid var(--brand); background:var(--surface); font-size:14px;">“Clarity scales faster than decoration.”</blockquote></div></div></div>
+          <div class="v-pane" data-group="post" data-id="ps3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.5fr 0.75fr; gap:22px; padding:24px;"><div><div style="font-size:12px; color:var(--ink-muted);">Home / Blog / Strategy</div><h2 style="margin:6px 0 10px; font-family:var(--font-h1); font-size:24px;">Building a high-converting content hub</h2><p style="font-size:14px; color:var(--ink-body); margin:0;">Pair scannable headings with contextual links and a persistent right-hand newsletter rail.</p></div><div style="display:grid; gap:10px;"><div style="background:var(--surface); border:1px solid var(--line); padding:12px; font-size:13px;"><strong>Related</strong><br/>&rarr; Accessible Forms<br/>&rarr; Speed Guide</div><button type="button" class="btn btn--sm" style="width:100%;">Subscribe</button></div></div></div></div>
+          <div class="v-pane" data-group="post" data-id="ps4" hidden><div class="stage-frame"><div style="background:var(--dark); color:#FFF; padding:36px 28px;"><div style="font-size:11.5px; color:var(--brand-soft);">FEATURE STORY</div><h2 style="margin:8px 0 6px; font-family:var(--font-h1); font-size:30px; max-width:22ch; line-height:1.1;">Inside the architecture of modern brand systems.</h2></div><div style="max-width:660px; margin:0 auto; padding:24px; font-size:14px; color:var(--ink-body);">Full-bleed dark editorial masthead creates dramatic magazine contrast before transitioning cleanly into white reading prose.</div></div></div>
+          <div class="v-pane" data-group="post" data-id="ps5" hidden><div class="stage-frame"><div style="padding:24px;"><div class="split-2" style="display:grid; grid-template-columns:1fr 1fr; gap:20px; padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:16px;"><div><h2 style="margin:0 0 6px; font-family:var(--font-h1); font-size:24px;">Executive Summary First</h2><p style="margin:0; font-size:13.5px; color:var(--ink-muted);">Structured takeaways above the fold for busy buyers and AI crawlers.</p></div><div style="background:var(--surface); border:1px solid var(--line); padding:14px; font-size:13px;"><strong>Key Takeaways</strong><ul style="margin:6px 0 0; padding-left:16px;"><li>Lock tokens upfront.</li><li>Verify desktop + mobile.</li></ul></div></div><div style="font-size:14px; color:var(--ink-body);">Supporting evidence and detailed methodology follow cleanly below.</div></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="post" data-id="ps1"><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V1 · 三栏 TOC 专业文档型</span></div><div class="split-3" style="display:grid; grid-template-columns:190px minmax(0,1fr) 230px; gap:24px; padding:26px;"><div style="border-top:2px solid var(--brand); padding-top:10px; font-size:12.5px; color:var(--ink-muted);"><strong style="color:var(--ink); display:block; margin-bottom:8px;">CONTENTS</strong><div style="display:grid; gap:6px;"><span>1. Key Principles</span><span>2. Benchmark Table</span><span>3. Checklist</span></div></div><div><h3 style="margin:0 0 10px; font-family:var(--font-h1); font-size:24px;">How structured design systems cut rework by 70%</h3><p style="font-size:14px; color:var(--ink-body); margin:0 0 12px;">Freezing typography, spacing, and components upfront keeps every article consistent.</p><table class="tbl tabular"><thead><tr><th>Metric</th><th>Ad-Hoc</th><th>VI 2.0</th></tr></thead><tbody><tr><td>Consistency</td><td>Drifts</td><td>100% Locked</td></tr></tbody></table></div><div style="background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); padding:16px;"><strong style="display:block; margin-bottom:6px; font-size:14px;">Download PDF</strong><button type="button" class="btn btn--sm" style="width:100%;">Get Free Copy</button></div></div></div></div>
-
-        <div class="v-pane" data-group="post" data-id="ps2" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V2 · 单栏居中沉浸社论型</span></div><div style="max-width:660px; margin:0 auto; padding:34px 24px;"><div style="text-align:center; margin-bottom:20px;"><div style="font-size:12px; color:var(--brand); font-weight:600;">EDITORIAL &middot; 6 MIN READ</div><h3 style="margin:8px 0 6px; font-family:var(--font-h1); font-size:30px; line-height:1.12;">Quiet restraint is the rarest signal of authority.</h3></div><div style="height:108px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; margin-bottom:18px; font-size:12px; color:var(--ink-muted);">16:9 EDITORIAL FEATURE PHOTO</div><blockquote style="margin:0; padding:14px 18px; border-left:3px solid var(--brand); background:var(--surface); font-size:14.5px;">“Clarity scales faster than decoration.”</blockquote></div></div></div>
-
-        <div class="v-pane" data-group="post" data-id="ps3" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V3 · 双栏内容营销型</span></div><div class="split-2" style="display:grid; grid-template-columns:1.5fr 0.75fr; gap:24px; padding:26px;"><div><div style="font-size:12px; color:var(--ink-muted);">Home / Blog / Strategy</div><h3 style="margin:6px 0 10px; font-family:var(--font-h1); font-size:25px;">Building a high-converting content hub</h3><p style="font-size:14px; color:var(--ink-body); margin:0;">Pair scannable headings with contextual internal links and a persistent right-hand newsletter rail.</p></div><div style="display:grid; gap:12px;"><div style="background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); padding:14px; font-size:13px;"><strong>Related</strong><div style="margin-top:6px;">&rarr; Accessible Forms<br/>&rarr; Speed Checklist</div></div><div style="background:var(--dark); color:#FFFFFF; border-radius:var(--card-r); padding:14px;"><button type="button" class="btn btn--inv btn--sm" style="width:100%;">Subscribe</button></div></div></div></div></div>
-
-        <div class="v-pane" data-group="post" data-id="ps4" hidden><div class="stage-frame"><div style="background:var(--dark); color:#FFFFFF; padding:40px 32px;"><div style="font-size:12px; color:var(--brand-soft); letter-spacing:0.1em;">FEATURE STORY &middot; DEC 2026</div><h3 style="margin:10px 0 8px; font-family:var(--font-h1); font-size:32px; max-width:22ch; line-height:1.1;">Inside the architecture of modern brand systems.</h3><div style="font-size:13px; opacity:0.75;">By Design Desk &middot; 8 min read</div></div><div style="max-width:680px; margin:0 auto; padding:28px 24px; font-size:14.5px; color:var(--ink-body);">Full-bleed dark editorial masthead creates dramatic magazine contrast before transitioning cleanly into high-legibility white reading prose.</div></div></div>
-
-        <div class="v-pane" data-group="post" data-id="ps5" hidden><div class="stage-frame"><div style="padding:28px;"><div class="split-2" style="display:grid; grid-template-columns:1fr 1fr; gap:24px; padding-bottom:22px; border-bottom:1px solid var(--line); margin-bottom:20px;"><div><h3 style="margin:0 0 8px; font-family:var(--font-h1); font-size:26px;">Executive Summary First</h3><p style="margin:0; font-size:14px; color:var(--ink-muted);">Ideal for busy B2B readers and AI search engines scanning key takeaways immediately.</p></div><div style="background:var(--surface); border:1px solid var(--line); border-radius:var(--card-r); padding:16px; font-size:13px;"><strong>Key Takeaways</strong><ul style="margin:8px 0 0; padding-left:16px;"><li>Lock tokens before page builds.</li><li>Verify desktop and mobile viewports.</li></ul></div></div><div style="max-width:65ch; font-size:14px; color:var(--ink-body);">Detailed supporting evidence and step-by-step analysis follow cleanly below the executive summary fold.</div></div></div></div>
-      </div>
-    </section>
-
-    <!-- 10 404 PAGE (5 DESIGNS) -->
-    <section id="m-404" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>10 · 404 错误恢复页</h2>
-            <p>提供 5 套错误恢复方案：极简排印、站内搜索卡、左右分栏导购、坐标诊断代码风与深色画廊兜底。</p>
+        <!-- 11 404 PAGE (5) -->
+        <section class="ds-panel" id="p-404" data-chap="III · Full-Page Templates" data-title="11 · 404 错误恢复页">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter III · Error Recovery</span><h1>404 错误恢复页</h1></div>
+            <p>提供 5 套品牌级 404 恢复设计，消除生硬默认报错页。</p>
           </div>
-          <div class="vp" role="group" aria-label="选择 404 页面方案">
-            <button type="button" aria-pressed="true" data-pick="p404" data-val="e1" data-label="V1 极简巨型排印404页">V1 极简排印</button>
-            <button type="button" aria-pressed="false" data-pick="p404" data-val="e2" data-label="V2 站内搜索+3恢复卡404页">V2 搜索+恢复卡</button>
-            <button type="button" aria-pressed="false" data-pick="p404" data-val="e3" data-label="V3 左右分栏热门直达404页">V3 左右分栏</button>
-            <button type="button" aria-pressed="false" data-pick="p404" data-val="e4" data-label="V4 工程坐标路径诊断404页">V4 工程诊断风</button>
-            <button type="button" aria-pressed="false" data-pick="p404" data-val="e5" data-label="V5 深色全屏画廊兜底404页">V5 深色画廊</button>
+          <div class="vp" role="group" aria-label="选择 404 方案">
+            <button type="button" aria-pressed="true" data-pick="p404" data-val="e1" data-short="V1" data-label="V1 极简巨型排印404页">V1 极简排印</button>
+            <button type="button" aria-pressed="false" data-pick="p404" data-val="e2" data-short="V2" data-label="V2 站内搜索+3恢复卡404页">V2 搜索+恢复卡</button>
+            <button type="button" aria-pressed="false" data-pick="p404" data-val="e3" data-short="V3" data-label="V3 左右分栏热门直达404页">V3 左右分栏</button>
+            <button type="button" aria-pressed="false" data-pick="p404" data-val="e4" data-short="V4" data-label="V4 工程坐标路径诊断404页">V4 工程诊断风</button>
+            <button type="button" aria-pressed="false" data-pick="p404" data-val="e5" data-short="V5" data-label="V5 深色全屏画廊兜底404页">V5 深色画廊</button>
           </div>
-        </div>
+          <div class="v-pane" data-group="p404" data-id="e1"><div class="stage-frame"><div style="padding:44px 24px; text-align:center;"><div class="tabular" style="font-family:var(--font-h1); font-size:clamp(3.6rem,7vw,5.6rem); line-height:1; color:var(--brand);">404</div><h2 style="margin:10px 0 8px; font-family:var(--font-h2); font-size:21px;">Page not found.</h2><button type="button" class="btn" data-goto="p-palette">Back to Homepage</button></div></div></div>
+          <div class="v-pane" data-group="p404" data-id="e2" hidden><div class="stage-frame"><div style="padding:32px 24px; text-align:center;"><h2 style="margin:0 0 14px; font-family:var(--font-h1); font-size:25px;">Let’s get you back on track.</h2><div style="display:flex; max-width:400px; margin:0 auto 18px; gap:8px;"><input type="search" aria-label="404 search" placeholder="搜索产品或文档..." style="flex:1; height:40px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface);" /><button type="button" class="btn btn--sm">Search</button></div><div class="grid-3" style="text-align:left;"><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Products</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Journal</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Support</strong></div></div></div></div></div>
+          <div class="v-pane" data-group="p404" data-id="e3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1fr 1fr;"><div style="background:var(--dark); color:#FFF; padding:32px 24px;"><div class="tabular" style="font-family:var(--font-h1); font-size:48px; color:var(--brand-soft);">404</div><h2 style="margin:8px 0; font-size:20px;">This link has expired.</h2><button type="button" class="btn btn--inv btn--sm">Contact Desk</button></div><div style="padding:28px 24px; display:grid; gap:8px; align-content:center; font-size:13.5px;"><div style="padding:10px; border:1px solid var(--line);">01 &middot; Homepage &rarr;</div><div style="padding:10px; border:1px solid var(--line);">02 &middot; Catalog &rarr;</div><div style="padding:10px; border:1px solid var(--line);">03 &middot; Contact &rarr;</div></div></div></div></div>
+          <div class="v-pane" data-group="p404" data-id="e4" hidden><div class="stage-frame"><div style="padding:32px 24px; font-family:ui-monospace, Consolas, monospace; font-size:13px; background:var(--surface);"><div style="color:var(--brand); margin-bottom:8px;">STATUS: 404_NOT_FOUND &middot; ROUTE_UNRESOLVED</div><div style="padding:12px; background:var(--bg); border:1px solid var(--line); margin-bottom:14px;">Requested path does not match an active route.</div><button type="button" class="btn btn--sm" data-goto="p-palette">cd /home</button></div></div></div>
+          <div class="v-pane" data-group="p404" data-id="e5" hidden><div class="stage-frame"><div style="background:var(--floor); color:#FFF; padding:44px 28px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:18px;"><div><div style="font-size:11.5px; color:var(--brand-soft);">ARCHIVE 404</div><h2 style="margin:8px 0 0; font-family:var(--font-h1); font-size:28px; max-width:16ch;">The space you seek is elsewhere.</h2></div><button type="button" class="btn btn--inv" data-goto="p-palette">Return to Gallery &rarr;</button></div></div></div>
+        </section>
 
-        <div class="v-pane" data-group="p404" data-id="e1"><div class="stage-frame"><div style="padding:48px 24px; text-align:center;"><div class="tabular" style="font-family:var(--font-h1); font-size:clamp(3.8rem,7vw,6rem); line-height:1; color:var(--brand);">404</div><h3 style="margin:10px 0 8px; font-family:var(--font-h2); font-size:22px;">Page not found.</h3><p style="margin:0 auto 18px; max-width:42ch; color:var(--ink-muted); font-size:14px;">The address you visited may have moved.</p><a href="#m-palette" class="btn">Back to Homepage</a></div></div></div>
-
-        <div class="v-pane" data-group="p404" data-id="e2" hidden><div class="stage-frame"><div style="padding:36px 28px; text-align:center;"><div class="tabular" style="font-size:12.5px; color:var(--brand); font-weight:600;">ERROR 404</div><h3 style="margin:6px 0 14px; font-family:var(--font-h1); font-size:26px;">Let’s get you back on track.</h3><div style="display:flex; max-width:420px; margin:0 auto 20px; gap:8px;"><input type="search" aria-label="404 search" placeholder="搜索产品、文章或文档..." style="flex:1; height:40px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface);" /><button type="button" class="btn btn--sm">Search</button></div><div class="grid-3" style="max-width:740px; margin:0 auto; text-align:left;"><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Products</strong><div style="font-size:12px; color:var(--ink-muted);">Explore active catalog</div></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Journal</strong><div style="font-size:12px; color:var(--ink-muted);">Guides &amp; FAQ</div></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Support</strong><div style="font-size:12px; color:var(--ink-muted);">Talk to our team</div></div></div></div></div></div>
-
-        <div class="v-pane" data-group="p404" data-id="e3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1fr 1fr;"><div style="background:var(--dark); color:#FFFFFF; padding:36px 28px;"><div class="tabular" style="font-family:var(--font-h1); font-size:52px; line-height:1; color:var(--brand-soft);">404</div><h3 style="margin:10px 0 8px; font-family:var(--font-h2); font-size:21px;">This link has expired.</h3><button type="button" class="btn btn--inv btn--sm" style="margin-top:8px;">Contact Desk</button></div><div style="padding:32px 28px; display:grid; gap:10px; align-content:center; font-size:13.5px;"><div style="padding:10px 12px; border:1px solid var(--line); border-radius:var(--card-r);">01 &middot; Homepage &rarr;</div><div style="padding:10px 12px; border:1px solid var(--line); border-radius:var(--card-r);">02 &middot; Product Catalog &rarr;</div><div style="padding:10px 12px; border:1px solid var(--line); border-radius:var(--card-r);">03 &middot; Request Quote &rarr;</div></div></div></div></div>
-
-        <div class="v-pane" data-group="p404" data-id="e4" hidden><div class="stage-frame"><div style="padding:36px 28px; font-family:ui-monospace, Consolas, monospace; font-size:13px; background:var(--surface);"><div style="color:var(--brand); margin-bottom:8px;">STATUS: 404_NOT_FOUND &middot; ROUTE_UNRESOLVED</div><div style="padding:14px; background:var(--bg); border:1px solid var(--line); margin-bottom:18px;">Requested path does not match an active route. Check URL spelling or return to root index.</div><div class="btn-row"><a href="#m-palette" class="btn btn--sm">cd /home</a><a href="#m-form" class="btn btn--outline btn--sm">Report broken link</a></div></div></div></div>
-
-        <div class="v-pane" data-group="p404" data-id="e5" hidden><div class="stage-frame"><div style="background:var(--floor); color:#FFFFFF; padding:52px 32px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:20px;"><div><div style="font-size:12px; color:var(--brand-soft); letter-spacing:0.14em;">ARCHIVE 404</div><h3 style="margin:8px 0 0; font-family:var(--font-h1); font-size:32px; max-width:16ch; line-height:1.1;">The space you are looking for is elsewhere.</h3></div><a href="#m-palette" class="btn btn--inv">Return to Gallery &rarr;</a></div></div></div>
-      </div>
-    </section>
-
-    <!-- 11 THANK YOU PAGE (5 DESIGNS) -->
-    <section id="m-ty" class="mod">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>11 · 提交确认页（Thank You Page）</h2>
-            <p>提供 5 套表单提交后的承接页面：三步预期轴、资料下载、双栏即时预约、摘要收据核对单与精选内容延展。</p>
+        <!-- 12 THANK YOU PAGE (5) -->
+        <section class="ds-panel" id="p-ty" data-chap="III · Full-Page Templates" data-title="12 · 提交确认页 Thank You">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter III · Conversion Confirmation</span><h1>提交确认页（Thank You Page）</h1></div>
+            <p>提供 5 套表单提交后的高信任承接策略，提升留资后二次转化效率。</p>
           </div>
           <div class="vp" role="group" aria-label="选择 Thank You 方案">
-            <button type="button" aria-pressed="true" data-pick="ty" data-val="ty1" data-label="V1 回执号+3步预期时间轴ThankYou页">V1 三步时间轴</button>
-            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty2" data-label="V2 极简居中+资料即刻下载ThankYou页">V2 资料下载</button>
-            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty3" data-label="V3 双栏确认+即时预约快车道ThankYou页">V3 即时预约</button>
-            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty4" data-label="V4 提交摘要核对收据单ThankYou页">V4 摘要收据单</button>
-            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty5" data-label="V5 确认+精选案例与文章延展ThankYou页">V5 案例推荐延展</button>
+            <button type="button" aria-pressed="true" data-pick="ty" data-val="ty1" data-short="V1" data-label="V1 回执号+3步预期时间轴ThankYou页">V1 三步时间轴</button>
+            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty2" data-short="V2" data-label="V2 极简居中+资料即刻下载ThankYou页">V2 资料下载</button>
+            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty3" data-short="V3" data-label="V3 双栏确认+即时预约快车道ThankYou页">V3 即时预约</button>
+            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty4" data-short="V4" data-label="V4 提交摘要核对收据单ThankYou页">V4 摘要收据单</button>
+            <button type="button" aria-pressed="false" data-pick="ty" data-val="ty5" data-short="V5" data-label="V5 确认+精选案例与文章延展ThankYou页">V5 案例推荐延展</button>
           </div>
+          <div class="v-pane" data-group="ty" data-id="ty1"><div class="stage-frame"><div style="padding:28px;"><div class="al al--ok" style="margin-bottom:14px;"><span><strong>Confirmed</strong> &middot; Ref <code class="tabular">#REQ-2026-4821</code></span><strong>OK</strong></div><h2 style="margin:0 0 12px; font-family:var(--font-h1); font-size:24px;">Thank you — here is what happens next.</h2><div class="grid-3"><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>01 · 2H Review</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>02 · 12H Proposal</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>03 · Kickoff</strong></div></div></div></div></div>
+          <div class="v-pane" data-group="ty" data-id="ty2" hidden><div class="stage-frame"><div style="padding:40px 24px; text-align:center;"><div style="width:46px; height:46px; margin:0 auto 10px; border-radius:50%; background:var(--ok-b); border:1px solid var(--ok-l); color:var(--ok-t); display:grid; place-items:center; font-size:20px; font-weight:700;">&#10003;</div><h2 style="margin:0 0 8px; font-family:var(--font-h1); font-size:24px;">We’ve received your request.</h2><div class="btn-row" style="justify-content:center; margin-top:16px;"><button type="button" class="btn" data-toast="下载 2026 手册（演示）">Download 2026 PDF</button></div></div></div></div>
+          <div class="v-pane" data-group="ty" data-id="ty3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.1fr 0.9fr;"><div style="padding:28px;"><div style="font-size:12px; color:var(--ok-t); font-weight:600;">CONFIRMED &middot; #REQ-2026-4821</div><h2 style="margin:8px 0; font-family:var(--font-h1); font-size:23px;">Thank you for reaching out.</h2></div><div style="background:var(--surface); border-left:1px solid var(--line); padding:24px; display:grid; gap:10px;"><button type="button" class="btn" style="width:100%;" data-toast="打开 15 分钟预约（演示）">Book 15-Min Call</button><button type="button" class="btn btn--outline" style="width:100%;" data-toast="打开即时沟通（演示）">Message via WhatsApp</button></div></div></div></div>
+          <div class="v-pane" data-group="ty" data-id="ty4" hidden><div class="stage-frame"><div style="padding:28px; max-width:600px; margin:0 auto;"><h2 style="margin:0 0 12px; font-family:var(--font-h1); font-size:23px;">Request Receipt Summary</h2><table class="tbl tabular"><tbody><tr><th>Reference</th><td>#REQ-2026-4821</td></tr><tr><th>SLA</th><td>Response within 12 business hours</td></tr></tbody></table></div></div></div>
+          <div class="v-pane" data-group="ty" data-id="ty5" hidden><div class="stage-frame"><div style="padding:28px;"><h2 style="margin:0 0 16px; font-family:var(--font-h1); font-size:23px;">While you wait, explore selected client stories.</h2><div class="grid-3"><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Case 01 &rarr;</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Case 02 &rarr;</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Buyer Guide &rarr;</strong></div></div></div></div></div>
+        </section>
+
+        <!-- 13 SIGN-OFF & EXPORT -->
+        <section class="ds-panel" id="p-signoff" data-chap="IV · Review & Sign-Off" data-title="13 · 定稿总览与规范导出">
+          <div class="p-head">
+            <div><span class="p-kicker">Chapter IV · Freeze &amp; Handover</span><h1>定稿方案确认与规范导出</h1></div>
+            <p>复制下方实时汇总的 11 项定稿指令发给 AI，即可进入 Stage 3 生成 15 面板最终审阅版、生产 Token 与站点专属 Skill。</p>
+          </div>
+          <div class="signoff">
+            <strong style="font-size:14.5px;">已选定的 11 项视觉与结构标准：</strong>
+            <div class="summary-chips" id="summaryChips"></div>
+            <div class="fld" style="margin-bottom:14px;">
+              <label for="userNote">补充说明（可选：如品牌名称、指定主色 Hex、禁用红线或 PPT / A4 需求）</label>
+              <input id="userNote" type="text" placeholder="例如：品牌名 NOVA STUDIO，主色锁定 #1E3A5F，同步输出 15 面板单文件最终审阅版与 PPT 句型。" />
+            </div>
+            <label for="exportPrompt" style="display:block; font-size:12px; color:var(--ink-muted); margin-bottom:6px;">定稿指令（自动实时同步）：</label>
+            <textarea id="exportPrompt" class="prompt-out" readonly></textarea>
+            <div class="btn-row" style="margin-top:14px;">
+              <button type="button" class="btn" id="copyBtn">复制定稿指令</button>
+              <span style="font-size:13px; color:var(--ink-muted);">发送后自动冻结 BRAND_VI_SYSTEM.md、tokens.css、最终审阅版 HTML、专属 Skill 并同步 AGENTS.md。</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Prev / Next Chapter Navigation -->
+        <div class="ds-pager">
+          <button type="button" class="btn btn--outline btn--sm" id="prevPanelBtn">&larr; 上一节</button>
+          <span class="tabular" id="pagerStatus" style="font-size:12.5px; color:var(--ink-muted);">01 / 13</span>
+          <button type="button" class="btn btn--sm" id="nextPanelBtn">下一节 &rarr;</button>
         </div>
-
-        <div class="v-pane" data-group="ty" data-id="ty1"><div class="stage-frame"><div style="padding:32px;"><div class="al al--ok" style="margin-bottom:16px;"><span><strong>Submission Confirmed</strong> &middot; Ref <code class="tabular">#REQ-2026-4821</code></span><strong>OK</strong></div><h3 style="margin:0 0 8px; font-family:var(--font-h1); font-size:26px;">Thank you — here is what happens next.</h3><div class="grid-3" style="margin-block:18px;"><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><div class="tabular" style="font-size:11.5px; color:var(--brand); font-weight:600;">01 &middot; 2 HOURS</div><strong>Brief Review</strong></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><div class="tabular" style="font-size:11.5px; color:var(--brand); font-weight:600;">02 &middot; 12 HOURS</div><strong>Tailored Proposal</strong></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><div class="tabular" style="font-size:11.5px; color:var(--brand); font-weight:600;">03 &middot; KICKOFF</div><strong>Sample / Launch</strong></div></div><a href="#m-palette" class="btn btn--outline btn--sm">Back to Homepage</a></div></div></div>
-
-        <div class="v-pane" data-group="ty" data-id="ty2" hidden><div class="stage-frame"><div style="padding:44px 28px; text-align:center;"><div style="width:48px; height:48px; margin:0 auto 12px; border-radius:50%; background:var(--ok-b); border:1px solid var(--ok-l); color:var(--ok-t); display:grid; place-items:center; font-size:20px; font-weight:700;">&#10003;</div><h3 style="margin:0 0 8px; font-family:var(--font-h1); font-size:26px;">We’ve received your request.</h3><p style="margin:0 auto 20px; max-width:44ch; color:var(--ink-muted); font-size:14px;">Download our 2026 lookbook &amp; specification handbook while we prepare your reply.</p><div class="btn-row" style="justify-content:center;"><button type="button" class="btn" data-toast="开始下载 2026 手册（演示）">Download 2026 PDF</button><a href="#m-palette" class="btn btn--outline">Return Home</a></div></div></div></div>
-
-        <div class="v-pane" data-group="ty" data-id="ty3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.1fr 0.9fr;"><div style="padding:32px;"><div style="font-size:12px; color:var(--ok-t); font-weight:600;">CONFIRMED &middot; #REQ-2026-4821</div><h3 style="margin:8px 0 10px; font-family:var(--font-h1); font-size:24px;">Thank you for reaching out.</h3><p style="font-size:14px; color:var(--ink-body); margin:0;">Need a faster answer today? Use the direct booking or chat channel on the right.</p></div><div style="background:var(--surface); border-left:1px solid var(--line); padding:28px; display:grid; gap:10px; align-content:center;"><button type="button" class="btn" style="width:100%;" data-toast="打开 15 分钟在线预约（演示）">Book 15-Min Call</button><button type="button" class="btn btn--outline" style="width:100%;" data-toast="打开即时聊天（演示）">Message via WhatsApp</button></div></div></div></div>
-
-        <div class="v-pane" data-group="ty" data-id="ty4" hidden><div class="stage-frame"><div style="padding:32px; max-width:640px; margin:0 auto;"><h3 style="margin:0 0 14px; font-family:var(--font-h1); font-size:24px;">Request Receipt Summary</h3><table class="tbl tabular" style="margin-bottom:18px;"><tbody><tr><th>Reference</th><td>#REQ-2026-4821</td></tr><tr><th>Submitted At</th><td>2026-12-06 09:30 GMT+8</td></tr><tr><th>Topic</th><td>Custom Proposal &amp; Specification</td></tr><tr><th>SLA</th><td>Response within 12 business hours</td></tr></tbody></table><div class="btn-row"><button type="button" class="btn btn--outline btn--sm" data-toast="已复制回执编号">Copy Receipt ID</button><a href="#m-palette" class="btn btn--sm">Done</a></div></div></div></div>
-
-        <div class="v-pane" data-group="ty" data-id="ty5" hidden><div class="stage-frame"><div style="padding:32px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:18px; border-bottom:1px solid var(--line); margin-bottom:20px;"><div><strong style="color:var(--ok-t); font-size:12.5px;">THANK YOU &middot; REQUEST RECEIVED</strong><h3 style="margin:4px 0 0; font-family:var(--font-h1); font-size:24px;">While you wait, explore selected client stories.</h3></div><a href="#m-palette" class="btn btn--outline btn--sm">Home</a></div><div class="grid-3"><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Case Study 01</strong><div style="font-size:12.5px; color:var(--ink-muted); margin-top:4px;">Global rollout in 30 days &rarr;</div></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Case Study 02</strong><div style="font-size:12.5px; color:var(--ink-muted); margin-top:4px;">Enterprise system redesign &rarr;</div></div><div style="padding:14px; border:1px solid var(--line); border-radius:var(--card-r); background:var(--surface);"><strong>Buyer Guide</strong><div style="font-size:12.5px; color:var(--ink-muted); margin-top:4px;">2026 specification checklist &rarr;</div></div></div></div></div></div>
-      </div>
-    </section>
-
-    <!-- 12 SIGN-OFF -->
-    <section id="sec-signoff" class="mod mod--alt">
-      <div class="wrap">
-        <div class="mod-head">
-          <div>
-            <h2>12 · 定稿方案确认与规范导出</h2>
-            <p>以下汇总您选定的 11 项视觉与页面结构标准。复制定稿指令发送给 AI，即可冻结为正式品牌规范与站点专属 Skill。</p>
-          </div>
-        </div>
-        <div class="signoff">
-          <strong style="font-size:14.5px;">已选定的 11 项视觉与结构标准：</strong>
-          <div class="summary-chips" id="summaryChips"></div>
-          <div class="fld" style="margin-bottom:14px;">
-            <label for="userNote">补充说明（可选：如品牌名称、指定主色 Hex、特殊禁用项或 PPT / A4 延展需求）</label>
-            <input id="userNote" type="text" placeholder="例如：品牌名 NOVA STUDIO，主色锁定 #1E3A5F，同步输出 16:9 客户提案 PPT 规范。" />
-          </div>
-          <label for="exportPrompt" style="display:block; font-size:12px; color:var(--ink-muted); margin-bottom:6px;">定稿指令（随上方选择实时更新）：</label>
-          <textarea id="exportPrompt" class="prompt-out" readonly></textarea>
-          <div class="btn-row" style="margin-top:14px;">
-            <button type="button" class="btn" id="copyBtn">复制定稿指令</button>
-            <span style="font-size:13px; color:var(--ink-muted);">发回对话框后，AI 将生成 BRAND_VI_SYSTEM.md、tokens.css、站点专属 Skill 并同步至 AGENTS.md。</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+      </main>
+    </div>
+  </div>
 
   <dialog id="quickModal" class="wb-dlg" closedby="any" aria-labelledby="qmTitle">
     <div style="display:flex; justify-content:space-between; align-items:center; padding:16px 20px; border-bottom:1px solid var(--line);">
@@ -666,18 +667,19 @@
       <form method="dialog"><button type="submit" value="cancel" aria-label="Close" class="btn btn--outline btn--sm">&times;</button></form>
     </div>
     <div style="padding:20px;">
-      <p style="margin:0 0 14px; font-size:14px; color:var(--ink-body);">所有弹窗自动继承您当前选定的色彩、字体与按钮几何标准。</p>
+      <p style="margin:0 0 14px; font-size:14px; color:var(--ink-body);">所有弹窗自动继承当前选定的色彩、字体与按钮几何标准。</p>
       <form method="dialog" style="text-align:right;"><button type="submit" value="ok" class="btn btn--sm">关闭</button></form>
     </div>
   </dialog>
 
   <div id="wbToast" class="toast" role="status" aria-live="polite"></div>
+  <div id="wbAnnouncer" class="sr-only" aria-live="polite"></div>
 
   <script>
     (function () {
       const paletteSwatches = {
         p1: [{ n:'Canvas', h:'#FFFFFF' }, { n:'Plaster', h:'#F6F6F3' }, { n:'Mineral Olive', h:'#3D473C' }, { n:'Basalt', h:'#1A1E19' }],
-        p2: [{ n:'White', h:'#FFFFFF' }, { n:'Gallery Grey', h:'#F9F9F9' }, { n:'Pure Black', h:'#000000' }, { n:'Warm Taupe', h:'#8B7355' }],
+        p2: [{ n:'White', h:'#FFFFFF' }, { n:'Limestone', h:'#FAF8F4' }, { n:'Charcoal', h:'#141413' }, { n:'Warm Taupe', h:'#8B7355' }],
         p3: [{ n:'White', h:'#FFFFFF' }, { n:'Cloud Slate', h:'#F7F8FA' }, { n:'Deep Teal', h:'#0F766E' }, { n:'Slate 900', h:'#0F172A' }],
         p4: [{ n:'Warm White', h:'#FDFCFB' }, { n:'Sandstone', h:'#F4F0EA' }, { n:'Terracotta', h:'#9C523B' }, { n:'Espresso', h:'#231F1D' }],
         p5: [{ n:'White', h:'#FFFFFF' }, { n:'Ice Grey', h:'#F4F6F9' }, { n:'Oxford Navy', h:'#1E3A5F' }, { n:'Deep Navy', h:'#112238' }],
@@ -685,30 +687,89 @@
       };
 
       const state = {
-        palette: 'V1 建筑矿物绿(75/15/10)',
-        font: 'V1 轻字重建筑无衬线(Inter Tight+Inter)',
-        motif: 'V1 正交蓝图折线格(5线折角)',
-        btn: 'V1 0px尖锐直角零投影',
-        header: 'V1 极简单行悬浮Header',
-        hero: 'V1 全出血沉浸左下锚定Hero',
-        form: 'V1 双列框式商务表单',
-        footer: 'V1 深底4列权威商业页脚',
-        post: 'V1 三栏TOC专业文档Post',
-        p404: 'V1 极简巨型排印404页',
+        palette: 'V1 建筑矿物绿(75/15/10)', font: 'V1 轻字重建筑无衬线(Inter Tight+Inter)',
+        motif: 'V1 正交蓝图折线格(5线折角)', btn: 'V1 0px尖锐直角零投影',
+        header: 'V1 极简单行悬浮Header', hero: 'V1 全出血沉浸左下锚定Hero',
+        form: 'V1 双列框式商务表单', footer: 'V1 深底4列权威商业页脚',
+        post: 'V1 三栏TOC+GEO直答盒专业文档Post', p404: 'V1 极简巨型排印404页',
         ty: 'V1 回执号+3步预期时间轴ThankYou页'
       };
-
       const labelsMap = { palette:'色彩', font:'排印', motif:'辅助图形', btn:'按钮与几何', header:'导航栏', hero:'首屏构图', form:'表单体系', footer:'页脚', post:'文章详情', p404:'404页面', ty:'确认页' };
+
+      const panels = Array.from(document.querySelectorAll('.ds-panel'));
+      const navBtns = Array.from(document.querySelectorAll('.ds-nav__btn'));
+      const sidebar = document.getElementById('dsSidebar');
+      const canvas = document.getElementById('dsCanvas');
+      const announcer = document.getElementById('wbAnnouncer');
+      let currentIdx = 0;
 
       const toast = document.getElementById('wbToast');
       let tmr = null;
       function showToast(msg) {
-        toast.textContent = msg;
-        toast.classList.add('is-show');
-        clearTimeout(tmr);
-        tmr = setTimeout(() => toast.classList.remove('is-show'), 2200);
+        toast.textContent = msg; toast.classList.add('is-show');
+        announcer.textContent = msg;
+        clearTimeout(tmr); tmr = setTimeout(() => toast.classList.remove('is-show'), 2200);
       }
 
+      function showPanel(id) {
+        const idx = panels.findIndex(p => p.id === id);
+        if (idx < 0) return;
+        currentIdx = idx;
+        panels.forEach((p, i) => p.classList.toggle('is-active', i === idx));
+        navBtns.forEach(b => {
+          if (b.getAttribute('data-panel') === id) b.setAttribute('aria-current', 'page');
+          else b.removeAttribute('aria-current');
+        });
+        document.getElementById('activeChap').textContent = panels[idx].getAttribute('data-chap');
+        document.getElementById('activeTitle').textContent = panels[idx].getAttribute('data-title');
+        document.getElementById('pagerStatus').textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(panels.length).padStart(2, '0');
+        document.getElementById('prevPanelBtn').disabled = idx === 0;
+        document.getElementById('nextPanelBtn').disabled = idx === panels.length - 1;
+        sidebar.classList.remove('is-open');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      navBtns.forEach(b => b.addEventListener('click', () => showPanel(b.getAttribute('data-panel'))));
+      document.querySelectorAll('[data-goto]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); showPanel(el.getAttribute('data-goto')); }));
+      document.getElementById('prevPanelBtn').addEventListener('click', () => { if (currentIdx > 0) showPanel(panels[currentIdx - 1].id); });
+      document.getElementById('nextPanelBtn').addEventListener('click', () => { if (currentIdx < panels.length - 1) showPanel(panels[currentIdx + 1].id); });
+      document.getElementById('sideOpenBtn').addEventListener('click', () => sidebar.classList.add('is-open'));
+      document.getElementById('sideCloseBtn').addEventListener('click', () => sidebar.classList.remove('is-open'));
+
+      // Viewport Simulator (Desktop / 768px / 390px) & LTR/RTL Toggle
+      function setViewport(vp) {
+        canvas.classList.remove('vp-tablet', 'vp-mobile');
+        if (vp === 'tablet') { canvas.classList.add('vp-tablet'); document.getElementById('vpLabel').textContent = 'TABLET PREVIEW · 768PX'; }
+        if (vp === 'mobile') { canvas.classList.add('vp-mobile'); document.getElementById('vpLabel').textContent = 'MOBILE PREVIEW · 390PX'; }
+        document.querySelectorAll('[data-vp]').forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-vp') === vp)));
+      }
+      document.querySelectorAll('[data-vp]').forEach(b => b.addEventListener('click', () => setViewport(b.getAttribute('data-vp'))));
+      document.getElementById('vpExitBtn').addEventListener('click', () => setViewport('desktop'));
+      document.querySelectorAll('[data-dir]').forEach(b => b.addEventListener('click', () => {
+        const d = b.getAttribute('data-dir');
+        canvas.setAttribute('dir', d);
+        document.querySelectorAll('[data-dir]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        showToast(d === 'rtl' ? '已切换至 AR RTL 从右到左预览' : '已恢复 LTR 从左到右预览');
+      }));
+
+      // Motion Lab
+      let motionOn = false;
+      document.getElementById('runMotionBtn').addEventListener('click', () => {
+        motionOn = !motionOn;
+        document.getElementById('dotLux').classList.toggle('is-go', motionOn);
+        document.getElementById('dotBounce').classList.toggle('is-go', motionOn);
+      });
+
+      // Floating Chat Tabs
+      document.querySelectorAll('[data-chat]').forEach(b => b.addEventListener('click', () => {
+        const c = b.getAttribute('data-chat');
+        document.getElementById('chatTabWa').setAttribute('aria-pressed', String(c === 'wa'));
+        document.getElementById('chatTabWc').setAttribute('aria-pressed', String(c === 'wc'));
+        document.getElementById('chatPaneWa').hidden = c !== 'wa';
+        document.getElementById('chatPaneWc').hidden = c !== 'wc';
+      }));
+
+      // Palette Cards & Variant Pickers
       function renderPaletteCards(pKey) {
         const box = document.getElementById('paletteCards');
         box.innerHTML = paletteSwatches[pKey].map(s =>
@@ -717,13 +778,11 @@
           '<div style="padding:10px 12px;"><strong style="display:block; font-size:13px;">' + s.n + '</strong><span class="tabular" style="font-size:12px; color:var(--brand);">' + s.h + '</span></div>' +
           '</button>'
         ).join('');
-        box.querySelectorAll('[data-copy]').forEach(b => {
-          b.addEventListener('click', () => {
-            const hex = b.getAttribute('data-copy');
-            if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
-            showToast('已复制色值 ' + hex);
-          });
-        });
+        box.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
+          const hex = b.getAttribute('data-copy');
+          if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
+          showToast('已复制色值 ' + hex);
+        }));
       }
 
       function syncSummary() {
@@ -732,7 +791,7 @@
         ).join('');
         const note = document.getElementById('userNote').value.trim();
         const lines = [
-          '我已在 Brand VI Architect 选型工作台确认以下品牌视觉与页面结构标准，请进入 Stage 3 定稿冻结：',
+          '我已在 Brand VI Architect v5.0 选型工作台确认以下品牌视觉与页面结构标准，请进入 Stage 3 定稿冻结（并交付 4 大章 15 面板单文件最终审阅版）：',
           '- 色彩体系：' + state.palette,
           '- 排印与字阶：' + state.font,
           '- 辅助图形：' + state.motif + '（含 5 项取景约束 + <48px Favicon 75% 补偿）',
@@ -746,40 +805,37 @@
           '- 提交确认页（Thank You）：' + state.ty
         ];
         if (note) lines.push('- 补充说明：' + note);
-        lines.push('请归档旧冲突设计文档，生成最终版 vi-system/BRAND_VI_SYSTEM.md、vi-system/tokens.css、定稿版 vi-system/index.html、站点专属 SKILL.md，并同步写入本项目 AGENTS.md / CLAUDE.md。');
+        lines.push('请归档旧冲突设计文档，生成最终版 vi-system/BRAND_VI_SYSTEM.md、vi-system/tokens.css、单文件最终审阅版 vi-system/index.html、站点专属 SKILL.md，并同步写入本项目 AGENTS.md / CLAUDE.md。');
         document.getElementById('exportPrompt').value = lines.join('\n');
       }
 
-      document.querySelectorAll('[data-pick]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const group = btn.getAttribute('data-pick');
-          const val = btn.getAttribute('data-val');
-          const lbl = btn.getAttribute('data-label');
-          document.querySelectorAll('[data-pick="' + group + '"]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-          state[group] = lbl;
-          if (group === 'palette') { document.documentElement.setAttribute('data-palette', val); renderPaletteCards(val); }
-          else if (group === 'font') { document.documentElement.setAttribute('data-font', val); }
-          else if (group === 'btn') { document.documentElement.setAttribute('data-btn', val); }
-          else {
-            document.querySelectorAll('.v-pane[data-group="' + group + '"]').forEach(p => { p.hidden = p.getAttribute('data-id') !== val; });
-          }
-          syncSummary();
-        });
-      });
+      document.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
+        const group = btn.getAttribute('data-pick');
+        const val = btn.getAttribute('data-val');
+        const lbl = btn.getAttribute('data-label');
+        const shortV = btn.getAttribute('data-short');
+        document.querySelectorAll('[data-pick="' + group + '"]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        const badge = document.querySelector('[data-badge="' + group + '"]');
+        if (badge && shortV) badge.textContent = shortV;
+        state[group] = lbl;
+        if (group === 'palette') { document.documentElement.setAttribute('data-palette', val); renderPaletteCards(val); }
+        else if (group === 'font') { document.documentElement.setAttribute('data-font', val); }
+        else if (group === 'btn') { document.documentElement.setAttribute('data-btn', val); }
+        else { document.querySelectorAll('.v-pane[data-group="' + group + '"]').forEach(p => { p.hidden = p.getAttribute('data-id') !== val; }); }
+        syncSummary();
+      }));
 
-      // Interactive 3-Step Form Wizard (V5)
-      document.querySelectorAll('[data-wiz-go]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const step = btn.getAttribute('data-wiz-go');
-          ['1', '2', '3'].forEach(s => {
-            document.getElementById('wizStep' + s).hidden = s !== step;
-            const ind = document.getElementById('wizInd' + s);
-            ind.style.borderBottomColor = s === step ? 'var(--brand)' : 'var(--line)';
-            ind.style.color = s === step ? 'var(--brand)' : 'var(--ink-muted)';
-            ind.style.fontWeight = s === step ? '600' : '400';
-          });
+      // 3-Step Form Wizard
+      document.querySelectorAll('[data-wiz-go]').forEach(btn => btn.addEventListener('click', () => {
+        const step = btn.getAttribute('data-wiz-go');
+        ['1','2','3'].forEach(s => {
+          document.getElementById('wizStep' + s).hidden = s !== step;
+          const ind = document.getElementById('wizInd' + s);
+          ind.style.borderBottomColor = s === step ? 'var(--brand)' : 'var(--line)';
+          ind.style.color = s === step ? 'var(--brand)' : 'var(--ink-muted)';
+          ind.style.fontWeight = s === step ? '600' : '400';
         });
-      });
+      }));
 
       document.getElementById('userNote').addEventListener('input', syncSummary);
       document.getElementById('copyBtn').addEventListener('click', () => {
@@ -788,15 +844,16 @@
         showToast('定稿指令已复制。');
       });
       document.querySelectorAll('[data-toast]').forEach(b => b.addEventListener('click', () => showToast(b.getAttribute('data-toast'))));
-
       if (!('commandForElement' in HTMLButtonElement.prototype)) {
-        document.querySelectorAll('[data-open-dialog]').forEach(b => {
-          b.addEventListener('click', () => { const d = document.getElementById(b.getAttribute('data-open-dialog')); if (d && !d.open) d.showModal(); });
-        });
+        document.querySelectorAll('[data-open-dialog]').forEach(b => b.addEventListener('click', () => {
+          const d = document.getElementById(b.getAttribute('data-open-dialog'));
+          if (d && !d.open) d.showModal();
+        }));
       }
 
       renderPaletteCards('p1');
       syncSummary();
+      showPanel('p-palette');
     })();
   </script>
 </body>
