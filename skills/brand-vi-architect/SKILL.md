@@ -60,24 +60,28 @@ description: >-
 
 ---
 
-## Stage 2：生成可交互 HTML 选型确认工作台（Interactive HTML Workbench）
+## Stage 2：生成可交互 HTML 全量选型确认工作台（Interactive HTML Workbench）
 
-拿到访谈答案后，结合 [references/industry-archetypes.md](./references/industry-archetypes.md) 与 [references/supergraphic-math-rules.md](./references/supergraphic-math-rules.md)，在项目内生成 **`vi-system/index.html`**（单文件独立可双击打开，零构建、零外部断链图）。
+拿到访谈答案后，结合 [industry-archetypes.md](./references/industry-archetypes.md)、[supergraphic-math-rules.md](./references/supergraphic-math-rules.md) 与 [frontend-system-checklist.md](./references/frontend-system-checklist.md)，在项目内生成 **`vi-system/index.html`**（单文件独立可双击打开，零构建、零裂图）。
 
-该 HTML 必须包含以下 **7 大交互板块 + 顶部选型栏 + 底部签字确认导出器**：
+**⛔ 专业前端全量交付铁律（严禁偷工减料！）**：工作台绝不能只画几个色块和按钮，必须完整呈现以下 **12 大专业前端维度 + 顶部选型栏 + 底部签字导出器**：
 
-1. **顶部交互选型栏**：提供 **2–3 套有明显差异的视觉方向预设（A / B / C）** + **字体声线切换**，用户点击按钮即可整页实时预览配色、排印、圆角、阴影与辅助图形的变化。
-2. **VI · 01 标志数学网格与小尺寸补偿**：以基准单位 `X` / `H` 标注安全净空（`≥ 0.5X`）、最小屏幕尺寸，以及 **`<48px`（如 `32px` Favicon）强制切单标并放大至 `75%`** 的视觉补偿示范。
-3. **VI · 02 色彩比例尺与语义状态色**：展示主色比例条（如 `75/15/10` 或 `80/18/2`）、一键复制色卡（附 WCAG AA/AAA 对比度标识）、4 态语义色（Success / Warning / Error / Info）及**明确禁用色红线**。
-4. **VI · 03 排印字阶标本**：最多 2 套字体族、严格 3 档正文字号、`font-variant-numeric: tabular-nums` 等宽数字示范（绝不额外引入第 3 套等宽字体）。
-5. **VI · 04 专属辅助图形（Supergraphic）与 5 条数学取景铁律**：从品牌 DNA 推导 1 套原创几何辅助图形，并以精确 SVG + 约束表锁死 **大小、位置（出血）、方向、留白、数量（单画幅仅 1 组）**。
-6. **VI · 05 跨媒介四画幅版式**：同屏呈现 `16:9`、`3:4`、`9:16`、`A4` 四种真实长宽比样张及标志落角位置。
-7. **C · 01 & C · 02 饱和式 UI 组件库 + AI 规则短评**：
-   - 原子状态全覆盖：按钮全态、表单输入/校验/单箭头 `<select>`、4 态语义提示条、空状态、骨架屏、Toast、原生 `<dialog closedby="any">`、原生 `<details>` 手风琴、无障碍 Tabs；
-   - 行业专属高频业务组件 + 品牌单色阶数据可视化；
-   - **每个组件模块底部必须写 1–2 行“AI 用法与禁用短评”**；
-   - 附带 **P · 01 8 类按演讲句型命名的 PPT/画册版式缩略矩阵**（`cover` / `statement` / `number` / `contrast` / `spec` / `flow` / `case` / `cta`）。
-8. **底部「签字确认 & 复制定稿指令」面板**：用户勾选确认方向、字体与所需组件后，一键复制结构化确认指令发回给 AI，进入 Stage 3。
+1. **顶部实时选型控制台**：提供 **2–3 套有明显差异的视觉方向预设（A / B / C）** + **字体声线切换** + **圆角风格切换（0px / 4px / 8px）** + **表单风格切换（框式 / 下划线式）**，点击即可整页实时换装对比。
+2. **品牌基础（VI · 01）**：Logo 数学比例尺（`X` 单位、`≥0.5X` 净空）+ `<48px` Favicon `50% → 75%` 视觉补偿 + 色彩比例带 & 点击复制色卡（含 WCAG 对比度与禁用色红线）+ 双字体排印尺（`tabular-nums`）。
+3. **空间栅格与视觉物理（VI · 02）**：12 列响应式栅格与断点（`1440 / 1024 / 390`）、`4/8/16/24/32/48/64/96px` 空间刻度尺、统一线宽线性图标集、动效物理曲线（禁 `transition: all`）与 Z-Index 图层表。
+4. **专属辅助图形（VI · 03）**：原创 Supergraphic + 5 条数学取景铁律（大小/出血位置/方向/留白/单页仅 1 组）。
+5. **全量按钮矩阵（C · 01）**：Primary / Secondary Outline / Ghost / On-Dark Inverted / Dark Outline / Danger / Icon-only / Expanding Link × SM/MD/LG 三档 × Hover/Active/Focus/Disabled/Loading 全态。
+6. **完整表单生态（C · 02）**：Text / Email / Tel / 单箭头 `<select>` / Textarea / Radio / Checkbox / Switch / Range 滑块 / 多文件图纸上传槽位（递增计数）+ Valid/Error/Disabled 校验态 + 完整商业询盘表单样板。
+7. **全局导航与页脚（C · 03 & C · 04）**：纯白常态 Header + 透明深底 Header + 可展开 3 列 Mega-Menu + 原生移动端侧滑 Drawer + 多语言/RTL 镜像 + 面包屑 + 分页器 + 4 列完整商业 Footer（含订阅与法务底条）+ GDPR Cookie 横幅。
+8. **商业核心模块与 PDP 产品详情（C · 05）**：产品详情页（PDP）核心骨架（主图缩略切换 + 规格/材质选择 + 阶梯价/MOQ + CTA）+ 案例 Lookbook + 原生 `<dialog>` 高清灯箱（Lightbox）+ 客户证言/数据对比。
+9. **系统状态与品牌单色图表（C · 06）**：4 态语义告警条、空状态、骨架屏、步骤条、无障碍 Tabs（含 `hidden="until-found"` 防点击拦截修复）、原生 `<details>` 手风琴、品牌单色阶数据可视化 + **每块底部的 AI 用法与禁用短评**。
+10. **完整整页模板舞台（T · 01，浏览器画框可切换审阅）**：
+    - **Blog Archive 博客归档列表页**（分类筛选 + 搜索 + 1+2 精选流 + 分页）；
+    - **Single Post 文章详情页 Demo**（面包屑 + H1 + 作者/日期 + 左侧粘性 TOC + `65ch` 正文/引用/参数表 + 侧边栏 CTA）；
+    - **404 Not Found 恢复页**（大号 `404` + 搜索框 + 3 个恢复入口 + 返回首页 CTA）；
+    - **Thank You 提交确认页**（回执编号 + 3 步预期时间轴 + 画册下载 + 即时联系通道）。
+11. **跨媒介延展（P · 01）**：`16:9` / `3:4` / `9:16` / `A4` 四画幅版式 + 8 类按演讲句型拆分的 PPT 缩略矩阵。
+12. **底部「签字确认 & 复制定稿指令」面板**：实时汇总视觉方向、字体、圆角倾向、表单风格、勾选的全部组件与整页模板，一键复制发回 AI 进入 Stage 3。
 
 > **交付给用户确认时的引导话术**：明确告知 HTML 文件路径（或本地预览命令），邀请用户在浏览器中切换 A/B/C 方向、点测弹窗/Tabs/色卡，并勾选底部的确认项把定稿指令发回，或直接提出想微调的细节（如“保留方案 A 的配色，但把圆角改成 4px”）。
 
