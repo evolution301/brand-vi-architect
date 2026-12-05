@@ -28,9 +28,9 @@ description: >-
 ## 执行铁律（不可跳过）
 
 1. **绝不盲写代码**：未完成 **Stage 1 交互式访谈** 并拿到用户核心偏好前，禁止直接输出最终定稿 VI。
-2. **⛔ 每个模块必出多版本（V1/V2/V3）给用户自由混搭，严禁一套模板强卖给所有人！**
-   - 在 Stage 2 产出的交互式 HTML 工作台（基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 按**该用户自己的真实行业**定制）中，**绝不允许只给配色换皮而所有模块共用 1 套固定版式**！
-   - 必须为以下**每一个核心模块都设计 2–3 套结构与视觉完全不同的真实版本（V1 / V2 / V3）**，支持用户逐模块独立点选混搭（例如：配色选 V4 + 字体选 V2 + Header 选 V2 + Hero 选 V3 + 表单选 V2 + Footer 选 V3 + Post 选 V2 + 404 选 V2 + Thank You 选 V1）：
+2. **逐模块多方案自主选型原则（禁止单一固定版式）**：
+   - 在 Stage 2 产出的交互式 HTML 工作台（基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 按用户真实行业定制）中，**禁止仅换配色而所有模块共用同一套固定布局**；
+   - 必须为以下每个核心模块提供 **2–3 套结构各异的专业候选方案（V1 / V2 / V3）**，支持用户逐项独立选定并自由组合：
      - 色彩方向（3–4 套） · 字体声线（3–4 套） · 辅助图形（3 套） · 按钮与圆角语言（3 套）
      - **Header 导航**（3 套不同结构：如极简单行 / 居中双层 / 导购搜索型）
      - **Hero 首屏**（3 套不同构图：全出血左下 / 居中宽舞台 / 左文右视觉）
