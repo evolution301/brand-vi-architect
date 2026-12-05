@@ -210,12 +210,18 @@
     /* Bottom Prev/Next Pager */
     .ds-pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); }
 
-    /* Sign-off */
+    /* Sign-off & Checklist */
     .signoff { background: var(--bg); border: 2px solid var(--brand); border-radius: var(--card-r); padding: 24px; }
     .summary-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 12px 16px; }
     .s-chip { padding: 5px 10px; border: 1px solid var(--line); background: var(--surface); border-radius: var(--btn-r); font-size: 12px; color: var(--ink-body); }
     .s-chip strong { color: var(--brand); }
-    .prompt-out { width: 100%; min-height: 160px; padding: 14px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.6; background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--card-r); resize: vertical; }
+    .chk-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); margin-bottom: 18px; font-size: 13px; }
+    .chk-group { border: 1px solid var(--line); background: var(--bg); padding: 16px 18px; }
+    .chk-group__head { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 600; }
+    .chk-list { display: grid; gap: 8px; }
+    .chk-item { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--ink-body); cursor: pointer; line-height: 1.45; }
+    .chk-item input { margin-top: 3px; accent-color: var(--brand); flex-shrink: 0; }
+    .prompt-out { width: 100%; min-height: 165px; padding: 14px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.6; background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--card-r); resize: vertical; }
 
     dialog.wb-dlg { width: min(520px, calc(100vw - 32px)); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--card-r); background: var(--bg); color: var(--ink); }
     dialog.wb-dlg:modal { overscroll-behavior: contain; }
@@ -274,9 +280,9 @@
           </ul>
         </div>
         <div>
-          <div class="ds-nav__group">IV · Review &amp; Sign-Off</div>
+          <div class="ds-nav__group">IV · Review &amp; Handover</div>
           <ul class="ds-nav__list">
-            <li><button type="button" class="ds-nav__btn" data-panel="p-signoff"><span><span class="ds-nav__num">13</span>定稿总览与规范导出</span><span class="ds-nav__tag">GO</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-signoff"><span><span class="ds-nav__num">13</span>确认清单 · 保存与交付 AI</span><span class="ds-nav__tag" id="navChkCount">18/21</span></button></li>
           </ul>
         </div>
       </nav>
@@ -629,24 +635,87 @@
           <div class="v-pane" data-group="ty" data-id="ty5" hidden><div class="stage-frame"><div style="padding:28px;"><h2 style="margin:0 0 16px; font-family:var(--font-h1); font-size:23px;">While you wait, explore selected client stories.</h2><div class="grid-3"><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Case 01 &rarr;</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Case 02 &rarr;</strong></div><div style="padding:12px; border:1px solid var(--line); background:var(--surface);"><strong>Buyer Guide &rarr;</strong></div></div></div></div></div>
         </section>
 
-        <!-- 13 SIGN-OFF & EXPORT -->
-        <section class="ds-panel" id="p-signoff" data-chap="IV · Review & Sign-Off" data-title="13 · 定稿总览与规范导出">
+        <!-- 13 CHECKLIST, SAVE & AI HANDOVER -->
+        <section class="ds-panel" id="p-signoff" data-chap="IV · Review & Handover" data-title="13 · 确认清单 · 保存与交付 AI">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter IV · Freeze &amp; Handover</span><h1>定稿方案确认与规范导出</h1></div>
-            <p>复制下方实时汇总的 11 项定稿指令发给 AI，即可进入 Stage 3 生成 15 面板最终审阅版、生产 Token 与站点专属 Skill。</p>
+            <div><span class="p-kicker">Chapter IV · Checklist, Save &amp; AI Handover</span><h1>确认核对清单、本地保存与一键交付 AI</h1></div>
+            <p>逐项勾选本次站点需要落地的页面范围、工程红线与跨媒介资产。所有选择自动暂存本地（刷新不丢失），可一键导出 <code>.json</code> / <code>.md</code> 确认单文件或复制指令交给 AI 接力执行。</p>
           </div>
+
+          <div class="chk-bar tabular">
+            <div><strong id="chkProgress">已勾选 18 / 21 项</strong> &middot; <span id="saveStatus" style="color:var(--ok-t);">已实时保存至本地浏览器</span></div>
+            <div class="btn-row">
+              <button type="button" class="btn btn--outline btn--sm" id="saveNowBtn">手动保存草稿</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="resetAllBtn">恢复默认</button>
+            </div>
+          </div>
+
+          <div class="grid-3" style="margin-bottom:20px;" id="checklistWrap">
+            <!-- Group A: Pages -->
+            <div class="chk-group">
+              <div class="chk-group__head"><span>一、必交付页面范围（7 项）</span><button type="button" class="btn btn--ghost btn--sm" style="min-height:26px; padding:0 8px; font-size:11px;" data-toggle-grp="pages">全选/反选</button></div>
+              <div class="chk-list" data-grp="pages">
+                <label class="chk-item"><input type="checkbox" value="品牌首页（Hero + 核心转化区）" checked /> 品牌首页（Hero + 核心转化区）</label>
+                <label class="chk-item"><input type="checkbox" value="产品列表与详情页（PDP）" checked /> 产品列表与详情页（PDP）</label>
+                <label class="chk-item"><input type="checkbox" value="关于我们与团队/实力页" checked /> 关于我们与团队 / 实力页</label>
+                <label class="chk-item"><input type="checkbox" value="客户案例画廊与高清灯箱" checked /> 客户案例画廊与高清灯箱</label>
+                <label class="chk-item"><input type="checkbox" value="博客归档列表与 Post 文章详情页" checked /> 博客归档与 Post 文章详情页</label>
+                <label class="chk-item"><input type="checkbox" value="联系我们与多附件询盘表单" checked /> 联系我们与多附件询盘表单</label>
+                <label class="chk-item"><input type="checkbox" value="404 错误恢复页 + Thank You 确认页 + 法务页" checked /> 404 + Thank You + 隐私条款页</label>
+              </div>
+            </div>
+
+            <!-- Group B: Frontend & Engineering Guardrails -->
+            <div class="chk-group">
+              <div class="chk-group__head"><span>二、前端体验与工程红线（7 项）</span><button type="button" class="btn btn--ghost btn--sm" style="min-height:26px; padding:0 8px; font-size:11px;" data-toggle-grp="eng">全选/反选</button></div>
+              <div class="chk-list" data-grp="eng">
+                <label class="chk-item"><input type="checkbox" value="桌面 1440px + 平板 768px + 手机 390px 零横向溢出" checked /> 桌面/平板/手机 390px 零溢出</label>
+                <label class="chk-item"><input type="checkbox" value="严格执行无低对比度文字与按钮 Hover 对比度锁定" checked /> 按钮与链接对比度 AA/AAA 锁定</label>
+                <label class="chk-item"><input type="checkbox" value="原生 dialog 弹窗与 details 手风琴无障碍标准" checked /> 原生 dialog / details 无障碍规范</label>
+                <label class="chk-item"><input type="checkbox" value="逐字段实时表单校验与提交回执反馈" checked /> 逐字段实时表单校验与回执</label>
+                <label class="chk-item"><input type="checkbox" value="内置 GEO 直答摘要盒与 Author E-E-A-T 权威模块" checked /> 文章内置 GEO 直答盒与 E-E-A-T</label>
+                <label class="chk-item"><input type="checkbox" value="WhatsApp / WeChat 双通道悬浮客服挂件" checked /> WhatsApp / 微信双通道悬浮客服</label>
+                <label class="chk-item"><input type="checkbox" value="多语言切换与阿拉伯语 RTL 从右到左镜像适配" /> 多语言与阿拉伯语 RTL 镜像</label>
+              </div>
+            </div>
+
+            <!-- Group C: Cross-Media & AI Assets -->
+            <div class="chk-group">
+              <div class="chk-group__head"><span>三、跨媒介与 AI 长期资产（7 项）</span><button type="button" class="btn btn--ghost btn--sm" style="min-height:26px; padding:0 8px; font-size:11px;" data-toggle-grp="assets">全选/反选</button></div>
+              <div class="chk-list" data-grp="assets">
+                <label class="chk-item"><input type="checkbox" value="唯一权威 BRAND_VI_SYSTEM.md 规范文档" checked /> BRAND_VI_SYSTEM.md 权威文档</label>
+                <label class="chk-item"><input type="checkbox" value="生产可直接引入的 tokens.css 变量表" checked /> 生产级 tokens.css 变量表</label>
+                <label class="chk-item"><input type="checkbox" value="15 面板单文件自包含终极审阅版 HTML" checked /> 15 面板单文件最终审阅版 HTML</label>
+                <label class="chk-item"><input type="checkbox" value="站点专属 Skill 并自动同步写入 AGENTS.md / CLAUDE.md" checked /> 专属 Skill 并同步 AGENTS.md</label>
+                <label class="chk-item"><input type="checkbox" value="<48px Favicon 75% 视觉补偿内联 SVG 图标" checked /> &lt;48px Favicon 75% 补偿图标</label>
+                <label class="chk-item"><input type="checkbox" value="16:9 客户提案 PPT 8 类句型版式规范" /> 16:9 客户提案 PPT 句型规范</label>
+                <label class="chk-item"><input type="checkbox" value="3:4 社媒画册 + 9:16 短视频 + A4 规格书版式" /> 3:4 / 9:16 / A4 跨媒介画幅</label>
+              </div>
+            </div>
+          </div>
+
           <div class="signoff">
             <strong style="font-size:14.5px;">已选定的 11 项视觉与结构标准：</strong>
             <div class="summary-chips" id="summaryChips"></div>
-            <div class="fld" style="margin-bottom:14px;">
-              <label for="userNote">补充说明（可选：如品牌名称、指定主色 Hex、禁用红线或 PPT / A4 需求）</label>
-              <input id="userNote" type="text" placeholder="例如：品牌名 NOVA STUDIO，主色锁定 #1E3A5F，同步输出 15 面板单文件最终审阅版与 PPT 句型。" />
+            <div class="grid-2" style="gap:14px; margin-bottom:14px;">
+              <div class="fld">
+                <label for="brandNameInput">品牌名称 / 站点域名（可选）</label>
+                <input id="brandNameInput" type="text" placeholder="例如：NOVA STUDIO（novastudio.com）" />
+              </div>
+              <div class="fld">
+                <label for="userNote">个性化补充要求（可选：如指定品牌主色 Hex、禁用项或姐妹站隔离说明）</label>
+                <input id="userNote" type="text" placeholder="例如：主色锁定 #1E3A5F，严禁使用金色与大面积纯黑。" />
+              </div>
             </div>
-            <label for="exportPrompt" style="display:block; font-size:12px; color:var(--ink-muted); margin-bottom:6px;">定稿指令（自动实时同步）：</label>
+            <label for="exportPrompt" style="display:block; font-size:12px; color:var(--ink-muted); margin-bottom:6px;">自动生成的完整交付指令（含 11 项方案 + Checklist 全部勾选结果）：</label>
             <textarea id="exportPrompt" class="prompt-out" readonly></textarea>
             <div class="btn-row" style="margin-top:14px;">
-              <button type="button" class="btn" id="copyBtn">复制定稿指令</button>
-              <span style="font-size:13px; color:var(--ink-muted);">发送后自动冻结 BRAND_VI_SYSTEM.md、tokens.css、最终审阅版 HTML、专属 Skill 并同步 AGENTS.md。</span>
+              <button type="button" class="btn" id="copyBtn">复制完整定稿指令</button>
+              <button type="button" class="btn btn--outline" id="dlJsonBtn">下载确认单 (.json)</button>
+              <button type="button" class="btn btn--outline" id="dlMdBtn">下载确认清单 (.md)</button>
+            </div>
+            <div style="font-size:12.5px; color:var(--ink-muted); margin-top:10px;">
+              交付方式二选一：直接点击「复制完整定稿指令」发回 AI 对话框，或将下载的 <code>brand-vi-handover.json</code> / <code>brand-vi-checklist.md</code> 放进项目目录并告诉 AI「按这份确认单执行 Stage 3 冻结与开发」。
             </div>
           </div>
         </section>
@@ -785,13 +854,62 @@
         }));
       }
 
-      function syncSummary() {
+      const STORAGE_KEY = 'brand_vi_architect_v5_draft';
+      const defaultKeys = { palette:'p1', font:'f1', motif:'m1', btn:'b1', header:'h1', hero:'hr1', form:'fm1', footer:'ft1', post:'ps1', p404:'e1', ty:'ty1' };
+      const pickedKeys = Object.assign({}, defaultKeys);
+
+      function getChecklistState() {
+        const groups = { pages: [], eng: [], assets: [] };
+        let checked = 0; let total = 0;
+        document.querySelectorAll('#checklistWrap [data-grp]').forEach(box => {
+          const g = box.getAttribute('data-grp');
+          box.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+            total += 1;
+            if (cb.checked) { checked += 1; groups[g].push(cb.value); }
+          });
+        });
+        return { groups, checked, total };
+      }
+
+      function buildPayload() {
+        const chk = getChecklistState();
+        return {
+          schema: 'brand-vi-architect/handover-v1',
+          savedAt: new Date().toISOString(),
+          brandName: document.getElementById('brandNameInput').value.trim(),
+          customNotes: document.getElementById('userNote').value.trim(),
+          selectedKeys: Object.assign({}, pickedKeys),
+          selectedStandards: Object.assign({}, state),
+          checklist: chk.groups,
+          checklistSummary: chk.checked + '/' + chk.total
+        };
+      }
+
+      function persistDraft(manual) {
+        try {
+          const payload = buildPayload();
+          const allChecks = Array.from(document.querySelectorAll('#checklistWrap input[type="checkbox"]')).map(c => c.checked);
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ payload, allChecks }));
+          const t = new Date().toTimeString().slice(0, 8);
+          document.getElementById('saveStatus').textContent = (manual ? '已手动保存草稿 · ' : '已自动暂存 · ') + t;
+          if (manual) showToast('选型与确认清单已保存至本地浏览器。');
+        } catch (e) {}
+      }
+
+      function syncSummary(skipSave) {
+        const chk = getChecklistState();
+        document.getElementById('chkProgress').textContent = '已勾选 ' + chk.checked + ' / ' + chk.total + ' 项';
+        document.getElementById('navChkCount').textContent = chk.checked + '/' + chk.total;
         document.getElementById('summaryChips').innerHTML = Object.keys(state).map(k =>
           '<span class="s-chip">' + labelsMap[k] + '：<strong>' + state[k] + '</strong></span>'
         ).join('');
+        const bName = document.getElementById('brandNameInput').value.trim();
         const note = document.getElementById('userNote').value.trim();
         const lines = [
-          '我已在 Brand VI Architect v5.0 选型工作台确认以下品牌视觉与页面结构标准，请进入 Stage 3 定稿冻结（并交付 4 大章 15 面板单文件最终审阅版）：',
+          '我已在 Brand VI Architect 工作台完成全部选型与 Checklist 确认，请按以下定稿规范进入 Stage 3 冻结与后续开发：'
+        ];
+        if (bName) lines.push('- 品牌与站点：' + bName);
+        lines.push(
           '- 色彩体系：' + state.palette,
           '- 排印与字阶：' + state.font,
           '- 辅助图形：' + state.motif + '（含 5 项取景约束 + <48px Favicon 75% 补偿）',
@@ -802,18 +920,25 @@
           '- 全局页脚（Footer）：' + state.footer,
           '- 文章详情页（Post）：' + state.post,
           '- 404 错误恢复页：' + state.p404,
-          '- 提交确认页（Thank You）：' + state.ty
-        ];
+          '- 提交确认页（Thank You）：' + state.ty,
+          '',
+          '【Checklist 已确认范围（' + chk.checked + '/' + chk.total + '）】',
+          '- 页面范围：' + (chk.groups.pages.length ? chk.groups.pages.join('；') : '未选择'),
+          '- 前端与工程红线：' + (chk.groups.eng.length ? chk.groups.eng.join('；') : '未选择'),
+          '- 跨媒介与 AI 交付物：' + (chk.groups.assets.length ? chk.groups.assets.join('；') : '未选择')
+        );
         if (note) lines.push('- 补充说明：' + note);
-        lines.push('请归档旧冲突设计文档，生成最终版 vi-system/BRAND_VI_SYSTEM.md、vi-system/tokens.css、单文件最终审阅版 vi-system/index.html、站点专属 SKILL.md，并同步写入本项目 AGENTS.md / CLAUDE.md。');
+        lines.push('', '请归档旧冲突设计文档，生成最终版 vi-system/BRAND_VI_SYSTEM.md、vi-system/tokens.css、15 面板单文件最终审阅版 vi-system/index.html、站点专属 SKILL.md，并同步写入本项目 AGENTS.md / CLAUDE.md。');
         document.getElementById('exportPrompt').value = lines.join('\n');
+        if (!skipSave) persistDraft(false);
       }
 
-      document.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
-        const group = btn.getAttribute('data-pick');
-        const val = btn.getAttribute('data-val');
+      function applyPick(group, val, skipSave) {
+        const btn = document.querySelector('[data-pick="' + group + '"][data-val="' + val + '"]');
+        if (!btn) return;
         const lbl = btn.getAttribute('data-label');
         const shortV = btn.getAttribute('data-short');
+        pickedKeys[group] = val;
         document.querySelectorAll('[data-pick="' + group + '"]').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
         const badge = document.querySelector('[data-badge="' + group + '"]');
         if (badge && shortV) badge.textContent = shortV;
@@ -822,22 +947,79 @@
         else if (group === 'font') { document.documentElement.setAttribute('data-font', val); }
         else if (group === 'btn') { document.documentElement.setAttribute('data-btn', val); }
         else { document.querySelectorAll('.v-pane[data-group="' + group + '"]').forEach(p => { p.hidden = p.getAttribute('data-id') !== val; }); }
-        syncSummary();
+        if (!skipSave) syncSummary(false);
+      }
+
+      document.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
+        applyPick(btn.getAttribute('data-pick'), btn.getAttribute('data-val'), false);
       }));
 
-      // 3-Step Form Wizard
-      document.querySelectorAll('[data-wiz-go]').forEach(btn => btn.addEventListener('click', () => {
-        const step = btn.getAttribute('data-wiz-go');
-        ['1','2','3'].forEach(s => {
-          document.getElementById('wizStep' + s).hidden = s !== step;
-          const ind = document.getElementById('wizInd' + s);
-          ind.style.borderBottomColor = s === step ? 'var(--brand)' : 'var(--line)';
-          ind.style.color = s === step ? 'var(--brand)' : 'var(--ink-muted)';
-          ind.style.fontWeight = s === step ? '600' : '400';
-        });
+      // Checklist listeners & Group select/deselect
+      document.querySelectorAll('#checklistWrap input[type="checkbox"]').forEach(cb => cb.addEventListener('change', () => syncSummary(false)));
+      document.querySelectorAll('[data-toggle-grp]').forEach(btn => btn.addEventListener('click', () => {
+        const g = btn.getAttribute('data-toggle-grp');
+        const boxes = Array.from(document.querySelectorAll('#checklistWrap [data-grp="' + g + '"] input[type="checkbox"]'));
+        const allOn = boxes.every(b => b.checked);
+        boxes.forEach(b => { b.checked = !allOn; });
+        syncSummary(false);
       }));
 
-      document.getElementById('userNote').addEventListener('input', syncSummary);
+      // Save, Reset & Download (.json / .md)
+      document.getElementById('saveNowBtn').addEventListener('click', () => persistDraft(true));
+      document.getElementById('resetAllBtn').addEventListener('click', () => {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        Object.keys(defaultKeys).forEach(k => applyPick(k, defaultKeys[k], true));
+        document.getElementById('brandNameInput').value = '';
+        document.getElementById('userNote').value = '';
+        document.querySelectorAll('#checklistWrap input[type="checkbox"]').forEach(c => { c.checked = c.defaultChecked; });
+        syncSummary(true);
+        document.getElementById('saveStatus').textContent = '已恢复初始默认配置';
+        showToast('已恢复默认选型与清单。');
+      });
+
+      function triggerDownload(filename, content, mime) {
+        const blob = new Blob([content], { type: mime });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      }
+      document.getElementById('dlJsonBtn').addEventListener('click', () => {
+        persistDraft(false);
+        triggerDownload('brand-vi-handover.json', JSON.stringify(buildPayload(), null, 2), 'application/json;charset=utf-8');
+        showToast('已导出 brand-vi-handover.json 确认单。');
+      });
+      document.getElementById('dlMdBtn').addEventListener('click', () => {
+        persistDraft(false);
+        const md = '# Brand VI 2.0 签字确认清单\n\n' + document.getElementById('exportPrompt').value + '\n';
+        triggerDownload('brand-vi-checklist.md', md, 'text/markdown;charset=utf-8');
+        showToast('已导出 brand-vi-checklist.md 确认清单。');
+      });
+
+      // Restore saved draft from localStorage on load
+      function restoreDraft() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return false;
+          const saved = JSON.parse(raw);
+          if (saved.payload && saved.payload.selectedKeys) {
+            Object.keys(saved.payload.selectedKeys).forEach(k => applyPick(k, saved.payload.selectedKeys[k], true));
+          }
+          if (saved.payload && typeof saved.payload.brandName === 'string') document.getElementById('brandNameInput').value = saved.payload.brandName;
+          if (saved.payload && typeof saved.payload.customNotes === 'string') document.getElementById('userNote').value = saved.payload.customNotes;
+          if (Array.isArray(saved.allChecks)) {
+            const cbs = document.querySelectorAll('#checklistWrap input[type="checkbox"]');
+            cbs.forEach((c, idx) => { if (typeof saved.allChecks[idx] === 'boolean') c.checked = saved.allChecks[idx]; });
+          }
+          document.getElementById('saveStatus').textContent = '已恢复上次保存的选型草稿';
+          return true;
+        } catch (e) { return false; }
+      }
+
+      document.getElementById('brandNameInput').addEventListener('input', () => syncSummary(false));
+      document.getElementById('userNote').addEventListener('input', () => syncSummary(false));
       document.getElementById('copyBtn').addEventListener('click', () => {
         const txt = document.getElementById('exportPrompt').value;
         if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
@@ -851,8 +1033,20 @@
         }));
       }
 
+      // 3-Step Form Wizard
+      document.querySelectorAll('[data-wiz-go]').forEach(btn => btn.addEventListener('click', () => {
+        const step = btn.getAttribute('data-wiz-go');
+        ['1','2','3'].forEach(s => {
+          document.getElementById('wizStep' + s).hidden = s !== step;
+          const ind = document.getElementById('wizInd' + s);
+          ind.style.borderBottomColor = s === step ? 'var(--brand)' : 'var(--line)';
+          ind.style.color = s === step ? 'var(--brand)' : 'var(--ink-muted)';
+          ind.style.fontWeight = s === step ? '600' : '400';
+        });
+      }));
+
       renderPaletteCards('p1');
-      syncSummary();
+      if (!restoreDraft()) { syncSummary(true); } else { syncSummary(true); }
       showPanel('p-palette');
     })();
   </script>
