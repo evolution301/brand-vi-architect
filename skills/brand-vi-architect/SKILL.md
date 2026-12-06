@@ -75,11 +75,12 @@ description: >-
 
 拿到访谈答案后，结合 [industry-archetypes.md](./references/industry-archetypes.md)、[supergraphic-math-rules.md](./references/supergraphic-math-rules.md) 与 [frontend-system-checklist.md](./references/frontend-system-checklist.md)，生成 **`vi-system/index.html`**（单文件独立可双击打开，零构建、零裂图）。
 
-**⛔ v5.0 旗舰工作台强制标准（严禁退回粗糙单页长表）**：
-- **Storybook 双栏壳体**：左侧固定 4 大章目录 Sidebar（每个面板实时显示当前所选版本徽标 `V1–V6`）+ 右侧沉浸单面板画布 + 底部 `Prev / Next` 章节翻页 + 窄屏自动抽屉目录；
+**⛔ v6.0 旗舰工作台强制标准（严禁退回粗糙单页长表）**：
+- **Storybook 双栏壳体 + CSS `@container` 容器查询**：左侧固定 4 大章目录 Sidebar（每个面板实时显示当前所选版本徽标 `V1–V6` + **审阅状态圆点：绿=通过 / 棕=需修改 / 红=不要**）+ 右侧沉浸单面板画布 + 底部 `Prev / Next` 章节翻页 + 真实窗口与 `768px / 390px` 模拟器完全同构的 `@container` 响应式坍缩（含窄屏自动转卡片表格）；
+- **每页底部内联审阅条（`.rv-strip`）**：用户在任意面板底端可随时标记「通过 / 需修改 / 不要」并填写单页备注，实时同步到总表与左侧状态点；
 - **顶部真视口与方向模拟器**：内置 **`Desktop / 768px / 390px`** 真实响应式画布塌缩模拟 + **`LTR / AR RTL`** 一键切换；
 - **每模块 5–6 套结构各异方案（共 60 套）**：色彩（6）、排印（6）、辅助图形（5）、栅格·动效曲线对比器·按钮几何（5）、Header（6）、Hero（6）、表单含三步向导（6）、系统反馈·弹窗·双通道悬浮客服、Footer（5）、Post + GEO 直答盒 & E-E-A-T（5）、404（5）、Thank You（5）；
-- **第 13 面板交互式 Checklist、本地保存与文件交付**：内置 21 项三大分组核对清单（必交付页面范围 / 前端体验与工程红线 / 跨媒介与 AI 长期资产），支持 `localStorage` 自动保存草稿（刷新不丢），并可一键下载 `brand-vi-handover.json`、`brand-vi-checklist.md` 或复制完整定稿指令交付 AI 进入 Stage 3。
+- **第 13 面板「审阅决策与 AI 交付中心」**：四步上手导览 + 审阅进度条 + 审阅人/期望日期 + 逐页结论总表 + 关键项目决策单选（带「推荐」徽标）+ 上线范围与 `P0 / P1 / P2` 优先级矩阵 + 吸底工具栏（`localStorage` 保存进度 / 复制交付指令 / 导出 `.md` / 导出 `.json` / **导入 `.json` 跨端续审** / 清空重来）。
 
 > **交付给用户确认时的引导话术**：明确告知 HTML 文件路径（或本地预览命令），邀请用户在浏览器中切换 A/B/C 方向、点测弹窗/Tabs/色卡，并勾选底部的确认项把定稿指令发回，或直接提出想微调的细节（如“保留方案 A 的配色，但把圆角改成 4px”）。
 
