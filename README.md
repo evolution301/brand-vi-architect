@@ -1,7 +1,27 @@
-# Brand VI Architect · 品牌视觉识别与网站设计系统架构师
+<div align="center">
 
-> **写下第一行网站代码之前，先用二十分钟确立品牌的视觉秩序。**  
-> 专为新建品牌官网与旧站规范重构打造的高级 AI 技能（Skill）：通过渐进式对话梳理品牌基因，生成可直接在浏览器中审阅、切换并模拟手机端排版的交互式选型工作台，经您亲自签字后冻结为全站唯一的视觉规范、代码变量与 AI 长期执行准则。
+# Brand VI Architect
+
+**Evolution301 AI 建站基础设施 · 品牌视觉与设计系统（2/4）**
+
+*写下第一行网站代码之前，先用 20 分钟用 AI 确立品牌的唯一视觉秩序与组件规范*
+
+[![Skill](https://img.shields.io/badge/形态-全平台%20AI%20Agent%20Skill-09090b?style=flat-square)](#四快速安装)
+[![Workbench](https://img.shields.io/badge/选型工作台-11%20模块%20·%2060%20套专业方案-4f46e5?style=flat-square)](#二实景样板图集全量交互工作台预览)
+[![Viewport](https://img.shields.io/badge/内置模拟-桌面%20%7C%20768px%20%7C%20390px%20%7C%20RTL-16a34a?style=flat-square)](#二实景样板图集全量交互工作台预览)
+[![License](https://img.shields.io/badge/许可证-MIT-64748b?style=flat-square)](#开源协议)
+
+[为什么先建 VI 系统](#一为什么新建网站或改造旧站之前必须先建立-vi-与组件系统) ·
+[60 方案工作台图集](#二实景样板图集全量交互工作台预览) ·
+[四阶段工作流](#三四阶段完整工作流) ·
+[快速安装与复制指令](#四快速安装) ·
+[AI 建站四大金刚矩阵](#七evolution301-ai-建站四大金刚开源底座)
+
+</div>
+
+---
+
+> **专为新建品牌官网与旧站规范重构打造的高级 AI 技能（Skill）**：通过两轮渐进式对话梳理品牌基因，生成可直接在浏览器中审阅、切换并模拟手机端排版与阿拉伯语 RTL 的交互式选型工作台，经您亲自签字后自动冻结为全站唯一的视觉规范、生产级代码变量与 AI 长期执行准则（`AGENTS.md` / `CLAUDE.md`）。
 
 ![Brand VI Architect 选型工作台总览](./docs/screenshots/01-overview-mineral.png)
 
@@ -98,7 +118,7 @@ npx skills add evolution301/brand-vi-architect
 ```bash
 git clone https://github.com/evolution301/brand-vi-architect.git
 ```
-将仓库中的 `skills/brand-vi-architect` 目录复制到您所用 AI 工具的技能目录即可：
+将仓库中的 `skills/brand-vi-architect` 目录复制到您所用 AI 工具（Antigravity / Claude Code / Codex / Cursor / Windsurf 等）的技能目录即可：
 - **本机全局生效**：`~/.agents/skills/brand-vi-architect/`
 - **单项目团队共享**：`<项目根目录>/.agents/skills/brand-vi-architect/`
 
@@ -145,6 +165,19 @@ brand-vi-architect/
 
 ---
 
+## 七、Evolution301 AI 建站「四大金刚」开源底座
+
+`brand-vi-architect` 是 **[Evolution301](https://github.com/evolution301)** 开源 AI 建站基础设施套件的 **第 2 块拼图**。四个项目从服务器部署、品牌设计系统、双 100 缓存到全球多语言全链路打通：
+
+| 环节 | 开源项目 | 解决的核心问题 |
+|---|---|---|
+| **1. 服务器与安全底座** | **[wp-vps-migration-kit](https://github.com/evolution301/wp-vps-migration-kit)** | 一键 VPS 装机、无损 S2S 迁站、一机多站隔离、直连 WP-Cron 与 5 层服务器纵深安全基线 |
+| **2. 品牌视觉与设计系统** | **[brand-vi-architect](https://github.com/evolution301/brand-vi-architect)**（本仓库） | 20 分钟确立品牌 VI 2.0、60 套交互选型工作台与 AI 长期视觉执行约束 |
+| **3. 整页缓存与双 100 加速** | **[EvolutionCache](https://github.com/evolution301/EvolutionCache)** | 零拷贝整页缓存、AVIF/WebP 转码、3 档稳妥兜底与 AI 自主排障自愈，冲击 PageSpeed 双 100 |
+| **4. AI 原生语义多语言** | **[EvolutionTranslate](https://github.com/evolution301/EvolutionTranslate)** | 前台 0 SQL 编译态快照、`<b1>/<a1>` 整句语序重排、95% 收录门禁与全系 AI Agent 零 API 费接管 |
+
+---
+
 ## 开源协议
 
-基于 [MIT License](./LICENSE) 开源，欢迎自由使用、二次定制与团队内部分享。
+基于 [MIT License](./LICENSE) 开源，由 **[Evolution301](https://github.com/evolution301)** 维护，欢迎自由使用、二次定制与团队内部分享。
