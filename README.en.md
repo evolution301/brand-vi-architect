@@ -8,7 +8,8 @@
 
 [简体中文](./README.md) · **English**
 
-[![Skill](https://img.shields.io/badge/Format-Cross--Platform%20AI%20Agent%20Skill-09090b?style=flat-square)](#5-quick-install)
+[![Release](https://img.shields.io/github/v/release/evolution301/brand-vi-architect?style=flat-square&color=111827&label=Release)](https://github.com/evolution301/brand-vi-architect/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/evolution301/brand-vi-architect/ci.yml?style=flat-square&label=CI%20Gate)](https://github.com/evolution301/brand-vi-architect/actions)
 [![Workbench](https://img.shields.io/badge/Live%20Workbench-16%20Panels%20·%2074%20Options%20+%20Custom%20Hex%2FLogo-3d473c?style=flat-square)](#2-live-brand-fitting-workbench-gallery)
 [![Standards](https://img.shields.io/badge/Standards-DESIGN.md%20%7C%20W3C%20DTCG%20%7C%20Tailwind%20%7C%20WP-0f766e?style=flat-square)](#3-zero-dependency-deterministic-toolchain)
 [![Viewport](https://img.shields.io/badge/Simulators-Desktop%20%7C%20768px%20%7C%20390px%20%7C%20Dark%20%7C%20RTL%20%7C%20ZH%2FEN-1e3a5f?style=flat-square)](#2-live-brand-fitting-workbench-gallery)
@@ -26,7 +27,7 @@
 ---
 
 > **A zero-dependency, full-loop Brand Visual Operating System for AI coding agents** (Antigravity, Claude Code, Codex, Cursor, Windsurf):
-> Automatically reverse-engineer legacy sites into a conflict report & `V0 baseline`; run a 2-round guided interview; open a **single-file 16-panel live brand-fitting workbench** in any browser (type your real brand name, test any custom Hex with live WCAG 2.2 Light/Dark derivation, upload your SVG/PNG logo, toggle `Desktop / 768px / 390px`, `Light / Dark`, `LTR / AR RTL`, and `ZH / EN`); sign off per panel and **deterministically compile** standard `DESIGN.md`, 3-layer W3C DTCG `tokens.dtcg.json`, `tokens.css`, Tailwind v4 `@theme`, WordPress `theme.json`, a dedicated anti-drift site Skill, and synced `AGENTS.md` / `CLAUDE.md` — backed by a zero-LLM static audit gate.
+> Automatically reverse-engineer legacy sites into a conflict report & `V0 baseline`; run a 2-round guided interview; open a **single-file 16-panel live brand-fitting workbench** in any browser (type your real brand name, test any custom Hex with live WCAG 2.2 Light/Dark derivation, upload your SVG/PNG logo, toggle `Desktop / 768px / 390px`, `Light / Dark`, `LTR / AR RTL`, and `ZH / EN`); sign off per panel and **deterministically compile** standard `DESIGN.md`, 3-layer W3C DTCG `tokens.dtcg.json`, `tokens.css`, a standalone frozen **`vi-system/brand-book.html`** manual, Tailwind v4 `@theme`, WordPress `theme.json`, a dedicated anti-drift site Skill, and synced `AGENTS.md` / `CLAUDE.md` — backed by a zero-LLM static audit gate.
 
 ![Brand VI Architect v7.0 Live Brand Fitting Workbench Overview](./docs/screenshots/01-overview-mineral.png)
 
@@ -84,7 +85,7 @@ Everything under [`skills/brand-vi-architect/scripts/`](./skills/brand-vi-archit
 | Script | Stage | Capabilities & CLI Usage |
 |---|---|---|
 | [`extract-site-dna.mjs`](./skills/brand-vi-architect/scripts/extract-site-dna.mjs) | **Stage 0 Legacy Audit** | Scans existing CSS/HTML/PHP codebases, clusters near-duplicate colors, flags font/radius sprawl, and emits a Conflict Diagnostic Report + workbench-importable `v0-baseline.json`.<br>`node skills/brand-vi-architect/scripts/extract-site-dna.mjs ./my-site --brand "Acme" --out-report ./legacy-audit.md --out-baseline ./v0-baseline.json` |
-| [`compile-handoff.mjs`](./skills/brand-vi-architect/scripts/compile-handoff.mjs) | **Stage 3 Compiler** | Deterministically compiles `brand-vi-handoff.json` into **`DESIGN.md`**, `vi-system/BRAND_VI_SYSTEM.md`, `vi-system/pages/_override-template.md`, 3-layer W3C **`tokens.dtcg.json`**, `tokens.css`, Tailwind v4 `@theme`, WordPress `theme.json`, dedicated `.agents/skills/<brand>-vi-ui/SKILL.md`, and idempotent `AGENTS.md`/`CLAUDE.md` sync.<br>`node skills/brand-vi-architect/scripts/compile-handoff.mjs brand-vi-handoff.json --root . --stack all --sync-claude` |
+| [`compile-handoff.mjs`](./skills/brand-vi-architect/scripts/compile-handoff.mjs) | **Stage 3 Compiler** | Deterministically compiles `brand-vi-handoff.json` into **`DESIGN.md`**, `vi-system/BRAND_VI_SYSTEM.md`, `vi-system/pages/_override-template.md`, 3-layer W3C **`tokens.dtcg.json`**, `tokens.css` (with Arabic RTL ligature guard), frozen **`vi-system/brand-book.html`**, Tailwind v4 `@theme`, WordPress `theme.json`, dedicated `.agents/skills/<brand>-vi-ui/SKILL.md`, and idempotent `AGENTS.md`/`CLAUDE.md` sync.<br>`node skills/brand-vi-architect/scripts/compile-handoff.mjs brand-vi-handoff.json --root . --stack all --sync-claude` |
 | [`audit-vi.mjs`](./skills/brand-vi-architect/scripts/audit-vi.mjs) | **Stage 4/5 Hard Gate** | Zero-LLM static auditor measuring real WCAG 2.2 Light/Dark contrast ratios, catching AI slop (neon gradients, radius chaos, token drift) and modern web pitfalls (`transition: all`, `<summary>` nested headings, redundant `<dialog>` ARIA, `[hidden]` + inline `display` clashes, missing `prefers-reduced-motion`, WordPress inline `&&`).<br>`node skills/brand-vi-architect/scripts/audit-vi.mjs ./vi-system --tokens ./vi-system/tokens.dtcg.json --strict` |
 | [`sync-repo.mjs`](./skills/brand-vi-architect/scripts/sync-repo.mjs) & [`test-suite.mjs`](./skills/brand-vi-architect/scripts/test-suite.mjs) | **Self-Test & CI** | Keeps root `SKILL.md` and `demo/index.html` synced from a single source (`--check` in CI) and runs Node's built-in test runner across all palettes, custom ramps, compiler, auditor, and extractor.<br>`node --test skills/brand-vi-architect/scripts/test-suite.mjs` |
 
@@ -103,7 +104,7 @@ Stage 2 · v7.0 Live Brand-Fitting Workbench (16 Panels · 74 Options)
    Double-click HTML; fit custom brand name, Hex & Logo; test 390px, Dark & RTL; sign off
         ↓
 Stage 3 · Deterministic Compilation (compile-handoff.mjs)
-   Emit DESIGN.md + W3C DTCG + tokens.css + Tailwind/WP + dedicated Skill + AGENTS.md
+   Emit DESIGN.md + W3C DTCG + tokens.css + brand-book.html + Tailwind/WP + dedicated Skill + AGENTS.md
         ↓
 Stage 4 · Automated Hard Gate & Dual-Viewport QA
    Pass audit-vi.mjs --strict (0 errors) + verify 1440×900 & 390×844 in real browser

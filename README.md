@@ -8,7 +8,8 @@
 
 **简体中文** · [English](./README.en.md)
 
-[![Skill](https://img.shields.io/badge/形态-全平台%20AI%20Agent%20Skill-09090b?style=flat-square)](#五快速安装)
+[![Release](https://img.shields.io/github/v/release/evolution301/brand-vi-architect?style=flat-square&color=111827&label=版本)](https://github.com/evolution301/brand-vi-architect/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/evolution301/brand-vi-architect/ci.yml?style=flat-square&label=CI%20门禁)](https://github.com/evolution301/brand-vi-architect/actions)
 [![Workbench](https://img.shields.io/badge/真品牌工作台-16%20面板%20·%2074%20方案%20+%20自定义%20Hex%2FLogo-3d473c?style=flat-square)](#二实景样板图集v70-真品牌试穿工作台)
 [![Standards](https://img.shields.io/badge/标准互操作-DESIGN.md%20%7C%20W3C%20DTCG%20%7C%20Tailwind%20%7C%20WP-0f766e?style=flat-square)](#三零依赖确定性引擎从旧站体检到硬门禁)
 [![Viewport](https://img.shields.io/badge/内置模拟-桌面%20%7C%20768px%20%7C%20390px%20%7C%20Dark%20%7C%20RTL%20%7C%20中英-1e3a5f?style=flat-square)](#二实景样板图集v70-真品牌试穿工作台)
@@ -26,7 +27,7 @@
 ---
 
 > **专为新建品牌官网、多品牌站群隔离与旧站规范重构打造的全闭环 AI 视觉操作系统（Zero-Dependency）**：
-> 旧站自动逆向提取视觉 DNA 与冲突诊断；新站经两轮渐进访谈交付可双击打开的 **16 面板真品牌试穿工作台**（实时输入品牌名、自定义品牌主色 Hex 自动推导 Light/Dark 色阶与 WCAG 2.2 对比度、上传 SVG/PNG Logo、切换 `768px / 390px / Dark / AR RTL / 中英`）；签字后一键**确定性编译**出行业通用的 `DESIGN.md`、W3C DTCG 三层 `tokens.dtcg.json`、`tokens.css`、Tailwind v4 / WordPress `theme.json`、站点专属防失忆 Skill 与 `AGENTS.md / CLAUDE.md`，并配本地零 LLM 自动化门禁与上线后精修动词。
+> 旧站自动逆向提取视觉 DNA 与冲突诊断；新站经两轮渐进访谈交付可双击打开的 **16 面板真品牌试穿工作台**（实时输入品牌名、自定义品牌主色 Hex 自动推导 Light/Dark 色阶与 WCAG 2.2 对比度、上传 SVG/PNG Logo、切换 `768px / 390px / Dark / AR RTL / 中英`）；签字后一键**确定性编译**出行业通用的 `DESIGN.md`、W3C DTCG 三层 `tokens.dtcg.json`、`tokens.css`、单文件冻结品牌手册 `vi-system/brand-book.html`、Tailwind v4 / WordPress `theme.json`、站点专属防失忆 Skill 与 `AGENTS.md / CLAUDE.md`，并配本地零 LLM 自动化门禁与上线后精修动词。
 
 ![Brand VI Architect v7.0 真品牌试穿工作台总览](./docs/screenshots/01-overview-mineral.png)
 
@@ -102,7 +103,7 @@ v7.0 在 `skills/brand-vi-architect/scripts/` 下内置一套 **100% 零第三�
 | 脚本 | 对应阶段 | 核心能力与命令示例 |
 |---|---|---|
 | [`extract-site-dna.mjs`](./skills/brand-vi-architect/scripts/extract-site-dna.mjs) | **Stage 0 旧站体检** | 扫描旧站 CSS/HTML/PHP，聚类近似色碎片、盘点混用字体与杂乱圆角，输出冲突诊断表与可导入工作台的 `v0-baseline.json`<br>`node skills/brand-vi-architect/scripts/extract-site-dna.mjs ./my-site --brand "Acme" --out-report ./legacy-audit.md --out-baseline ./v0-baseline.json` |
-| [`compile-handoff.mjs`](./skills/brand-vi-architect/scripts/compile-handoff.mjs) | **Stage 3 确定性编译** | 消费 `brand-vi-handoff.json`，零幻觉一键产出 **`DESIGN.md`**、`BRAND_VI_SYSTEM.md`、`pages/_override-template.md`、W3C **`tokens.dtcg.json`**（3 层亮暗）、`tokens.css`、Tailwind v4 `@theme`、WordPress `theme.json`、站点专属 Skill 与幂等 `AGENTS.md`/`CLAUDE.md`<br>`node skills/brand-vi-architect/scripts/compile-handoff.mjs brand-vi-handoff.json --root . --stack all --sync-claude` |
+| [`compile-handoff.mjs`](./skills/brand-vi-architect/scripts/compile-handoff.mjs) | **Stage 3 确定性编译** | 消费 `brand-vi-handoff.json`，零幻觉一键产出 **`DESIGN.md`**、`BRAND_VI_SYSTEM.md`、`pages/_override-template.md`、W3C **`tokens.dtcg.json`**（3 层亮暗）、`tokens.css`（含阿语 RTL 连笔保护）、单文件冻结手册 **`brand-book.html`**、Tailwind v4 `@theme`、WordPress `theme.json`、站点专属 Skill 与幂等 `AGENTS.md`/`CLAUDE.md`<br>`node skills/brand-vi-architect/scripts/compile-handoff.mjs brand-vi-handoff.json --root . --stack all --sync-claude` |
 | [`audit-vi.mjs`](./skills/brand-vi-architect/scripts/audit-vi.mjs) | **Stage 4/5 硬门禁** | 零 LLM 本地扫描：WCAG 2.2 对比度实测、反 AI 塑料味（霓虹渐变/圆角失控/Token 漂移）、现代前端防坑（`transition: all`、`<summary>` 嵌套标题、`<dialog>` 冗余 ARIA、`hidden` 与内联 `display` 冲突、`prefers-reduced-motion`、WordPress 裸 `&&`）<br>`node skills/brand-vi-architect/scripts/audit-vi.mjs ./vi-system --tokens ./vi-system/tokens.dtcg.json --strict` |
 | [`sync-repo.mjs`](./skills/brand-vi-architect/scripts/sync-repo.mjs) & [`test-suite.mjs`](./skills/brand-vi-architect/scripts/test-suite.mjs) | **仓库自检 CI** | 单源同步根 `SKILL.md` 与 `demo/index.html`（`--check` 接入 CI），并用 Node 原生测试校验全部亮/暗色板、自定义 Hex、编译器、门禁与提取器<br>`node --test skills/brand-vi-architect/scripts/test-suite.mjs` |
 
@@ -121,7 +122,7 @@ Stage 2 · v7.0 真品牌试穿工作台（16 面板 · 74 方案）
    单文件双击打开，输入品牌名/主色 Hex/Logo，模拟 Desktop/768/390 · Dark · RTL 并逐页签字
         ↓
 Stage 3 · 确定性编译冻结标准资产
-   compile-handoff.mjs 一键生成 DESIGN.md + W3C DTCG + tokens.css + Tailwind/WP + 专属 Skill + AGENTS.md
+   compile-handoff.mjs 一键生成 DESIGN.md + W3C DTCG + tokens.css + brand-book.html + Tailwind/WP + 专属 Skill + AGENTS.md
         ↓
 Stage 4 · 本地硬门禁 + 真浏览器双视口验收
    audit-vi.mjs --strict 实测零报错 + 1440×900 / 390×844 零溢出零裂图目视复核
