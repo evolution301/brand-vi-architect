@@ -28,3 +28,6 @@ jobs:
         run: |
           node skills/brand-vi-architect/scripts/audit-vi.mjs skills/brand-vi-architect/templates/interactive-vi-workbench.html --strict
           node skills/brand-vi-architect/scripts/audit-vi.mjs demo/index.html --strict
+
+      - name: Smoke-test v8.0 OKLCH non-colliding palette generator CLI
+        run: node skills/brand-vi-architect/scripts/generate-palettes.mjs --seed "云溪雅集" --style oriental --avoid "#3D473C,#0F766E" --format json > /dev/null

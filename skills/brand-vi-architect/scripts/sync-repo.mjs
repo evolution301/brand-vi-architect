@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Brand VI Architect v7.0 — Single-Source Repository Synchronizer
+ * Brand VI Architect v8.0 — Single-Source Repository Synchronizer
  *
  * Keeps root SKILL.md and demo/index.html 100% synchronized from their canonical
  * sources inside skills/brand-vi-architect/ so dual entry points never drift.

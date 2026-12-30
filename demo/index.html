@@ -1,46 +1,57 @@
 <!doctype html>
-<html lang="zh-CN" data-palette="p1" data-font="f1" data-btn="b1" data-theme="light">
+<html lang="zh-CN" data-palette="p7" data-font="f7" data-btn="b6" data-theme="light" data-paper="on">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Brand VI Architect v7.0 — 交互式品牌视觉操作系统与真品牌试穿工作台</title>
-  <link id="dynamicFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A1E19'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23FAF8F4' stroke-width='2.4'/%3E%3Cpath d='M10 21L16 10L22 21' fill='none' stroke='%23FAF8F4' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <title>Brand VI Architect v8.0 — 东方水墨山水 × 无限不撞色 OKLCH 品牌视觉操作系统</title>
+  <link id="dynamicFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23B83227'/%3E%3Crect x='3' y='3' width='26' height='26' rx='1.5' fill='none' stroke='%23FAF7F0' stroke-width='1.2' stroke-opacity='0.82'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' fill='%23FAF7F0' font-size='15' font-weight='700' font-family='Georgia,serif'%3E%E5%8D%B0%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&family=Inter+Tight:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Jost:wght@300;400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&family=Inter+Tight:wght@300;400;500&family=Inter:wght@300;400;500;600&family=Jost:wght@300;400;500;600;700&family=Ma+Shan+Zheng&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet" />
   <style>
     /* ==========================================================================
-       BRAND VI ARCHITECT v7.0 — LIVE BRAND FITTING ROOM + 16 PANELS + 74 OPTIONS
-       Zero-Dependency Single-File Design OS · Light/Dark · Desktop/768/390 · RTL · ZH/EN
+       BRAND VI ARCHITECT v8.0 — ORIENTAL SHANSHUI × INFINITE OKLCH COLOR ENGINE
+       16 Panels · 90+ Options · 12 Curated Palettes + Infinite Non-Colliding OKLCH
+       Zero-Dependency Single-File Design OS · Light/Dark · Xuan Paper · RTL · ZH/EN
        ========================================================================== */
     :root {
-      --bg: #FFFFFF; --surface: #F6F6F3; --surface-2: #EAECE7;
-      --dark: #1A1E19; --floor: #121511;
-      --brand: #3D473C; --brand-hover: #2B332A; --brand-soft: #C5CFC2; --brand-fg: #FFFFFF; --brand-text: #3D473C;
-      --ink: #1A1D19; --ink-body: #3E423D; --ink-muted: #5C615A;
-      --line: #DFE2DC; --line-strong: #99A096; --line-dark: rgba(255,255,255,0.16);
+      --bg: #FAF7F0; --surface: #F1ECE2; --surface-2: #E6DFD2;
+      --dark: #191B1A; --floor: #111312;
+      --brand: #232524; --brand-hover: #B83227; --brand-soft: #DDD5C7; --brand-fg: #FAF7F0; --brand-text: #232524;
+      --eye: #B83227;
+      --ink: #171918; --ink-body: #3C3F3D; --ink-muted: #5C5E5A;
+      --line: #DDD6C9; --line-strong: #9E9689; --line-dark: rgba(250,247,240,0.16);
       --ok-t: #1F5135; --ok-b: #EFF6F1; --ok-l: #A3CBB3;
       --warn-t: #7A5416; --warn-b: #FAF6EC; --warn-l: #D8BE88;
       --err-t: #9B2C2C; --err-b: #FDF2F2; --err-l: #E0A3A3;
       --info-t: #1F3B5C; --info-b: #F2F6FA; --info-l: #C2D3E6;
-      --font-h1: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-h2: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-h1: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+      --font-h2: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+      --font-body: 'Noto Sans SC', 'PingFang SC', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
-      --w-h1: 300; --w-h2: 400;
-      --btn-r: 0px; --card-r: 0px; --shadow: none;
+      --w-h1: 500; --w-h2: 600;
+      --btn-r: 2px; --card-r: 2px; --shadow: inset 0 0 0 3px var(--bg), inset 0 0 0 4px var(--line);
       --btn-bg: var(--brand); --btn-fg: var(--brand-fg); --btn-bd: var(--brand); --btn-sh: none;
-      --sidebar-w: 284px; --topbar-h: 60px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --sidebar-w: 288px; --topbar-h: 60px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* 6 Built-in Palettes — Light Mode (WCAG 2.2 AA/AAA Verified) */
-    html[data-palette="p2"] { --bg:#FFFFFF; --surface:#FAF8F4; --surface-2:#F2EFE9; --dark:#141413; --floor:#0E0E0D; --brand:#141413; --brand-hover:#6F5B42; --brand-soft:#CFC3B3; --brand-fg:#FFFFFF; --brand-text:#141413; --ink:#141413; --ink-body:#2E2D2A; --ink-muted:#635E56; --line:#E6E1D8; --line-strong:#B7AEA0; }
-    html[data-palette="p3"] { --bg:#FFFFFF; --surface:#F7F8FA; --surface-2:#E8ECF2; --dark:#0F172A; --floor:#090E1A; --brand:#0F766E; --brand-hover:#115E59; --brand-soft:#99F6E4; --brand-fg:#FFFFFF; --brand-text:#0F766E; --ink:#0F172A; --ink-body:#334155; --ink-muted:#58677C; --line:#E2E8F0; --line-strong:#94A3B8; }
-    html[data-palette="p4"] { --bg:#FDFCFB; --surface:#F4F0EA; --surface-2:#E9E2D8; --dark:#231F1D; --floor:#171412; --brand:#9C4D36; --brand-hover:#7D3B28; --brand-soft:#E8C7BB; --brand-fg:#FFFFFF; --brand-text:#9C4D36; --ink:#231F1D; --ink-body:#4A423E; --ink-muted:#6B625D; --line:#E3DBD1; --line-strong:#9E9286; }
-    html[data-palette="p5"] { --bg:#FFFFFF; --surface:#F4F6F9; --surface-2:#E5EAF1; --dark:#112238; --floor:#0A1524; --brand:#1E3A5F; --brand-hover:#152A47; --brand-soft:#BFD2E8; --brand-fg:#FFFFFF; --brand-text:#1E3A5F; --ink:#112238; --ink-body:#34475E; --ink-muted:#576B82; --line:#DCE3EC; --line-strong:#7D91AA; }
-    html[data-palette="p6"] { --bg:#FCFBF9; --surface:#F6F2EF; --surface-2:#EAE2DC; --dark:#221216; --floor:#150B0D; --brand:#6B1D2A; --brand-hover:#51141F; --brand-soft:#E5C2C8; --brand-fg:#FFFFFF; --brand-text:#6B1D2A; --ink:#1E1416; --ink-body:#48393C; --ink-muted:#6A5A5D; --line:#E5DDD8; --line-strong:#9A888C; }
+    /* 6 Modern Global Palettes — Light Mode (WCAG 2.2 AA/AAA Verified) */
+    html[data-palette="p1"] { --bg:#FFFFFF; --surface:#F6F6F3; --surface-2:#EAECE7; --dark:#1A1E19; --floor:#121511; --brand:#3D473C; --brand-hover:#2B332A; --brand-soft:#C5CFC2; --brand-fg:#FFFFFF; --brand-text:#3D473C; --eye:#7C4B27; --ink:#1A1D19; --ink-body:#3E423D; --ink-muted:#5C615A; --line:#DFE2DC; --line-strong:#99A096; }
+    html[data-palette="p2"] { --bg:#FFFFFF; --surface:#FAF8F4; --surface-2:#F2EFE9; --dark:#141413; --floor:#0E0E0D; --brand:#141413; --brand-hover:#6F5B42; --brand-soft:#CFC3B3; --brand-fg:#FFFFFF; --brand-text:#141413; --eye:#6F5B42; --ink:#141413; --ink-body:#2E2D2A; --ink-muted:#635E56; --line:#E6E1D8; --line-strong:#B7AEA0; }
+    html[data-palette="p3"] { --bg:#FFFFFF; --surface:#F7F8FA; --surface-2:#E8ECF2; --dark:#0F172A; --floor:#090E1A; --brand:#0F766E; --brand-hover:#115E59; --brand-soft:#99F6E4; --brand-fg:#FFFFFF; --brand-text:#0F766E; --eye:#B45309; --ink:#0F172A; --ink-body:#334155; --ink-muted:#58677C; --line:#E2E8F0; --line-strong:#94A3B8; }
+    html[data-palette="p4"] { --bg:#FDFCFB; --surface:#F4F0EA; --surface-2:#E9E2D8; --dark:#231F1D; --floor:#171412; --brand:#9C4D36; --brand-hover:#7D3B28; --brand-soft:#E8C7BB; --brand-fg:#FFFFFF; --brand-text:#9C4D36; --eye:#2F5B4E; --ink:#231F1D; --ink-body:#4A423E; --ink-muted:#6B625D; --line:#E3DBD1; --line-strong:#9E9286; }
+    html[data-palette="p5"] { --bg:#FFFFFF; --surface:#F4F6F9; --surface-2:#E5EAF1; --dark:#112238; --floor:#0A1524; --brand:#1E3A5F; --brand-hover:#152A47; --brand-soft:#BFD2E8; --brand-fg:#FFFFFF; --brand-text:#1E3A5F; --eye:#9A342B; --ink:#112238; --ink-body:#34475E; --ink-muted:#576B82; --line:#DCE3EC; --line-strong:#7D91AA; }
+    html[data-palette="p6"] { --bg:#FCFBF9; --surface:#F6F2EF; --surface-2:#EAE2DC; --dark:#221216; --floor:#150B0D; --brand:#6B1D2A; --brand-hover:#51141F; --brand-soft:#E5C2C8; --brand-fg:#FFFFFF; --brand-text:#6B1D2A; --eye:#7C5A2B; --ink:#1E1416; --ink-body:#48393C; --ink-muted:#6A5A5D; --line:#E5DDD8; --line-strong:#9A888C; }
 
-    /* Dark Mode Overrides for All 6 Built-in Palettes (WCAG 2.2 Verified) */
+    /* 6 Oriental Ink-Wash & Shanshui Palettes — Light Mode (Xuan Paper & Traditional Pigments) */
+    html[data-palette="p7"]  { --bg:#FAF7F0; --surface:#F1ECE2; --surface-2:#E6DFD2; --dark:#191B1A; --floor:#111312; --brand:#232524; --brand-hover:#B83227; --brand-soft:#DDD5C7; --brand-fg:#FAF7F0; --brand-text:#232524; --eye:#B83227; --ink:#171918; --ink-body:#3C3F3D; --ink-muted:#5C5E5A; --line:#DDD6C9; --line-strong:#9E9689; }
+    html[data-palette="p8"]  { --bg:#F9F8F3; --surface:#EEF1EC; --surface-2:#E0E6DF; --dark:#142420; --floor:#0D1815; --brand:#1F544A; --brand-hover:#163E36; --brand-soft:#B9DDD4; --brand-fg:#FFFFFF; --brand-text:#1F544A; --eye:#B63E2E; --ink:#16221F; --ink-body:#354540; --ink-muted:#53635E; --line:#D6DDD8; --line-strong:#8FA09A; }
+    html[data-palette="p9"]  { --bg:#FAF6EE; --surface:#F1E9DC; --surface-2:#E5DAC8; --dark:#211B17; --floor:#15110E; --brand:#8A452C; --brand-hover:#6E3420; --brand-soft:#E6C5B6; --brand-fg:#FFFFFF; --brand-text:#8A452C; --eye:#244C54; --ink:#211B17; --ink-body:#473D36; --ink-muted:#685C53; --line:#DFD5C5; --line-strong:#9E8F7D; }
+    html[data-palette="p10"] { --bg:#F7FAFA; --surface:#EBF0F0; --surface-2:#DDE5E6; --dark:#162327; --floor:#0E171A; --brand:#2F5861; --brand-hover:#224249; --brand-soft:#BADAE0; --brand-fg:#FFFFFF; --brand-text:#2F5861; --eye:#A62C22; --ink:#172225; --ink-body:#36464A; --ink-muted:#536569; --line:#D4DFDF; --line-strong:#8B9FA3; }
+    html[data-palette="p11"] { --bg:#FCFDFD; --surface:#EFF3F7; --surface-2:#E1E8F0; --dark:#121F30; --floor:#0B1420; --brand:#1D3E63; --brand-hover:#142C48; --brand-soft:#BBD1EA; --brand-fg:#FFFFFF; --brand-text:#1D3E63; --eye:#A83026; --ink:#121F30; --ink-body:#32455C; --ink-muted:#536780; --line:#D8E1EC; --line-strong:#8499B2; }
+    html[data-palette="p12"] { --bg:#FAF6F0; --surface:#F0E8DC; --surface-2:#E4D8C6; --dark:#1D1713; --floor:#120E0B; --brand:#5E3E2A; --brand-hover:#472D1D; --brand-soft:#DEC9B6; --brand-fg:#FFFFFF; --brand-text:#5E3E2A; --eye:#A62C22; --ink:#1D1713; --ink-body:#463A31; --ink-muted:#685B50; --line:#E0D5C5; --line-strong:#9E8D7B; }
+
+    /* Dark Mode Overrides for All 12 Built-in Palettes (Grounded Night-Ink, WCAG 2.2 Verified) */
     html[data-theme="dark"] {
       --ok-t:#8CE0B0; --ok-b:#12261B; --ok-l:#2B5B40;
       --warn-t:#F0C87A; --warn-b:#271E0F; --warn-l:#63491E;
@@ -48,37 +59,112 @@
       --info-t:#9EC5F0; --info-b:#122030; --info-l:#2B4B6E;
       --line:rgba(255,255,255,0.13); --line-strong:rgba(255,255,255,0.30); --line-dark:rgba(255,255,255,0.18);
     }
-    html[data-theme="dark"][data-palette="p1"] { --bg:#121511; --surface:#1A1E19; --surface-2:#242A23; --dark:#0C0E0B; --floor:#080A08; --brand:#A9BDA6; --brand-hover:#C1D2BE; --brand-soft:#C5CFC2; --brand-fg:#121511; --brand-text:#A9BDA6; --ink:#F3F4F0; --ink-body:#D0D4CC; --ink-muted:#9BA298; }
-    html[data-theme="dark"][data-palette="p2"] { --bg:#111110; --surface:#191816; --surface-2:#252320; --dark:#0A0A09; --floor:#060605; --brand:#D7CBB9; --brand-hover:#EAE0D2; --brand-soft:#CFC3B3; --brand-fg:#141413; --brand-text:#D7CBB9; --ink:#F8F6F2; --ink-body:#D6D1C8; --ink-muted:#A19A8F; }
-    html[data-theme="dark"][data-palette="p3"] { --bg:#0B1120; --surface:#121B2E; --surface-2:#1C2841; --dark:#070B14; --floor:#04070D; --brand:#5EEAD4; --brand-hover:#99F6E4; --brand-soft:#99F6E4; --brand-fg:#0B1120; --brand-text:#5EEAD4; --ink:#F1F5F9; --ink-body:#CBD5E1; --ink-muted:#94A3B8; }
-    html[data-theme="dark"][data-palette="p4"] { --bg:#171412; --surface:#211C19; --surface-2:#2D2622; --dark:#100E0C; --floor:#0B0908; --brand:#E5A38C; --brand-hover:#F0BCAA; --brand-soft:#E8C7BB; --brand-fg:#171412; --brand-text:#E5A38C; --ink:#FAF6F2; --ink-body:#D8CFC7; --ink-muted:#A89E95; }
-    html[data-theme="dark"][data-palette="p5"] { --bg:#0C1624; --surface:#132236; --surface-2:#1C304B; --dark:#070E18; --floor:#040910; --brand:#9EC2EA; --brand-hover:#BAD6F5; --brand-soft:#BFD2E8; --brand-fg:#0C1624; --brand-text:#9EC2EA; --ink:#F2F6FA; --ink-body:#CBD6E4; --ink-muted:#94A6BD; }
-    html[data-theme="dark"][data-palette="p6"] { --bg:#160D10; --surface:#211418; --surface-2:#2E1C22; --dark:#0E0709; --floor:#090406; --brand:#E8A8B3; --brand-hover:#F3C4CC; --brand-soft:#E5C2C8; --brand-fg:#160D10; --brand-text:#E8A8B3; --ink:#FAF5F6; --ink-body:#DACCD0; --ink-muted:#A89499; }
+    html[data-theme="dark"][data-palette="p1"]  { --bg:#121511; --surface:#1A1E19; --surface-2:#242A23; --dark:#0C0E0B; --floor:#080A08; --brand:#A9BDA6; --brand-hover:#C1D2BE; --brand-soft:#C5CFC2; --brand-fg:#121511; --brand-text:#A9BDA6; --eye:#E0AC84; --ink:#F3F4F0; --ink-body:#D0D4CC; --ink-muted:#9BA298; }
+    html[data-theme="dark"][data-palette="p2"]  { --bg:#111110; --surface:#191816; --surface-2:#252320; --dark:#0A0A09; --floor:#060605; --brand:#D7CBB9; --brand-hover:#EAE0D2; --brand-soft:#CFC3B3; --brand-fg:#141413; --brand-text:#D7CBB9; --eye:#DFC6A6; --ink:#F8F6F2; --ink-body:#D6D1C8; --ink-muted:#A19A8F; }
+    html[data-theme="dark"][data-palette="p3"]  { --bg:#0B1120; --surface:#121B2E; --surface-2:#1C2841; --dark:#070B14; --floor:#04070D; --brand:#5EEAD4; --brand-hover:#99F6E4; --brand-soft:#99F6E4; --brand-fg:#0B1120; --brand-text:#5EEAD4; --eye:#F6B97A; --ink:#F1F5F9; --ink-body:#CBD5E1; --ink-muted:#94A3B8; }
+    html[data-theme="dark"][data-palette="p4"]  { --bg:#171412; --surface:#211C19; --surface-2:#2D2622; --dark:#100E0C; --floor:#0B0908; --brand:#E5A38C; --brand-hover:#F0BCAA; --brand-soft:#E8C7BB; --brand-fg:#171412; --brand-text:#E5A38C; --eye:#8CC9B5; --ink:#FAF6F2; --ink-body:#D8CFC7; --ink-muted:#A89E95; }
+    html[data-theme="dark"][data-palette="p5"]  { --bg:#0C1624; --surface:#132236; --surface-2:#1C304B; --dark:#070E18; --floor:#040910; --brand:#9EC2EA; --brand-hover:#BAD6F5; --brand-soft:#BFD2E8; --brand-fg:#0C1624; --brand-text:#9EC2EA; --eye:#EA948B; --ink:#F2F6FA; --ink-body:#CBD6E4; --ink-muted:#94A6BD; }
+    html[data-theme="dark"][data-palette="p6"]  { --bg:#160D10; --surface:#211418; --surface-2:#2E1C22; --dark:#0E0709; --floor:#090406; --brand:#E8A8B3; --brand-hover:#F3C4CC; --brand-soft:#E5C2C8; --brand-fg:#160D10; --brand-text:#E8A8B3; --eye:#DFBE8F; --ink:#FAF5F6; --ink-body:#DACCD0; --ink-muted:#A89499; }
+    html[data-theme="dark"][data-palette="p7"]  { --bg:#121413; --surface:#1B1E1C; --surface-2:#262A27; --dark:#0B0D0C; --floor:#070808; --brand:#E2D8C8; --brand-hover:#F0E8DA; --brand-soft:#DDD5C7; --brand-fg:#121413; --brand-text:#E2D8C8; --eye:#EB8B80; --ink:#F4F0E6; --ink-body:#D4CEC2; --ink-muted:#9E988D; }
+    html[data-theme="dark"][data-palette="p8"]  { --bg:#0E1715; --surface:#162320; --surface-2:#20312D; --dark:#090F0E; --floor:#050908; --brand:#87CEBC; --brand-hover:#A9DFD1; --brand-soft:#B9DDD4; --brand-fg:#0E1715; --brand-text:#87CEBC; --eye:#EC9385; --ink:#F2F5F2; --ink-body:#CCD6D2; --ink-muted:#92A39D; }
+    html[data-theme="dark"][data-palette="p9"]  { --bg:#161210; --surface:#211B17; --surface-2:#2E2520; --dark:#0E0B0A; --floor:#080605; --brand:#E6A38A; --brand-hover:#F2BCAA; --brand-soft:#E6C5B6; --brand-fg:#161210; --brand-text:#E6A38A; --eye:#8DC3CE; --ink:#F8F3EB; --ink-body:#D7CEC4; --ink-muted:#A79B8F; }
+    html[data-theme="dark"][data-palette="p10"] { --bg:#0F1619; --surface:#172226; --surface-2:#223137; --dark:#0A0F11; --floor:#06090A; --brand:#92C7D2; --brand-hover:#B2DCE5; --brand-soft:#BADAE0; --brand-fg:#0F1619; --brand-text:#92C7D2; --eye:#EA8D84; --ink:#F1F6F6; --ink-body:#CAD6D8; --ink-muted:#92A5A8; }
+    html[data-theme="dark"][data-palette="p11"] { --bg:#0C1420; --surface:#142133; --surface-2:#1E3049; --dark:#070D16; --floor:#04080E; --brand:#96BFE8; --brand-hover:#B5D4F4; --brand-soft:#BBD1EA; --brand-fg:#0C1420; --brand-text:#96BFE8; --eye:#EB8F87; --ink:#F2F6FA; --ink-body:#CBD5E3; --ink-muted:#92A4BC; }
+    html[data-theme="dark"][data-palette="p12"] { --bg:#15110E; --surface:#201A15; --surface-2:#2C241E; --dark:#0D0A08; --floor:#070504; --brand:#DEB48F; --brand-hover:#ECCAAF; --brand-soft:#DEC9B6; --brand-fg:#15110E; --brand-text:#DEB48F; --eye:#EC8E85; --ink:#F7F2EA; --ink-body:#D7CEC2; --ink-muted:#A69A8D; }
 
-    /* 6 Typography Voices */
+    /* 8 Typography Voices (Global + Song Woodblock Serif + Oriental Ink Calligraphy) */
+    html[data-font="f1"] { --font-h1:'Inter Tight', -apple-system, sans-serif; --font-h2:'Inter Tight', sans-serif; --font-body:'Inter', -apple-system, sans-serif; --w-h1:300; --w-h2:400; }
     html[data-font="f2"] { --font-h1:'Bodoni Moda', Georgia, serif; --font-h2:'Playfair Display', Georgia, serif; --font-body:'Jost', sans-serif; --w-h1:700; --w-h2:700; }
     html[data-font="f3"] { --font-h1:'Plus Jakarta Sans', sans-serif; --font-h2:'Plus Jakarta Sans', sans-serif; --font-body:'Inter', sans-serif; --w-h1:600; --w-h2:600; }
     html[data-font="f4"] { --font-h1:'Cormorant Garamond', Georgia, serif; --font-h2:'Cormorant Garamond', Georgia, serif; --font-body:'DM Sans', sans-serif; --w-h1:600; --w-h2:600; }
     html[data-font="f5"] { --font-h1:'Newsreader', Georgia, serif; --font-h2:'Newsreader', Georgia, serif; --font-body:'Inter', sans-serif; --w-h1:400; --w-h2:600; }
     html[data-font="f6"] { --font-h1:'Space Grotesk', sans-serif; --font-h2:'Space Grotesk', sans-serif; --font-body:'Inter', sans-serif; --w-h1:500; --w-h2:600; }
+    html[data-font="f7"] { --font-h1:'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif; --font-h2:'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif; --font-body:'Noto Sans SC', 'PingFang SC', 'Inter', sans-serif; --w-h1:500; --w-h2:600; }
+    html[data-font="f8"] { --font-h1:'Ma Shan Zheng', 'ZCOOL XiaoWei', 'Kaiti SC', 'Noto Serif SC', serif; --font-h2:'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif; --font-body:'Noto Serif SC', 'PingFang SC', 'Inter', serif; --w-h1:400; --w-h2:600; }
 
-    /* 5 Button & Geometry Systems */
-    html[data-btn="b2"] { --btn-r:4px; --card-r:6px; --shadow:0 10px 28px rgba(0,0,0,0.06); }
-    html[data-btn="b3"] { --btn-r:999px; --card-r:14px; --shadow:0 12px 32px rgba(0,0,0,0.08); }
-    html[data-btn="b4"] { --btn-r:0px; --card-r:0px; --shadow:none; --btn-bg:transparent; --btn-fg:var(--ink); --btn-bd:var(--ink); }
-    html[data-btn="b5"] { --btn-r:2px; --card-r:2px; --shadow:4px 4px 0 var(--ink); --btn-sh:3px 3px 0 var(--ink); }
+    /* 7 Button & Geometry Systems (Global + Song Scroll Double-Rule + Carved Jade) */
+    html[data-btn="b1"] { --btn-r:0px; --card-r:0px; --shadow:none; --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:none; }
+    html[data-btn="b2"] { --btn-r:4px; --card-r:6px; --shadow:0 10px 28px rgba(0,0,0,0.06); --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:none; }
+    html[data-btn="b3"] { --btn-r:999px; --card-r:14px; --shadow:0 12px 32px rgba(0,0,0,0.08); --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:none; }
+    html[data-btn="b4"] { --btn-r:0px; --card-r:0px; --shadow:none; --btn-bg:transparent; --btn-fg:var(--ink); --btn-bd:var(--ink); --btn-sh:none; }
+    html[data-btn="b5"] { --btn-r:2px; --card-r:2px; --shadow:4px 4px 0 var(--ink); --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:3px 3px 0 var(--ink); }
+    html[data-btn="b6"] { --btn-r:2px; --card-r:2px; --shadow:inset 0 0 0 3px var(--bg), inset 0 0 0 4px var(--line); --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:none; }
+    html[data-btn="b7"] { --btn-r:6px; --card-r:6px; --shadow:0 12px 30px rgba(23,25,24,0.07); --btn-bg:var(--brand); --btn-fg:var(--brand-fg); --btn-bd:var(--brand); --btn-sh:none; }
 
     *, *::before, *::after { box-sizing: border-box; }
     [hidden] { display: none !important; }
     [role="tabpanel"][hidden] { pointer-events: none; z-index: 0; }
     [role="tabpanel"]:not([hidden]) { position: relative; z-index: 1; }
     html { scroll-behavior: smooth; overflow-x: clip; }
-    body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.65; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.65; overflow-x: clip; -webkit-font-smoothing: antialiased; position: relative; }
+
+    /* Optional Xuan Paper Fiber Grain (Zero External Assets — Pure Inline SVG Noise) */
+    html[data-paper="on"] body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1100;
+      opacity: 0.042;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.9'/%3E%3C/svg%3E");
+    }
+    html[data-theme="dark"][data-paper="on"] body::before { opacity: 0.028; }
+
     [dir="rtl"] * { letter-spacing: 0 !important; }
     svg { display: block; max-width: 100%; }
     code { font-family: var(--font-mono); font-size: 0.9em; }
     .tabular { font-variant-numeric: tabular-nums; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); border: 0; }
+
+    /* Oriental Shanshui Scroll Banner, Vertical Colophon & OKLCH Studio Primitives */
+    .shanshui-scroll {
+      position: relative; overflow: hidden; border: 1px solid var(--line-strong);
+      border-radius: var(--card-r); background: var(--bg); margin-bottom: 18px; min-height: 148px;
+    }
+    .shanshui-scroll__art { position: absolute; inset: 0; pointer-events: none; }
+    .shanshui-scroll__art svg { width: 100%; height: 100%; }
+    .shanshui-scroll__body {
+      position: relative; z-index: 1; padding: 18px 22px; display: flex; justify-content: space-between;
+      align-items: flex-start; gap: 16px; min-height: 148px;
+    }
+    .vertical-colophon {
+      writing-mode: vertical-rl; text-orientation: upright;
+      font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+      font-size: 12px; letter-spacing: 0.24em; color: var(--ink-muted);
+      border-inline-start: 1px solid var(--line); padding-inline-start: 8px; line-height: 1.5;
+    }
+    .seal-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 2px 6px; border: 1px solid var(--eye); color: var(--eye);
+      font-family: 'Noto Serif SC', 'Songti SC', serif; font-size: 11px; font-weight: 700;
+      border-radius: var(--btn-r); line-height: 1.2;
+    }
+    .track-lbl {
+      font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--ink-muted); margin: 0 0 7px; display: flex; align-items: center; gap: 8px;
+    }
+    .track-lbl::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .oklch-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .oklch-ctrl { display: flex; flex-direction: column; gap: 5px; font-size: 12px; }
+    .oklch-ctrl label { display: flex; justify-content: space-between; font-weight: 600; color: var(--ink); }
+    .oklch-ctrl input[type="range"] { width: 100%; accent-color: var(--brand); margin: 0; }
+    .oklch-ctrl select { height: 34px; padding: 0 9px; border: 1px solid var(--line-strong); border-radius: var(--btn-r); background: var(--surface); color: var(--ink); font-size: 12.5px; }
+    .seed-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .seed-card {
+      appearance: none; text-align: start; padding: 10px 12px; cursor: pointer;
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--card-r);
+      transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+    }
+    .seed-card:hover, .seed-card[aria-pressed="true"] { border-color: var(--brand); background: var(--bg); }
+    .seed-card[aria-pressed="true"] { box-shadow: inset 3px 0 0 var(--eye); }
+    .seed-strip { display: grid; grid-template-columns: 2fr 1.2fr 1.4fr 0.7fr; height: 18px; border: 1px solid var(--line); margin-bottom: 7px; overflow: hidden; }
+    .extract-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+    .extract-chip {
+      appearance: none; display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px;
+      border: 1px solid var(--line-strong); border-radius: var(--btn-r); background: var(--surface);
+      color: var(--ink); font-size: 11.5px; cursor: pointer;
+    }
+    .extract-chip i { width: 12px; height: 12px; border: 1px solid var(--line-strong); display: inline-block; }
 
     /* ==================== STORYBOOK SIDEBAR + WORKSPACE SHELL ==================== */
     .ds-shell { display: grid; grid-template-columns: var(--sidebar-w) minmax(0, 1fr); min-height: 100vh; }
@@ -162,11 +248,12 @@
 
     @container ds (max-width: 960px) {
       .split-3, .split-2 { grid-template-columns: 1fr !important; }
-      .grid-4, .rv-howto { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+      .grid-4, .rv-howto, .oklch-grid, .seed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
       .rv-actions { position: static !important; box-shadow: none !important; }
     }
     @container ds (max-width: 560px) {
-      .grid-2, .grid-3, .grid-4, .split-2, .split-3, .rv-howto, .rv-row { grid-template-columns: 1fr !important; }
+      .grid-2, .grid-3, .grid-4, .split-2, .split-3, .rv-howto, .rv-row, .oklch-grid, .seed-grid { grid-template-columns: 1fr !important; }
+      .shanshui-scroll__body { flex-direction: column; }
       .p-head h1 { font-size: 24px !important; }
       .hide-mob { display: none !important; }
       .rv-scope { grid-template-columns: auto minmax(0, 1fr) !important; }
@@ -238,6 +325,9 @@
     .btn--inv-out { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,0.48); box-shadow: none; }
     .btn--inv-out:hover { background: #FFFFFF; color: #111111; }
     .btn--danger { background: var(--err-t); border-color: var(--err-t); color: #FFFFFF; box-shadow: none; }
+    .btn--eye { background: var(--eye); border-color: var(--eye); color: #FAF7F0; box-shadow: none; }
+    .btn--eye:hover { background: var(--brand); border-color: var(--brand); color: var(--brand-fg); }
+    html[data-theme="dark"] .btn--eye { color: #14120F; }
     .btn[disabled] { background: var(--surface-2); color: var(--ink-muted); border-color: var(--line); cursor: not-allowed; box-shadow: none; }
     .btn-link { color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 500; border-bottom: 1px solid var(--line-strong); padding-bottom: 2px; }
     .btn-link:hover { color: var(--brand-text); border-bottom-color: var(--brand); }
@@ -356,7 +446,7 @@
       <div class="ds-side__head">
         <a class="ds-side__brand" href="#top" data-goto="p-palette">
           Brand VI Architect
-          <span class="ds-side__sub">v7.0 · 16 Panels · 74 Options</span>
+          <span class="ds-side__sub">v8.0 · 水墨山水 × OKLCH 引擎</span>
         </a>
         <button type="button" class="ds-side__close" id="sideCloseBtn" aria-label="Close menu">&times;</button>
       </div>
@@ -365,11 +455,12 @@
       <div class="ds-fit" aria-label="Live brand fitting controls">
         <div class="ds-fit__lbl">
           <span data-i18n="fitTitle">真品牌实时试穿</span>
-          <button type="button" id="clearCustomHexBtn" style="appearance:none; border:0; background:none; color:var(--brand-text); font-size:10.5px; cursor:pointer; padding:0;" hidden data-i18n="resetHex">恢复预设色</button>
+          <button type="button" id="clearCustomHexBtn" style="appearance:none; border:0; background:none; color:var(--eye); font-size:10.5px; font-weight:600; cursor:pointer; padding:0;" hidden data-i18n="resetHex">恢复预设色</button>
         </div>
         <div class="ds-fit__row">
-          <input type="text" id="liveBrandInput" placeholder="输入品牌名 (如 KRONOS)" aria-label="Brand Name" />
-          <input type="color" id="liveHexPicker" value="#3D473C" title="自定义品牌主色 Hex" aria-label="Custom Brand Hex Color" />
+          <input type="text" id="liveBrandInput" placeholder="输入品牌名 (如 云溪茶舍)" aria-label="Brand Name" />
+          <input type="color" id="liveHexPicker" value="#232524" title="品牌主色 (骨)" aria-label="Custom Brand Primary Hex" />
+          <input type="color" id="liveEyePicker" value="#B83227" title="点睛印色 (眼)" aria-label="Custom Seal Accent Hex" />
         </div>
       </div>
 
@@ -377,18 +468,18 @@
         <div>
           <div class="ds-nav__group">I · Brand Foundation</div>
           <ul class="ds-nav__list">
-            <li><button type="button" class="ds-nav__btn" data-panel="p-palette" aria-current="page"><span><span class="ds-nav__num">01</span><span data-i18n="nav_palette">色彩与自定义主色 (6+)</span></span><span class="ds-nav__tag" data-badge="palette">V1</span></button></li>
-            <li><button type="button" class="ds-nav__btn" data-panel="p-font"><span><span class="ds-nav__num">02</span><span data-i18n="nav_font">排印与字阶 (6)</span></span><span class="ds-nav__tag" data-badge="font">V1</span></button></li>
-            <li><button type="button" class="ds-nav__btn" data-panel="p-motif"><span><span class="ds-nav__num">03</span><span data-i18n="nav_motif">标志上传与辅助图形 (5)</span></span><span class="ds-nav__tag" data-badge="motif">V1</span></button></li>
-            <li><button type="button" class="ds-nav__btn" data-panel="p-buttons"><span><span class="ds-nav__num">04</span><span data-i18n="nav_buttons">栅格·动效·按钮 (5)</span></span><span class="ds-nav__tag" data-badge="btn">V1</span></button></li>
-            <li><button type="button" class="ds-nav__btn" data-panel="p-voice"><span><span class="ds-nav__num">05</span><span data-i18n="nav_voice">品牌声线与微文案 (5)</span></span><span class="ds-nav__tag" data-badge="voice">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-palette" aria-current="page"><span><span class="ds-nav__num">01</span><span data-i18n="nav_palette">水墨传统色与 OKLCH (12+∞)</span></span><span class="ds-nav__tag" data-badge="palette">V7</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-font"><span><span class="ds-nav__num">02</span><span data-i18n="nav_font">排印字阶与竖排题跋 (8)</span></span><span class="ds-nav__tag" data-badge="font">V7</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-motif"><span><span class="ds-nav__num">03</span><span data-i18n="nav_motif">山水辅助图形与朱砂印 (9)</span></span><span class="ds-nav__tag" data-badge="motif">V6</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-buttons"><span><span class="ds-nav__num">04</span><span data-i18n="nav_buttons">卷轴几何·动效·按钮 (7)</span></span><span class="ds-nav__tag" data-badge="btn">V6</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-voice"><span><span class="ds-nav__num">05</span><span data-i18n="nav_voice">品牌声线与诗意微文案 (6)</span></span><span class="ds-nav__tag" data-badge="voice">V6</span></button></li>
           </ul>
         </div>
         <div>
           <div class="ds-nav__group">II · Chrome &amp; Commercial</div>
           <ul class="ds-nav__list">
             <li><button type="button" class="ds-nav__btn" data-panel="p-header"><span><span class="ds-nav__num">06</span><span data-i18n="nav_header">全局导航栏 Header (6)</span></span><span class="ds-nav__tag" data-badge="header">V1</span></button></li>
-            <li><button type="button" class="ds-nav__btn" data-panel="p-hero"><span><span class="ds-nav__num">07</span><span data-i18n="nav_hero">首屏构图 Hero (6)</span></span><span class="ds-nav__tag" data-badge="hero">V1</span></button></li>
+            <li><button type="button" class="ds-nav__btn" data-panel="p-hero"><span><span class="ds-nav__num">07</span><span data-i18n="nav_hero">首屏与山水卷轴 Hero (7)</span></span><span class="ds-nav__tag" data-badge="hero">V7</span></button></li>
             <li><button type="button" class="ds-nav__btn" data-panel="p-commercial"><span><span class="ds-nav__num">08</span><span data-i18n="nav_commercial">商业模块与 PDP (5)</span></span><span class="ds-nav__tag" data-badge="commercial">V1</span></button></li>
             <li><button type="button" class="ds-nav__btn" data-panel="p-form"><span><span class="ds-nav__num">09</span><span data-i18n="nav_form">表单与校验体系 (6)</span></span><span class="ds-nav__tag" data-badge="form">V1</span></button></li>
             <li><button type="button" class="ds-nav__btn" data-panel="p-feedback"><span><span class="ds-nav__num">10</span><span data-i18n="nav_feedback">系统反馈·弹窗·客服</span></span><span class="ds-nav__tag">STD</span></button></li>
@@ -413,8 +504,8 @@
       </nav>
 
       <div class="ds-side__foot">
-        <strong>Brand VI Architect v7.0</strong><br />
-        <span data-i18n="sideFoot">真品牌试穿 · Light/Dark · 直出 DESIGN.md &amp; DTCG</span>
+        <strong>Brand VI Architect v8.0</strong><br />
+        <span data-i18n="sideFoot">东方水墨山水 · 无限不撞色 OKLCH · DESIGN.md</span>
       </div>
     </aside>
 
@@ -423,13 +514,16 @@
       <header class="ds-topbar">
         <div style="display:flex; align-items:center; gap:10px; min-width:0;">
           <button type="button" class="ds-menu-btn" id="sideOpenBtn" aria-label="Open directory">&#9776;</button>
-          <div class="ds-crumb"><span id="activeChap">I · Brand Foundation</span><strong id="activeTitle">01 · 色彩体系</strong></div>
+          <div class="ds-crumb"><span id="activeChap">I · Brand Foundation</span><strong id="activeTitle">01 · 水墨传统色与 OKLCH</strong></div>
         </div>
         <div class="ds-tools">
           <div class="ds-seg hide-mob" role="group" aria-label="Viewport simulator">
             <button type="button" data-vp="desktop" aria-pressed="true">Desktop</button>
             <button type="button" data-vp="tablet" aria-pressed="false">768px</button>
             <button type="button" data-vp="mobile" aria-pressed="false">390px</button>
+          </div>
+          <div class="ds-seg hide-mob" role="group" aria-label="Xuan Paper Texture">
+            <button type="button" id="paperToggleBtn" aria-pressed="true" title="开关宣纸微纤维质感">宣纸纹</button>
           </div>
           <div class="ds-seg" role="group" aria-label="Theme mode">
             <button type="button" data-theme-set="light" aria-pressed="true">Light</button>
@@ -453,14 +547,48 @@
           <button type="button" id="vpExitBtn" style="background:transparent; border:1px solid rgba(255,255,255,0.45); color:#FFF; padding:3px 10px; font-size:10.5px; cursor:pointer;" data-i18n="exitSim">退出模拟</button>
         </div>
 
-        <!-- 01 PALETTE & LIVE CUSTOM HEX ENGINE -->
-        <section class="ds-panel is-active" id="p-palette" data-chap="I · Brand Foundation" data-title="01 · 色彩体系与自定义主色">
+        <!-- 01 PALETTE, ORIENTAL TRADITIONAL COLORS & INFINITE OKLCH STUDIO -->
+        <section class="ds-panel is-active" id="p-palette" data-chap="I · Brand Foundation" data-title="01 · 水墨传统色与无限不撞色 OKLCH">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter I · Color System &amp; Live WCAG Audit</span><h1 data-i18n="h1_palette">为您的品牌，定义每一处视觉与交互标准。</h1></div>
-            <p data-i18n="desc_palette">内置 6 套经 WCAG 2.2 亮/暗双模校验的高对比色板，亦支持输入任意品牌主色 Hex 自动推导全套色阶并实时核验对比度。</p>
+            <div><span class="p-kicker">Chapter I · Oriental Shanshui × Infinite Non-Colliding OKLCH Engine</span><h1 data-i18n="h1_palette">墨分五色，千里江山；一品牌一色域，永不撞色。</h1></div>
+            <p data-i18n="desc_palette">融合 6 套中国传统水墨山水色板（宋韵/青绿/浅绛/天青/青花/沉香）、6 套国际现代色板，以及无限不撞色 OKLCH 参数工坊与 Logo 自动取色，实时输出 WCAG 2.2 + APCA 双指标。</p>
           </div>
-          <div class="vp" role="group" aria-label="选择色彩体系">
-            <button type="button" aria-pressed="true" data-pick="palette" data-val="p1" data-short="V1" data-label="V1 建筑矿物绿(75/15/10)">V1 建筑矿物</button>
+
+          <!-- Procedural Shanshui Living Scroll Header -->
+          <div class="shanshui-scroll">
+            <div class="shanshui-scroll__art" id="liveShanshuiBanner"></div>
+            <div class="shanshui-scroll__body">
+              <div style="min-width:0;">
+                <span class="seal-badge" id="nearestPigmentBadge">近传统色 · 松烟墨</span>
+                <div style="font-family:var(--font-h1); font-size:clamp(1.2rem,2.05vw,1.68rem); line-height:1.28; margin:8px 0 4px; color:var(--ink);">
+                  <span data-brand-slot>云溪雅集</span> · 东方水墨与现代秩序
+                </div>
+                <div style="font-size:12.5px; color:var(--ink-muted);" class="tabular">
+                  <span id="oklchReadout">oklch(26.2% 0.004 145)</span> &middot; 场/面/墨/界/骨/眼 六槽同构
+                </div>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:12px; flex-shrink:0;">
+                <div class="vertical-colophon hide-mob" style="font-size:11px; letter-spacing:0.18em;">墨分五色</div>
+                <div id="bannerSealSlot" aria-hidden="true"></div>
+                <button type="button" class="btn btn--outline btn--sm" id="rerollShanshuiBtn" title="按新种子重绘算法远山">重绘山水</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dual-Track 12 Curated Palettes -->
+          <div class="track-lbl">东方古风 · 中国传统色与水墨山水（6 套 · 场/面/墨/界/骨/眼）</div>
+          <div class="vp" role="group" aria-label="选择东方水墨传统色板" style="margin-bottom:14px;">
+            <button type="button" aria-pressed="true" data-pick="palette" data-val="p7" data-short="V7" data-label="V7 宋韵水墨·宣纸朱砂(82/14/4)">V7 宋韵水墨</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p8" data-short="V8" data-label="V8 千里江山·青绿山水(78/16/6)">V8 千里青绿</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p9" data-short="V9" data-label="V9 富春山居·浅绛赭石(80/14/6)">V9 富春浅绛</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p10" data-short="V10" data-label="V10 汝窑天青·江南烟雨(82/14/4)">V10 汝窑天青</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p11" data-short="V11" data-label="V11 青花瓷韵·景德黛蓝(84/12/4)">V11 青花黛蓝</button>
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p12" data-short="V12" data-label="V12 徽墨古茶·漆器沉香(78/16/6)">V12 徽墨古茶</button>
+          </div>
+
+          <div class="track-lbl">国际现代美学（6 套 · 建筑/静奢/科技/工艺/学院/出版）</div>
+          <div class="vp" role="group" aria-label="选择国际现代色彩体系">
+            <button type="button" aria-pressed="false" data-pick="palette" data-val="p1" data-short="V1" data-label="V1 建筑矿物绿(75/15/10)">V1 建筑矿物</button>
             <button type="button" aria-pressed="false" data-pick="palette" data-val="p2" data-short="V2" data-label="V2 温润静奢黑白+暖灰褐(80/18/2)">V2 温润静奢</button>
             <button type="button" aria-pressed="false" data-pick="palette" data-val="p3" data-short="V3" data-label="V3 现代科技松青(82/12/6)">V3 现代科技</button>
             <button type="button" aria-pressed="false" data-pick="palette" data-val="p4" data-short="V4" data-label="V4 砂岩赤陶工艺(78/14/8)">V4 砂岩赤陶</button>
@@ -468,40 +596,98 @@
             <button type="button" aria-pressed="false" data-pick="palette" data-val="p6" data-short="V6" data-label="V6 典雅勃艮第酒红(80/14/6)">V6 典雅酒红</button>
           </div>
 
+          <!-- INFINITE NON-COLLIDING OKLCH COLOR STUDIO -->
           <div class="card" style="margin-bottom:18px;">
-            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
               <div>
-                <strong style="display:block; font-size:14px;" data-i18n="customHexTitle">自有品牌主色试穿（Custom Brand Hex Engine）</strong>
-                <span style="font-size:12.5px; color:var(--ink-muted);" data-i18n="customHexDesc">输入已有品牌主色，自动生成 Light/Dark 完整色阶并即时计算 WCAG 2.2 对比度。</span>
+                <strong style="display:block; font-size:14.5px;" data-i18n="customHexTitle">无限不撞色 OKLCH 色彩工坊（防多客户撞色 + 图像取色）</strong>
+                <span style="font-size:12.5px; color:var(--ink-muted);" data-i18n="customHexDesc">基于当前品牌名种子或上传 Logo/山水图实时推演 6 套专属不撞色方案，按目标对比度在 OKLCH 空间精准求解亮/暗双模。</span>
               </div>
-              <div style="display:flex; align-items:center; gap:8px;">
-                <input type="text" id="panelHexInput" value="" placeholder="#1E3A5F" maxlength="7" aria-label="Custom Brand Hex Input" style="width:108px; height:36px; padding:0 10px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); color:var(--ink); font-family:var(--font-mono); font-size:13px;" />
-                <button type="button" class="btn btn--sm" id="applyHexBtn" data-i18n="applyHex">应用主色</button>
-                <span id="liveWcagBadge" class="badge badge--ok tabular">AAA · 9.68:1</span>
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
+                <select id="seedStyleSelect" aria-label="生成风格偏向" style="height:34px; padding:0 9px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); color:var(--ink); font-size:12px;">
+                  <option value="oriental" selected>东方水墨山水系</option>
+                  <option value="mixed">东西美学融合系</option>
+                  <option value="modern">国际现代极简系</option>
+                </select>
+                <button type="button" class="btn btn--eye btn--sm" id="shuffleSeedBtn">换一批专属不撞色</button>
+                <button type="button" class="btn btn--outline btn--sm" id="extractImgBtn">上传图/Logo取色</button>
+                <input type="file" id="extractImgFile" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden />
+                <span id="liveWcagBadge" class="badge badge--ok tabular">AAA · 14.3:1</span>
+                <span id="liveApcaBadge" class="badge tabular">APCA Lc 98</span>
               </div>
             </div>
+
+            <!-- Parametric OKLCH Sliders + Custom Hex -->
+            <div class="oklch-grid">
+              <div class="oklch-ctrl">
+                <label for="panelHexInput"><span>主色 Hex（骨）</span><span class="tabular" id="hueValLbl" style="color:var(--brand-text);">145°</span></label>
+                <div style="display:flex; gap:6px;">
+                  <input type="text" id="panelHexInput" value="" placeholder="#1F544A" maxlength="7" aria-label="Custom Brand Hex Input" style="flex:1; min-width:0; height:34px; padding:0 9px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); color:var(--ink); font-family:var(--font-mono); font-size:12.5px;" />
+                  <button type="button" class="btn btn--sm" id="applyHexBtn" data-i18n="applyHex">应用</button>
+                </div>
+                <input type="range" id="oklchHueSlider" min="0" max="359" value="165" aria-label="OKLCH Hue" />
+              </div>
+              <div class="oklch-ctrl">
+                <label for="oklchChromaSlider"><span>彩度克制度（Chroma）</span><span class="tabular" id="chromaValLbl">0.85x</span></label>
+                <input type="range" id="oklchChromaSlider" min="30" max="130" value="85" aria-label="OKLCH Chroma Restraint" />
+                <span style="font-size:11px; color:var(--ink-muted);">越低越呈宋瓷水墨静奢感</span>
+              </div>
+              <div class="oklch-ctrl">
+                <label for="oklchHarmonySel"><span>配色和谐（双色眼）</span></label>
+                <select id="oklchHarmonySel" aria-label="Color Harmony Mode">
+                  <option value="shanshui" selected>山水朱砂印眼 (Shanshui)</option>
+                  <option value="mono">单色墨韵 (Monochrome)</option>
+                  <option value="analogous">邻近丹青 (Analogous)</option>
+                  <option value="complementary">互补高转化 (Complementary)</option>
+                  <option value="split">分裂互补 (Split-Comp)</option>
+                </select>
+              </div>
+              <div class="oklch-ctrl">
+                <label for="oklchTempSel"><span>宣纸/底面冷暖（场）</span></label>
+                <select id="oklchTempSel" aria-label="Surface Temperature">
+                  <option value="xuan" selected>古宣纸白 (#FAF7F0)</option>
+                  <option value="warm">温润石灰 (#FDFBF7)</option>
+                  <option value="neutral">纯画廊白 (#FFFFFF)</option>
+                  <option value="cool">烟雨天青 (#F9FBFD)</option>
+                  <option value="tinted">品牌微色偏 (Tinted)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Extracted Logo/Image Colors Bar (revealed after image upload) -->
+            <div class="extract-row" id="extractedColorsBar" hidden>
+              <span style="font-size:11.5px; font-weight:600; color:var(--ink-muted);">从图片提取的主色（点击即刻生成 OKLCH 色板）：</span>
+              <div id="extractedChips" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+            </div>
+
+            <!-- 6 Dynamically Synthesized Non-Colliding Brand Strategy Palettes -->
+            <div class="seed-grid" id="generatedSeedGrid"></div>
           </div>
 
-          <div class="grid-4" id="paletteCards" style="margin-bottom:18px;"></div>
+          <!-- 6-Slot Swatch Cards (场/面/骨/眼/墨/界) -->
+          <div class="grid-3" id="paletteCards" style="margin-bottom:18px;"></div>
 
           <div class="card">
-            <strong style="display:block; margin-bottom:8px;">色彩面积比例与无障碍红线（Light &amp; Dark 同构）</strong>
-            <div style="display:grid; grid-template-columns:78fr 15fr 7fr; height:40px; border:1px solid var(--line); border-radius:var(--btn-r); overflow:hidden; font-size:12px;" class="tabular">
-              <div style="background:var(--bg); color:var(--ink); display:flex; align-items:center; padding-inline:12px;">75–82% Canvas &amp; Surface</div>
-              <div style="background:var(--brand); color:var(--brand-fg); display:flex; align-items:center; padding-inline:10px;">12–18% Brand</div>
-              <div style="background:var(--dark); color:#FFF; display:flex; align-items:center; justify-content:center;">Anchor</div>
+            <strong style="display:block; margin-bottom:8px;">东方六槽面积红线（场/面 80% · 骨 14% · 镇墨 4% · 朱砂点睛眼 ≤ 2%）</strong>
+            <div style="display:grid; grid-template-columns:76fr 14fr 6fr 4fr; height:40px; border:1px solid var(--line); border-radius:var(--btn-r); overflow:hidden; font-size:12px;" class="tabular">
+              <div style="background:var(--bg); color:var(--ink); display:flex; align-items:center; padding-inline:12px;">76–82% 场 · 宣纸留白</div>
+              <div style="background:var(--brand); color:var(--brand-fg); display:flex; align-items:center; padding-inline:10px;">14% 骨</div>
+              <div style="background:var(--dark); color:#FFF; display:flex; align-items:center; justify-content:center;">墨</div>
+              <div style="background:var(--eye); color:#FAF7F0; display:flex; align-items:center; justify-content:center; font-weight:700;">眼</div>
             </div>
           </div>
         </section>
 
-        <!-- 02 TYPOGRAPHY (6) -->
-        <section class="ds-panel" id="p-font" data-chap="I · Brand Foundation" data-title="02 · 排印与字阶">
+        <!-- 02 TYPOGRAPHY & ORIENTAL VERTICAL COLOPHON (8) -->
+        <section class="ds-panel" id="p-font" data-chap="I · Brand Foundation" data-title="02 · 排印字阶与竖排题跋">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter I · Typography</span><h1>排印声线与等宽数字对齐</h1></div>
-            <p>提供 6 套跨媒介双字体方案，全站严格限定 3 档正文字阶、<code>65ch</code> 舒适行宽并启用 <code>tabular-nums</code>。</p>
+            <div><span class="p-kicker">Chapter I · Typography &amp; Classical Colophon</span><h1>东西方排印声线、等宽数字与竖排题跋</h1></div>
+            <p>提供 8 套跨媒介双字体方案（含 2 套宋韵古籍宋体与水墨题跋书画体），支持 <code>writing-mode: vertical-rl</code> 古籍落款、<code>65ch</code> 舒适行宽与 <code>tabular-nums</code>。</p>
           </div>
           <div class="vp" role="group" aria-label="选择排印声线">
-            <button type="button" aria-pressed="true" data-pick="font" data-val="f1" data-short="V1" data-label="V1 轻字重建筑无衬线(Inter Tight+Inter)">V1 建筑细无衬线</button>
+            <button type="button" aria-pressed="true" data-pick="font" data-val="f7" data-short="V7" data-label="V7 宋韵古籍宋体(Noto Serif SC+思源黑体)">V7 宋韵古籍宋体</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f8" data-short="V8" data-label="V8 水墨题跋书画体(马善政毛笔+思源宋体)">V8 水墨题跋书画</button>
+            <button type="button" aria-pressed="false" data-pick="font" data-val="f1" data-short="V1" data-label="V1 轻字重建筑无衬线(Inter Tight+Inter)">V1 建筑细无衬线</button>
             <button type="button" aria-pressed="false" data-pick="font" data-val="f2" data-short="V2" data-label="V2 高对比时尚衬线(Bodoni+Playfair+Jost)">V2 时尚高对比衬线</button>
             <button type="button" aria-pressed="false" data-pick="font" data-val="f3" data-short="V3" data-label="V3 现代几何无衬线(Plus Jakarta+Inter)">V3 现代几何无衬线</button>
             <button type="button" aria-pressed="false" data-pick="font" data-val="f4" data-short="V4" data-label="V4 温润人文衬线(Cormorant+DM Sans)">V4 温润人文衬线</button>
@@ -509,29 +695,98 @@
             <button type="button" aria-pressed="false" data-pick="font" data-val="f6" data-short="V6" data-label="V6 工业宽体无衬线(Space Grotesk+Inter)">V6 工业宽体无衬线</button>
           </div>
           <div class="card">
-            <div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.4vw,3.05rem); line-height:1.1; padding-bottom:16px; border-bottom:1px solid var(--line);">Build a brand people recognize in half a second.</div>
-            <div style="font-family:var(--font-h2); font-weight:var(--w-h2); font-size:22px; padding-block:14px; border-bottom:1px solid var(--line);"><span data-brand-slot>BRAND</span> · 跨页与多语种统一的视觉声线</div>
-            <div style="padding-block:14px; color:var(--ink-body); max-width:65ch; border-bottom:1px solid var(--line);">正文保持 15–16px 舒适阅读尺度与 65ch 最大行宽，数字 <span class="tabular" style="color:var(--brand-text); font-weight:600;">$1,480.00 · 99.4% · 2026-12-30</span> 严格对齐。</div>
-            <div style="padding-top:14px; font-size:13.5px; color:var(--ink-muted);">多语种混排校验：English Editorial · 简体中文排印 · <span dir="rtl">العربية من اليمين إلى اليسار</span></div>
+            <div style="display:flex; justify-content:space-between; gap:20px; align-items:stretch;">
+              <div style="flex:1; min-width:0;">
+                <div style="font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.4vw,3.05rem); line-height:1.15; padding-bottom:16px; border-bottom:1px solid var(--line);">山高水长，见素抱朴 · Enduring Craft.</div>
+                <div style="font-family:var(--font-h2); font-weight:var(--w-h2); font-size:22px; padding-block:14px; border-bottom:1px solid var(--line);"><span data-brand-slot>云溪雅集</span> · 跨页与多语种统一的视觉声线</div>
+                <div style="padding-block:14px; color:var(--ink-body); max-width:65ch; border-bottom:1px solid var(--line);">正文保持 15–16px 舒适阅读尺度与 65ch 最大行宽，中英混排呼吸从容；数字 <span class="tabular" style="color:var(--brand-text); font-weight:600;">¥1,480.00 · 99.4% · 丙午年冬月</span> 严格对齐。</div>
+                <div style="padding-top:14px; font-size:13.5px; color:var(--ink-muted);">多语种混排校验：宋韵排版 · English Editorial · <span dir="rtl">العربية من اليمين إلى اليسار</span></div>
+              </div>
+              <div class="hide-mob" style="display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding-inline-start:18px; border-inline-start:1px solid var(--line);">
+                <div class="vertical-colophon" style="border:0; padding:0; font-size:14px; color:var(--ink);">一纸宣白 藏山水之韵</div>
+                <div id="fontSealSlot" style="margin-top:12px;"></div>
+              </div>
+            </div>
           </div>
         </section>
 
-        <!-- 03 SUPERGRAPHIC & LIVE LOGO UPLOADER (5) -->
-        <section class="ds-panel" id="p-motif" data-chap="I · Brand Foundation" data-title="03 · 标志上传与辅助图形">
+        <!-- 03 SUPERGRAPHIC (SHANSHUI + GEOMETRIC) & LIVE LOGO UPLOADER (9) -->
+        <section class="ds-panel" id="p-motif" data-chap="I · Brand Foundation" data-title="03 · 山水辅助图形与朱砂印">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter I · Logo Math &amp; Supergraphic</span><h1>真实 Logo 试穿、小尺寸补偿与辅助图形</h1></div>
-            <p>支持本地上传品牌 SVG/PNG Logo 即时预览全站 Header/Footer 与 <code>&lt;48px</code> 75% 视觉补偿，并配 5 套原创几何辅助图形。</p>
+            <div><span class="p-kicker">Chapter I · Procedural Shanshui, Chop Seal &amp; Supergraphic</span><h1>算法水墨山水、动态朱砂印章与标志补偿</h1></div>
+            <p>内建 4 套零图片纯算法东方水墨山水图形（千里远山烟岚 / 飞白枯笔 / 动态刻印品牌朱砂闲章 / 宋式冰裂窗棂）+ 5 套现代建筑图形，并支持上传 Logo 自动提取品牌主色与 <code>&lt;48px</code> 75% 视觉补偿。</p>
           </div>
           <div class="vp" role="group" aria-label="选择辅助图形">
-            <button type="button" aria-pressed="true" data-pick="motif" data-val="m1" data-short="V1" data-label="V1 正交蓝图折线格(5线折角)">V1 正交折线格</button>
+            <button type="button" aria-pressed="true" data-pick="motif" data-val="m6" data-short="V6" data-label="V6 千里远山层峦烟岚(算法矢量山水)">V6 千里远山烟岚</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m7" data-short="V7" data-label="V7 飞白枯笔水墨长卷(SVG水墨晕染)">V7 飞白枯笔水墨</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m8" data-short="V8" data-label="V8 朱砂闲章与竖排题跋(动态刻印)">V8 朱砂闲章题跋</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m9" data-short="V9" data-label="V9 宋式冰裂与园林窗棂">V9 宋式冰裂窗棂</button>
+            <button type="button" aria-pressed="false" data-pick="motif" data-val="m1" data-short="V1" data-label="V1 正交蓝图折线格(5线折角)">V1 正交折线格</button>
             <button type="button" aria-pressed="false" data-pick="motif" data-val="m2" data-short="V2" data-label="V2 垂直光影柱廊(1:2:4单侧出血)">V2 垂直光影柱廊</button>
             <button type="button" aria-pressed="false" data-pick="motif" data-val="m3" data-short="V3" data-label="V3 由实入虚渐进弧环(45°切口)">V3 渐进弧环</button>
             <button type="button" aria-pressed="false" data-pick="motif" data-val="m4" data-short="V4" data-label="V4 瑞士坐标十字阵">V4 瑞士坐标阵</button>
             <button type="button" aria-pressed="false" data-pick="motif" data-val="m5" data-short="V5" data-label="V5 器物大曲率轮廓双弧">V5 器物轮廓双弧</button>
           </div>
           <div class="grid-2">
-            <div class="card" style="background:var(--dark); color:#FFF; border-color:var(--line-dark);">
-              <div class="v-pane" data-group="motif" data-id="m1"><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><path d="M392 38H170V172" stroke="#FFF" stroke-opacity=".28"/><path d="M392 68H200V172" stroke="#FFF" stroke-opacity=".48"/><path d="M392 98H230V172" stroke="#FFF" stroke-opacity=".72"/><path d="M392 128H260V172" stroke="var(--brand-soft)" stroke-width="2.4"/><rect x="255" y="123" width="10" height="10" fill="var(--brand-soft)"/></svg></div>
+            <div class="card" style="padding:14px;">
+              <!-- Oriental M6: Live Procedural Shanshui -->
+              <div class="v-pane" data-group="motif" data-id="m6">
+                <div style="border:1px solid var(--line); overflow:hidden;" id="motifShanshuiStage"></div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:12px; color:var(--ink-muted);">
+                  <span>马远「一角半边」留白构图 · 墨分五色自动跟随当前色板</span>
+                  <button type="button" class="btn btn--outline btn--sm" id="motifRerollBtn">换一幅山峦</button>
+                </div>
+              </div>
+              <!-- Oriental M7: Dry-Brush Ink-Wash Calligraphic Sweep -->
+              <div class="v-pane" data-group="motif" data-id="m7" hidden>
+                <svg viewBox="0 0 420 190" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dry Brush Ink Wash Motif">
+                  <defs>
+                    <filter id="inkBrush" x="-10%" y="-10%" width="120%" height="120%">
+                      <feTurbulence type="fractalNoise" baseFrequency="0.045 0.14" numOctaves="3" seed="7" result="noise"/>
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+                    </filter>
+                    <linearGradient id="inkFade" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="var(--ink)" stop-opacity="0.04"/>
+                      <stop offset="38%" stop-color="var(--brand)" stop-opacity="0.42"/>
+                      <stop offset="82%" stop-color="var(--ink)" stop-opacity="0.72"/>
+                      <stop offset="100%" stop-color="var(--ink)" stop-opacity="0.16"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="420" height="190" fill="var(--bg)" stroke="var(--line)"/>
+                  <path d="M24 148 C110 132, 198 62, 304 54 C354 50, 392 66, 424 44" fill="none" stroke="url(#inkFade)" stroke-width="26" stroke-linecap="round" filter="url(#inkBrush)"/>
+                  <path d="M68 158 C162 142, 232 92, 368 86" fill="none" stroke="var(--brand)" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" filter="url(#inkBrush)"/>
+                  <circle cx="348" cy="42" r="5" fill="var(--eye)" fill-opacity="0.88"/>
+                  <circle cx="364" cy="36" r="2.2" fill="var(--ink)" fill-opacity="0.35"/>
+                </svg>
+              </div>
+              <!-- Oriental M8: Dynamic Brand Chop Seal + Vertical Colophon -->
+              <div class="v-pane" data-group="motif" data-id="m8" hidden>
+                <div style="background:var(--bg); border:1px solid var(--line); padding:22px; min-height:190px; display:flex; align-items:center; justify-content:space-between; gap:18px;">
+                  <div>
+                    <span class="p-kicker" style="color:var(--eye);">动态品牌刻印 · 阴文 / 阳文双印</span>
+                    <div style="font-family:var(--font-h1); font-size:22px; margin-bottom:10px;"><span data-brand-slot>云溪雅集</span></div>
+                    <div style="display:flex; gap:14px; align-items:center;" id="motifSealPair"></div>
+                  </div>
+                  <div class="vertical-colophon" style="font-size:15px; color:var(--ink); min-height:130px;">岁在丙午 留白见山水</div>
+                </div>
+              </div>
+              <!-- Oriental M9: Song Crackle & Window Lattice -->
+              <div class="v-pane" data-group="motif" data-id="m9" hidden>
+                <svg viewBox="0 0 420 190" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Song Lattice Rule">
+                  <rect width="420" height="190" fill="var(--bg)" stroke="var(--line)"/>
+                  <rect x="12" y="12" width="396" height="166" stroke="var(--line-strong)" stroke-width="1"/>
+                  <rect x="17" y="17" width="386" height="156" stroke="var(--line)" stroke-width="0.8"/>
+                  <g stroke="var(--brand)" stroke-opacity="0.45" stroke-width="1.1">
+                    <path d="M274 17V173M316 17V173M358 17V173"/>
+                    <path d="M274 56H403M274 95H403M274 134H403"/>
+                    <path d="M295 36H337V75H295Z" stroke-opacity="0.65"/>
+                    <path d="M337 95H379V152H337Z" stroke-opacity="0.65"/>
+                  </g>
+                  <rect x="348" y="114" width="14" height="14" fill="var(--eye)" fill-opacity="0.9"/>
+                </svg>
+              </div>
+              <!-- Modern M1-M5 -->
+              <div class="v-pane" data-group="motif" data-id="m1" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><path d="M392 38H170V172" stroke="#FFF" stroke-opacity=".28"/><path d="M392 68H200V172" stroke="#FFF" stroke-opacity=".48"/><path d="M392 98H230V172" stroke="#FFF" stroke-opacity=".72"/><path d="M392 128H260V172" stroke="var(--brand-soft)" stroke-width="2.4"/><rect x="255" y="123" width="10" height="10" fill="var(--brand-soft)"/></svg></div>
               <div class="v-pane" data-group="motif" data-id="m2" hidden><svg viewBox="0 0 400 180" width="100%"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><line x1="270" y1="8" x2="270" y2="172" stroke="rgba(255,255,255,0.35)"/><rect x="288" y="8" width="12" height="164" fill="rgba(255,255,255,0.16)"/><rect x="312" y="8" width="24" height="164" fill="rgba(255,255,255,0.28)"/><rect x="348" y="8" width="44" height="164" fill="rgba(255,255,255,0.44)"/></svg></div>
               <div class="v-pane" data-group="motif" data-id="m3" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><clipPath id="cp3"><rect x="8" y="8" width="384" height="164"/></clipPath><g clip-path="url(#cp3)"><circle cx="392" cy="172" r="146" stroke="var(--brand-soft)" stroke-opacity=".24" stroke-width="1"/><circle cx="392" cy="172" r="122" stroke="var(--brand-soft)" stroke-opacity=".46" stroke-width="1.5"/><circle cx="392" cy="172" r="98" stroke="var(--brand-soft)" stroke-opacity=".72" stroke-width="2.2"/><circle cx="392" cy="172" r="74" stroke="var(--brand-soft)" stroke-width="3"/></g></svg></div>
               <div class="v-pane" data-group="motif" data-id="m4" hidden><svg viewBox="0 0 400 180" width="100%" fill="none"><rect x="8" y="8" width="384" height="164" fill="var(--floor)" stroke="rgba(255,255,255,0.16)"/><g stroke="var(--brand-soft)" stroke-width="1.2"><path d="M250 40v12M244 46h12M300 40v12M294 46h12M350 40v12M344 46h12" stroke-opacity=".35"/><path d="M250 90v12M244 96h12M300 90v12M294 96h12M350 90v12M344 96h12" stroke-opacity=".68"/><path d="M250 140v12M244 146h12M300 140v12M294 146h12M350 140v12M344 146h12"/></g><line x1="220" y1="8" x2="220" y2="172" stroke="rgba(255,255,255,0.2)"/></svg></div>
@@ -539,7 +794,7 @@
             </div>
             <div class="card">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
-                <strong>Logo 试穿与 &lt;48px 视觉补偿（50% &rarr; 75%）</strong>
+                <strong>Logo 试穿、自动取色与 &lt;48px 视觉补偿</strong>
                 <div class="btn-row" style="gap:6px;">
                   <button type="button" class="btn btn--outline btn--sm" id="uploadLogoBtn">上传 SVG/PNG</button>
                   <button type="button" class="btn btn--ghost btn--sm" id="clearLogoBtn" hidden>清除</button>
@@ -559,20 +814,22 @@
                   </div>
                   <span style="font-size:11px; color:var(--brand-text); font-weight:600;">32px · 75%</span>
                 </div>
-                <p style="margin:0; font-size:12.5px; color:var(--ink-body); flex:1;">标准组合净空 &ge; <code>0.5X</code>；辅助图形跨度 <code>0.85–1.5&times;</code> 短边、开放端出血、单页限用 1 组。</p>
+                <p style="margin:0; font-size:12.5px; color:var(--ink-body); flex:1;">上传 Logo 后将自动提取其主色送入 OKLCH 工坊；水墨远山需保留 <code>&ge;45%</code> 留白，朱砂闲章占比 <code>&le;2%</code>。</p>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 04 GRID, MOTION LAB & BUTTONS (5) -->
-        <section class="ds-panel" id="p-buttons" data-chap="I · Brand Foundation" data-title="04 · 栅格·动效·按钮">
+        <!-- 04 GRID, MOTION LAB & BUTTONS (7) -->
+        <section class="ds-panel" id="p-buttons" data-chap="I · Brand Foundation" data-title="04 · 卷轴几何·动效·按钮">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter I · Physics &amp; Buttons</span><h1>栅格、阻尼动效对比与按钮几何</h1></div>
-            <p>提供 5 套圆角与边框系统，附带支持全宽自适应与 RTL 镜像的「建筑慢阻尼 vs 廉价弹跳」动效对比器。</p>
+            <div><span class="p-kicker">Chapter I · Scroll Geometry, Physics &amp; Buttons</span><h1>卷轴几何、阻尼动效对比与朱砂点睛按钮</h1></div>
+            <p>提供 7 套圆角与边界体系（含宋式卷轴双细线与温润玉角），并展示主钮（骨）与朱砂印眼钮（眼）克制配比。</p>
           </div>
           <div class="vp" role="group" aria-label="选择按钮几何">
-            <button type="button" aria-pressed="true" data-pick="btn" data-val="b1" data-short="V1" data-label="V1 0px尖锐直角零投影">V1 0px 直角</button>
+            <button type="button" aria-pressed="true" data-pick="btn" data-val="b6" data-short="V6" data-label="V6 宋式卷轴双细线+朱砂方印">V6 宋式卷轴双线</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b7" data-short="V7" data-label="V7 温润玉角6px+水墨浮影">V7 温润玉角</button>
+            <button type="button" aria-pressed="false" data-pick="btn" data-val="b1" data-short="V1" data-label="V1 0px尖锐直角零投影">V1 0px 直角</button>
             <button type="button" aria-pressed="false" data-pick="btn" data-val="b2" data-short="V2" data-label="V2 4px现代锐角轻投影">V2 4px 锐角</button>
             <button type="button" aria-pressed="false" data-pick="btn" data-val="b3" data-short="V3" data-label="V3 999px胶囊圆角柔阴影">V3 胶囊圆角</button>
             <button type="button" aria-pressed="false" data-pick="btn" data-val="b4" data-short="V4" data-label="V4 1px极简线框反色悬停">V4 极简线框</button>
@@ -581,10 +838,10 @@
           <div class="grid-2" style="margin-bottom:18px;">
             <div class="card">
               <div class="btn-row" style="margin-bottom:12px;">
-                <button type="button" class="btn" data-toast="Primary 主按钮已触发">Primary 主钮</button>
+                <button type="button" class="btn" data-toast="Primary 主按钮（骨）已触发">Primary 骨钮</button>
+                <button type="button" class="btn btn--eye" data-toast="朱砂印眼强调按钮（眼）已触发">朱砂印眼 CTA</button>
                 <button type="button" class="btn btn--outline">Secondary</button>
                 <button type="button" class="btn btn--ghost">Ghost</button>
-                <button type="button" class="btn btn--danger">Danger</button>
               </div>
               <div class="btn-row">
                 <button type="button" class="btn btn--sm">SM 34px</button>
@@ -595,16 +852,17 @@
               </div>
             </div>
             <div class="card" style="background:var(--dark); color:#FFF; border-color:var(--line-dark);">
-              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:12px;">深底反白按钮态</div>
+              <div style="font-size:12px; color:var(--brand-soft); margin-bottom:12px;">深墨夜底反白按钮态</div>
               <div class="btn-row">
                 <button type="button" class="btn btn--inv">Inverted Primary</button>
                 <button type="button" class="btn btn--inv-out">Dark Outline</button>
+                <button type="button" class="btn btn--eye">朱砂点睛</button>
               </div>
             </div>
           </div>
           <div class="card">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px;">
-              <strong>动效物理曲线对比器（Architectural Damping vs Bounce）</strong>
+              <strong>动效物理曲线对比器（水墨慢阻尼 vs 廉价弹跳）</strong>
               <button type="button" class="btn btn--outline btn--sm" id="runMotionBtn">触发全轨对比</button>
             </div>
             <div class="grid-2">
@@ -614,21 +872,23 @@
           </div>
         </section>
 
-        <!-- 05 BRAND VOICE & MICROCOPY (NEW - 5) -->
-        <section class="ds-panel" id="p-voice" data-chap="I · Brand Foundation" data-title="05 · 品牌声线与微文案">
+        <!-- 05 BRAND VOICE & MICROCOPY (6) -->
+        <section class="ds-panel" id="p-voice" data-chap="I · Brand Foundation" data-title="05 · 品牌声线与诗意微文案">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter I · Brand Voice &amp; UX Microcopy</span><h1>品牌语言声线与界面微文案</h1></div>
-            <p>视觉之外，CTA 动词、报错措辞与空状态语气同样决定品牌一致性。锁定 5 套声线中的唯一标准，同步写入 <code>DESIGN.md</code>。</p>
+            <div><span class="p-kicker">Chapter I · Brand Voice &amp; UX Microcopy</span><h1>品牌语言声线与东方诗意微文案</h1></div>
+            <p>视觉之外，CTA 动词、报错措辞与空状态语气同样决定品牌一致性。锁定 6 套声线（含东方雅致诗意风）中的唯一标准，同步写入 <code>DESIGN.md</code>。</p>
           </div>
           <div class="vp" role="group" aria-label="选择品牌声线">
-            <button type="button" aria-pressed="true" data-pick="voice" data-val="v1" data-short="V1" data-label="V1 克制工程风(精准·数据·零废话)">V1 克制工程风</button>
+            <button type="button" aria-pressed="true" data-pick="voice" data-val="v6" data-short="V6" data-label="V6 东方雅致诗意风(宋韵留白·含蓄·点到为止)">V6 东方雅致诗意</button>
+            <button type="button" aria-pressed="false" data-pick="voice" data-val="v1" data-short="V1" data-label="V1 克制工程风(精准·数据·零废话)">V1 克制工程风</button>
             <button type="button" aria-pressed="false" data-pick="voice" data-val="v2" data-short="V2" data-label="V2 静奢画廊风(从容·策展·留白)">V2 静奢画廊风</button>
             <button type="button" aria-pressed="false" data-pick="voice" data-val="v3" data-short="V3" data-label="V3 极客高效风(直达·透明·低摩擦)">V3 极客高效风</button>
             <button type="button" aria-pressed="false" data-pick="voice" data-val="v4" data-short="V4" data-label="V4 温润人本风(真诚·触感·陪伴)">V4 温润人本风</button>
             <button type="button" aria-pressed="false" data-pick="voice" data-val="v5" data-short="V5" data-label="V5 权威出版风(观点锋芒·结构严谨)">V5 权威出版风</button>
           </div>
 
-          <div class="v-pane" data-group="voice" data-id="v1"><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">Request FOB Spec Sheet</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">直指结果与交付物，严禁空洞“立即提交”。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">Enter a valid business email (name@company.com).</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">只报精确原因与修正方式，不堆砌道歉废话。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">No matching SKUs for 48mm thickness.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">立即给出“重置筛选”或“联系工程定制”单动作。</p></div></div></div>
+          <div class="v-pane" data-group="voice" data-id="v6"><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">预约雅集 · 展卷详询</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">四字节奏、从容含蓄，严禁“限时狂欢/惊爆价”等喧嚣词。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">劳烦核对联络邮箱格式，以便为您奉上完整图录。</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">温润有礼、雅俗共赏，不生硬也不晦涩文言。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">此卷暂且留白，不妨移步览阅当季新器。</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">以留白意境化解空白尴尬，自然引导下一步。</p></div></div></div>
+          <div class="v-pane" data-group="voice" data-id="v1" hidden><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">Request FOB Spec Sheet</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">直指结果与交付物，严禁空洞“立即提交”。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">Enter a valid business email (name@company.com).</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">只报精确原因与修正方式，不堆砌道歉废话。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">No matching SKUs for 48mm thickness.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">立即给出“重置筛选”或“联系工程定制”单动作。</p></div></div></div>
           <div class="v-pane" data-group="voice" data-id="v2" hidden><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">Book Private Viewing</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">从容克制，禁用感叹号与限时抢购话术。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">Please provide an email address so our advisor can reply.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">温和礼貌、保持私人展厅顾问语气。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">Your private curation list is currently empty.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">引导访客浏览本季甄选系列。</p></div></div></div>
           <div class="v-pane" data-group="voice" data-id="v3" hidden><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">Start Free Workspace</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">动词匹配动作结果，按钮说“Publish”则提示“Published”。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">Email format invalid — missing domain suffix.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">12 词内速扫定位问题。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">No tokens synced yet — import JSON to begin.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">把空状态直接转化为第一步行动邀请。</p></div></div></div>
           <div class="v-pane" data-group="voice" data-id="v4" hidden><div class="grid-3"><div class="card"><span class="p-kicker">Primary CTA</span><strong style="font-size:17px;">Order Material Samples</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">像经验丰富的匠人直接与来宾对话。</p></div><div class="card"><span class="p-kicker">Validation Error</span><strong style="font-size:14.5px; color:var(--err-t);">That email doesn’t look quite right — please check it.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">自然人本，不生硬也不矫情。</p></div><div class="card"><span class="p-kicker">Empty State</span><strong style="font-size:14.5px;">Nothing in your sample box yet.</strong><p style="font-size:12.5px; color:var(--ink-muted); margin:6px 0 0;">推荐 3 款最受欢迎的天然材质色卡。</p></div></div></div>
@@ -649,30 +909,53 @@
             <button type="button" aria-pressed="false" data-pick="header" data-val="h5" data-short="V5" data-label="V5 画廊极简全屏抽屉Header">V5 极简抽屉</button>
             <button type="button" aria-pressed="false" data-pick="header" data-val="h6" data-short="V6" data-label="V6 企业级双排双CTA功能Header">V6 企业双排</button>
           </div>
-          <div class="v-pane" data-group="header" data-id="h1"><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V1 · 极简单行悬浮</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 24px; height:70px;"><span class="brand-lockup" style="font-size:20px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><div class="hide-mob" style="display:flex; gap:22px; font-size:14px;"><span>Products</span><span>Solutions</span><span>Cases</span><span>Journal</span></div><button type="button" class="btn btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal" data-voice-cta>Request Spec Sheet</button></div></div></div>
-          <div class="v-pane" data-group="header" data-id="h2" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V2 · 居中大字标双层杂志型</span></div><div style="padding:16px 24px 0; text-align:center;"><div style="display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--line);"><div style="text-align:start; font-size:12px; color:var(--ink-muted);">EN &middot; 中文 &middot; AR</div><span class="brand-lockup" style="font-size:22px; letter-spacing:0.06em;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><div style="text-align:end;"><button type="button" class="btn btn--outline btn--sm" data-voice-cta>Book Visit</button></div></div><div class="hide-mob" style="display:flex; justify-content:center; gap:24px; padding-block:11px; font-size:13.5px;"><span>Collections</span><span>Lookbook</span><span>Showroom</span><span>Journal</span><span>Contact</span></div></div></div></div>
-          <div class="v-pane" data-group="header" data-id="h3" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V3 · 公告栏 + 搜索框商业导购</span></div><div style="background:var(--dark); color:#FFF; padding:7px 20px; font-size:12px; display:flex; justify-content:space-between;"><span>Global Shipping &middot; Direct Pricing</span><span>EN &#9662;</span></div><div style="display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 20px;"><span class="brand-lockup" style="font-size:19px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><input class="hide-mob" type="search" aria-label="Search" placeholder="搜索型号、品类或文档..." style="flex:1; max-width:320px; height:36px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); color:var(--ink); font-size:13px;" /><button type="button" class="btn btn--sm" data-voice-cta>Request Quote</button></div></div></div>
-          <div class="v-pane" data-group="header" data-id="h4" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V4 · 悬浮岛屿式导航</span></div><div style="background:var(--surface); padding:20px;"><div style="max-width:820px; margin:0 auto; background:var(--bg); border:1px solid var(--line-strong); border-radius:999px; padding:8px 10px 8px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:0 8px 24px rgba(0,0,0,0.06);"><span class="brand-lockup" style="font-size:17px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Work</span><span>Systems</span><span>Pricing</span><span>Journal</span></div><button type="button" class="btn btn--sm" style="border-radius:999px;" data-voice-cta>Start Trial</button></div></div></div></div>
-          <div class="v-pane" data-group="header" data-id="h5" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V5 · 画廊极简抽屉触发型</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 28px; height:74px;"><span class="brand-lockup" style="font-size:20px; letter-spacing:0.06em;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><div class="btn-row"><a href="#top" class="btn-link" data-goto="p-form">Inquire</a><button type="button" class="btn btn--outline btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">MENU &#9776;</button></div></div></div></div>
-          <div class="v-pane" data-group="header" data-id="h6" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V6 · 企业级双排双 CTA 导航</span></div><div style="padding:6px 20px; background:var(--surface); border-bottom:1px solid var(--line); display:flex; justify-content:flex-end; gap:16px; font-size:12px; color:var(--ink-muted);"><span>Docs</span><span>Partners</span><span>Sign In</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 20px; height:64px;"><span class="brand-lockup" style="font-size:18px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>BRAND</span></span><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Platform</span><span>Industries</span><span>Security</span></div><div class="btn-row"><button type="button" class="btn btn--outline btn--sm hide-mob">Book Demo</button><button type="button" class="btn btn--sm" data-voice-cta>Contact Sales</button></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h1"><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V1 · 极简单行悬浮</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 24px; height:70px;"><span class="brand-lockup" style="font-size:20px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><div class="hide-mob" style="display:flex; gap:22px; font-size:14px;"><span>器物</span><span>茶事</span><span>雅集</span><span>志录</span></div><button type="button" class="btn btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal" data-voice-cta>预约雅集 · 展卷详询</button></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h2" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V2 · 居中大字标双层杂志型</span></div><div style="padding:16px 24px 0; text-align:center;"><div style="display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--line);"><div style="text-align:start; font-size:12px; color:var(--ink-muted);">中文 &middot; EN &middot; AR</div><span class="brand-lockup" style="font-size:22px; letter-spacing:0.06em;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><div style="text-align:end;"><button type="button" class="btn btn--outline btn--sm" data-voice-cta>预约雅集</button></div></div><div class="hide-mob" style="display:flex; justify-content:center; gap:24px; padding-block:11px; font-size:13.5px;"><span>Collections</span><span>Lookbook</span><span>Showroom</span><span>Journal</span><span>Contact</span></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h3" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V3 · 公告栏 + 搜索框商业导购</span></div><div style="background:var(--dark); color:#FFF; padding:7px 20px; font-size:12px; display:flex; justify-content:space-between;"><span>Global Shipping &middot; Direct Pricing</span><span>中 / EN &#9662;</span></div><div style="display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 20px;"><span class="brand-lockup" style="font-size:19px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><input class="hide-mob" type="search" aria-label="Search" placeholder="搜索型号、品类或文档..." style="flex:1; max-width:320px; height:36px; padding:0 12px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--surface); color:var(--ink); font-size:13px;" /><button type="button" class="btn btn--sm" data-voice-cta>展卷详询</button></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h4" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V4 · 悬浮岛屿式导航</span></div><div style="background:var(--surface); padding:20px;"><div style="max-width:820px; margin:0 auto; background:var(--bg); border:1px solid var(--line-strong); border-radius:999px; padding:8px 10px 8px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; box-shadow:0 8px 24px rgba(0,0,0,0.06);"><span class="brand-lockup" style="font-size:17px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Work</span><span>Systems</span><span>Pricing</span><span>Journal</span></div><button type="button" class="btn btn--sm" style="border-radius:999px;" data-voice-cta>Start Trial</button></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h5" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V5 · 画廊极简抽屉触发型</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 28px; height:74px;"><span class="brand-lockup" style="font-size:20px; letter-spacing:0.06em;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><div class="btn-row"><a href="#top" class="btn-link" data-goto="p-form">Inquire</a><button type="button" class="btn btn--outline btn--sm" command="show-modal" commandfor="quickModal" data-open-dialog="quickModal">MENU &#9776;</button></div></div></div></div>
+          <div class="v-pane" data-group="header" data-id="h6" hidden><div class="stage-frame"><div class="stage-chrome"><div class="dots"><i></i><i></i><i></i></div><span>V6 · 企业级双排双 CTA 导航</span></div><div style="padding:6px 20px; background:var(--surface); border-bottom:1px solid var(--line); display:flex; justify-content:flex-end; gap:16px; font-size:12px; color:var(--ink-muted);"><span>Docs</span><span>Partners</span><span>Sign In</span></div><div style="display:flex; align-items:center; justify-content:space-between; padding:0 20px; height:64px;"><span class="brand-lockup" style="font-size:18px;"><img class="brand-logo-img" alt="Brand Logo" /><span data-brand-slot>云溪雅集</span></span><div class="hide-mob" style="display:flex; gap:18px; font-size:13.5px;"><span>Platform</span><span>Industries</span><span>Security</span></div><div class="btn-row"><button type="button" class="btn btn--outline btn--sm hide-mob">Book Demo</button><button type="button" class="btn btn--sm" data-voice-cta>Contact Sales</button></div></div></div></div>
         </section>
 
-        <!-- 07 HERO (6) -->
-        <section class="ds-panel" id="p-hero" data-chap="II · Chrome & Commercial" data-title="07 · 首屏构图 Hero">
+        <!-- 07 HERO (7 — incl. Oriental Shanshui Scroll Hero!) -->
+        <section class="ds-panel" id="p-hero" data-chap="II · Chrome & Commercial" data-title="07 · 首屏与山水卷轴 Hero">
           <div class="p-head">
-            <div><span class="p-kicker">Chapter II · Opening Stage</span><h1>首屏构图（Hero）</h1></div>
-            <p>提供 6 套结构迥异的首屏框架，按品牌表达重心与转化路径自由择定。</p>
+            <div><span class="p-kicker">Chapter II · Opening Stage &amp; Shanshui Scroll</span><h1>首屏构图（含东方水墨山水卷轴）</h1></div>
+            <p>提供 7 套结构迥异的首屏框架（含算法山水烟岚 + 竖排题跋 + 朱砂印章卷轴首屏），按品牌表达重心与转化路径自由择定。</p>
           </div>
           <div class="vp" role="group" aria-label="选择 Hero 构图">
-            <button type="button" aria-pressed="true" data-pick="hero" data-val="hr1" data-short="V1" data-label="V1 全出血沉浸左下锚定Hero">V1 全出血左下</button>
+            <button type="button" aria-pressed="true" data-pick="hero" data-val="hr7" data-short="V7" data-label="V7 东方水墨山水卷轴首屏(远山烟岚+竖排题跋+朱砂印)">V7 水墨山水卷轴</button>
+            <button type="button" aria-pressed="false" data-pick="hero" data-val="hr1" data-short="V1" data-label="V1 全出血沉浸左下锚定Hero">V1 全出血左下</button>
             <button type="button" aria-pressed="false" data-pick="hero" data-val="hr2" data-short="V2" data-label="V2 居中宣言+下方宽舞台Hero">V2 居中宽舞台</button>
             <button type="button" aria-pressed="false" data-pick="hero" data-val="hr3" data-short="V3" data-label="V3 左文右视觉分栏Hero">V3 左文右视觉</button>
             <button type="button" aria-pressed="false" data-pick="hero" data-val="hr4" data-short="V4" data-label="V4 上排印宣言+下三格画廊Hero">V4 上文下三格</button>
             <button type="button" aria-pressed="false" data-pick="hero" data-val="hr5" data-short="V5" data-label="V5 居中搜索直达目录Hero">V5 搜索直达屏</button>
             <button type="button" aria-pressed="false" data-pick="hero" data-val="hr6" data-short="V6" data-label="V6 左竖图右静谧策展Hero">V6 左图右策展</button>
           </div>
-          <div class="v-pane" data-group="hero" data-id="hr1"><div class="stage-frame"><div style="background:linear-gradient(135deg, var(--dark) 0%, var(--floor) 58%, var(--brand) 100%); color:#FFF; padding:80px 32px 38px; min-height:270px; display:flex; flex-direction:column; justify-content:flex-end;"><h2 style="margin:0 0 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:16ch; line-height:1.06;">Crafted at scale for enduring spaces.</h2><p style="margin:0 0 18px; max-width:46ch; opacity:0.86; font-size:14.5px;"><span data-brand-slot>BRAND</span> · Full-bleed photographic takeover with low-gravity anchor.</p><div><button type="button" class="btn btn--inv" data-voice-cta>Explore Collections</button></div></div></div></div>
-          <div class="v-pane" data-group="hero" data-id="hr2" hidden><div class="stage-frame"><div style="padding:44px 24px 24px; text-align:center;"><h2 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:18ch; line-height:1.08;">One design system for <span data-brand-slot>BRAND</span>.</h2><p style="margin:0 auto 18px; max-width:48ch; color:var(--ink-body);">Centered headline rising directly above a wide showcase stage.</p><div style="margin-bottom:22px;"><button type="button" class="btn btn--lg" data-voice-cta>Start Your Project</button></div><div style="height:120px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; color:var(--ink-muted); font-size:12.5px;">16:9 WIDE SHOWCASE STAGE</div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr7">
+            <div class="stage-frame">
+              <div style="position:relative; min-height:330px; background:var(--bg); overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:34px 32px 46px;">
+                <div id="heroShanshuiBg" style="position:absolute; left:0; right:0; bottom:0; height:68%; pointer-events:none;"></div>
+                <div style="position:relative; z-index:1; display:flex; justify-content:space-between; align-items:flex-start; gap:18px;">
+                  <div>
+                    <span class="seal-badge" style="margin-bottom:10px;">宋韵水墨 · 山水卷轴</span>
+                    <h2 style="margin:0 0 12px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.75rem,3.1vw,2.85rem); line-height:1.18; color:var(--ink);">一纸宣白，<br />藏千里山水气象。</h2>
+                    <p style="margin:0 0 22px; max-width:44ch; font-size:14.5px; color:var(--ink-body);"><span data-brand-slot>云溪雅集</span> · 计白当黑、墨分五色，以克制当代设计语言重构东方器物与空间美学。</p>
+                    <div class="btn-row">
+                      <button type="button" class="btn" data-voice-cta>预约雅集 · 展卷详询</button>
+                      <button type="button" class="btn btn--eye btn--sm" id="heroRerollBtn">重绘远山</button>
+                    </div>
+                  </div>
+                  <div class="hide-mob" style="display:flex; flex-direction:column; align-items:center; gap:10px; flex-shrink:0;">
+                    <div class="vertical-colophon" style="font-size:14px; color:var(--ink);">青山行不尽 烟雨入画来</div>
+                    <div id="heroSealSlot"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="v-pane" data-group="hero" data-id="hr1" hidden><div class="stage-frame"><div style="background:linear-gradient(135deg, var(--dark) 0%, var(--floor) 58%, var(--brand) 100%); color:#FFF; padding:80px 32px 38px; min-height:270px; display:flex; flex-direction:column; justify-content:flex-end;"><h2 style="margin:0 0 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:16ch; line-height:1.06;">Crafted at scale for enduring spaces.</h2><p style="margin:0 0 18px; max-width:46ch; opacity:0.86; font-size:14.5px;"><span data-brand-slot>云溪雅集</span> · Full-bleed photographic takeover with low-gravity anchor.</p><div><button type="button" class="btn btn--inv" data-voice-cta>Explore Collections</button></div></div></div></div>
+          <div class="v-pane" data-group="hero" data-id="hr2" hidden><div class="stage-frame"><div style="padding:44px 24px 24px; text-align:center;"><h2 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.85rem,3.2vw,2.9rem); max-width:18ch; line-height:1.08;">One design system for <span data-brand-slot>云溪雅集</span>.</h2><p style="margin:0 auto 18px; max-width:48ch; color:var(--ink-body);">Centered headline rising directly above a wide showcase stage.</p><div style="margin-bottom:22px;"><button type="button" class="btn btn--lg" data-voice-cta>Start Your Project</button></div><div style="height:120px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; color:var(--ink-muted); font-size:12.5px;">16:9 WIDE SHOWCASE STAGE</div></div></div></div>
           <div class="v-pane" data-group="hero" data-id="hr3" hidden><div class="stage-frame"><div class="split-2" style="display:grid; grid-template-columns:1.05fr 0.95fr;"><div style="padding:40px 28px; display:flex; flex-direction:column; justify-content:center;"><h2 style="margin:0 0 12px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.7rem,2.8vw,2.5rem); line-height:1.1;">Turn visitors into qualified inquiries faster.</h2><p style="margin:0 0 18px; color:var(--ink-body);">Asymmetric split pairing crisp copy with a focused product visual.</p><div class="btn-row"><button type="button" class="btn" data-voice-cta>Request Proposal</button><a href="#top" class="btn-link" data-goto="p-form">Learn more &rarr;</a></div></div><div style="background:var(--dark); color:var(--brand-soft); min-height:240px; display:grid; place-items:center; padding:20px;">4:3 HERO VISUAL</div></div></div></div>
           <div class="v-pane" data-group="hero" data-id="hr4" hidden><div class="stage-frame"><div style="padding:36px 24px 22px;"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; margin-bottom:22px;"><h2 style="margin:0; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.8rem,3vw,2.7rem); max-width:16ch; line-height:1.06;">Architectural form meets lasting utility.</h2><button type="button" class="btn" data-voice-cta>View All Works</button></div><div class="grid-3"><div style="height:110px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">01 · SERIES A</div><div style="height:110px; background:var(--dark); color:var(--brand-soft); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">02 · SERIES B</div><div style="height:110px; background:var(--surface-2); border:1px solid var(--line); border-radius:var(--card-r); display:grid; place-items:center; font-size:12px;">03 · SERIES C</div></div></div></div></div>
           <div class="v-pane" data-group="hero" data-id="hr5" hidden><div class="stage-frame"><div style="padding:48px 24px; text-align:center; background:var(--surface);"><h2 style="margin:0 auto 10px; font-family:var(--font-h1); font-weight:var(--w-h1); font-size:clamp(1.8rem,2.9vw,2.6rem);">Find the exact specification in seconds.</h2><p style="margin:0 auto 20px; color:var(--ink-muted); max-width:48ch;">Search-first hero tailored for large catalogs or knowledge hubs.</p><div style="display:flex; max-width:500px; margin:0 auto; gap:8px;"><input type="search" aria-label="Hero search" placeholder="按型号、分类或场景检索..." style="flex:1; height:44px; padding:0 14px; border:1px solid var(--line-strong); border-radius:var(--btn-r); background:var(--bg); color:var(--ink);" /><button type="button" class="btn">Search</button></div></div></div></div>
@@ -1081,7 +1364,7 @@
 
   <script>
     (function () {
-      /* ==================== COLOR MATH & LIVE WCAG 2.2 ENGINE ==================== */
+      /* ==================== OKLCH, APCA & WCAG 2.2 COLOR ENGINE ==================== */
       function normalizeHex(raw) {
         if (typeof raw !== 'string') return null;
         const c = raw.trim().replace(/^#/, '');
@@ -1098,34 +1381,69 @@
         const cl = v => Math.max(0, Math.min(255, Math.round(v)));
         return '#' + [cl(rgb.r), cl(rgb.g), cl(rgb.b)].map(v => v.toString(16).padStart(2, '0')).join('').toUpperCase();
       }
-      function rgbToHsl(rgb) {
-        const r = rgb.r / 255, g = rgb.g / 255, b = rgb.b / 255;
-        const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min, l = (max + min) / 2;
-        let h = 0, s = 0;
-        if (d !== 0) {
-          s = d / (1 - Math.abs(2 * l - 1));
-          if (max === r) h = ((g - b) / d) % 6;
-          else if (max === g) h = (b - r) / d + 2;
-          else h = (r - g) / d + 4;
-          h = Math.round(h * 60);
-          if (h < 0) h += 360;
+      function srgbToLin(c8) { const v = c8 / 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }
+      function linToSrgb(lin) {
+        const v = lin <= 0.0031308 ? 12.92 * lin : 1.055 * Math.pow(Math.max(0, lin), 1 / 2.4) - 0.055;
+        return Math.max(0, Math.min(255, Math.round(v * 255)));
+      }
+      function rgbToOklab(rgb) {
+        const lr = srgbToLin(rgb.r), lg = srgbToLin(rgb.g), lb = srgbToLin(rgb.b);
+        const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
+        const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
+        const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
+        return {
+          L: 0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+          a: 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+          b: 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s
+        };
+      }
+      function oklabToLinRgb(lab) {
+        const l_ = lab.L + 0.3963377774 * lab.a + 0.2158037573 * lab.b;
+        const m_ = lab.L - 0.1055613458 * lab.a - 0.0638541728 * lab.b;
+        const s_ = lab.L - 0.0894841775 * lab.a - 1.2914855480 * lab.b;
+        const l = l_ * l_ * l_, m = m_ * m_ * m_, s = s_ * s_ * s_;
+        return {
+          r: +4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+          g: -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+          b: -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s
+        };
+      }
+      function inGamut(c) { return c.r >= -1e-4 && c.r <= 1.0001 && c.g >= -1e-4 && c.g <= 1.0001 && c.b >= -1e-4 && c.b <= 1.0001; }
+      function hexToOklch(hex) {
+        const rgb = hexToRgb(hex);
+        if (!rgb) return { L: 0.3, C: 0.05, h: 150 };
+        const lab = rgbToOklab(rgb);
+        const C = Math.sqrt(lab.a * lab.a + lab.b * lab.b);
+        let h = (Math.atan2(lab.b, lab.a) * 180) / Math.PI;
+        if (h < 0) h += 360;
+        return { L: lab.L, C, h: C < 1e-5 ? 0 : h };
+      }
+      function oklchToHex(lch) {
+        const L = Math.max(0, Math.min(1, lch.L));
+        const C = Math.max(0, lch.C);
+        const rad = (((lch.h % 360) + 360) % 360) * (Math.PI / 180);
+        const cosH = Math.cos(rad), sinH = Math.sin(rad);
+        const direct = oklabToLinRgb({ L, a: C * cosH, b: C * sinH });
+        if (inGamut(direct)) return rgbToHex({ r: linToSrgb(direct.r), g: linToSrgb(direct.g), b: linToSrgb(direct.b) });
+        let lo = 0, hi = C;
+        for (let i = 0; i < 16; i++) {
+          const mid = (lo + hi) / 2;
+          if (inGamut(oklabToLinRgb({ L, a: mid * cosH, b: mid * sinH }))) lo = mid; else hi = mid;
         }
-        return { h, s: s * 100, l: l * 100 };
+        const m = oklabToLinRgb({ L, a: lo * cosH, b: lo * sinH });
+        return rgbToHex({ r: linToSrgb(m.r), g: linToSrgb(m.g), b: linToSrgb(m.b) });
       }
-      function hslToRgb(hsl) {
-        const s = Math.max(0, Math.min(100, hsl.s)) / 100, l = Math.max(0, Math.min(100, hsl.l)) / 100;
-        const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs(((hsl.h / 60) % 2) - 1)), m = l - c / 2;
-        const hh = ((hsl.h % 360) + 360) % 360;
-        let r1 = 0, g1 = 0, b1 = 0;
-        if (hh < 60) { r1 = c; g1 = x; } else if (hh < 120) { r1 = x; g1 = c; }
-        else if (hh < 180) { g1 = c; b1 = x; } else if (hh < 240) { g1 = x; b1 = c; }
-        else if (hh < 300) { r1 = x; b1 = c; } else { r1 = c; b1 = x; }
-        return { r: Math.round((r1 + m) * 255), g: Math.round((g1 + m) * 255), b: Math.round((b1 + m) * 255) };
+      function formatOklch(hex) {
+        const lch = hexToOklch(hex);
+        return 'oklch(' + (lch.L * 100).toFixed(1) + '% ' + lch.C.toFixed(3) + ' ' + Math.round(lch.h) + ')';
       }
-      function relLum(rgb) {
-        const ch = v => { const s = v / 255; return s <= 0.04045 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4); };
-        return 0.2126 * ch(rgb.r) + 0.7152 * ch(rgb.g) + 0.0722 * ch(rgb.b);
+      function oklabDeltaE(h1, h2) {
+        const r1 = hexToRgb(h1), r2 = hexToRgb(h2);
+        if (!r1 || !r2) return 9;
+        const a = rgbToOklab(r1), b = rgbToOklab(r2);
+        return Math.sqrt((a.L - b.L) ** 2 + (a.a - b.a) ** 2 + (a.b - b.b) ** 2);
       }
+      function relLum(rgb) { return 0.2126 * srgbToLin(rgb.r) + 0.7152 * srgbToLin(rgb.g) + 0.0722 * srgbToLin(rgb.b); }
       function contrast(h1, h2) {
         const c1 = hexToRgb(h1), c2 = hexToRgb(h2);
         if (!c1 || !c2) return 1;
@@ -1133,129 +1451,290 @@
         return Number(((Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05)).toFixed(2));
       }
       function wcagLabel(r) { return r >= 7 ? 'AAA' : r >= 4.5 ? 'AA' : r >= 3 ? 'AA-Lg' : 'FAIL'; }
-      function tuneContrast(hex, bg, minR, lighter) {
-        if (contrast(hex, bg) >= minR) return normalizeHex(hex);
-        const hsl = rgbToHsl(hexToRgb(hex));
-        let l = hsl.l, best = normalizeHex(hex), bestR = contrast(best, bg);
-        for (let i = 0; i < 48; i++) {
-          l = Math.max(5, Math.min(95, l + (lighter ? 2 : -2)));
-          const cand = rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 72), l }));
-          const r = contrast(cand, bg);
-          if (r > bestR) { best = cand; bestR = r; }
-          if (r >= minR) return cand;
+      function apcaContrast(fgHex, bgHex) {
+        const txt = hexToRgb(fgHex), bak = hexToRgb(bgHex);
+        if (!txt || !bak) return 0;
+        const yf = c => 0.2126729 * Math.pow(c.r / 255, 2.4) + 0.7151522 * Math.pow(c.g / 255, 2.4) + 0.0721750 * Math.pow(c.b / 255, 2.4);
+        let Yt = yf(txt), Yb = yf(bak);
+        if (Yt < 0.022) Yt += Math.pow(0.022 - Yt, 1.414);
+        if (Yb < 0.022) Yb += Math.pow(0.022 - Yb, 1.414);
+        if (Math.abs(Yb - Yt) < 0.0005) return 0;
+        if (Yb > Yt) {
+          const s = (Math.pow(Yb, 0.56) - Math.pow(Yt, 0.57)) * 1.14;
+          return Math.round(s < 0.1 ? 0 : (s - 0.027) * 100);
         }
+        const s = (Math.pow(Yb, 0.65) - Math.pow(Yt, 0.62)) * 1.14;
+        return Math.round(s > -0.1 ? 0 : (s + 0.027) * 100);
+      }
+      function solveOklchContrast(input, backdropHex, minR, lighter) {
+        const base = typeof input === 'string' ? hexToOklch(input) : input;
+        const start = oklchToHex(base);
+        if (contrast(start, backdropHex) >= minR) return start;
+        let lo = lighter ? base.L : 0.05, hi = lighter ? 0.97 : base.L;
+        let best = start, bestR = contrast(start, backdropHex);
+        for (let i = 0; i < 16; i++) {
+          const mid = (lo + hi) / 2;
+          const cand = oklchToHex({ L: mid, C: base.C, h: base.h });
+          const r = contrast(cand, backdropHex);
+          if (r >= minR) { best = cand; bestR = r; if (lighter) hi = mid; else lo = mid; }
+          else { if (lighter) lo = mid; else hi = mid; }
+        }
+        if (bestR >= minR) return best;
+        return oklchToHex({ L: lighter ? 0.96 : 0.07, C: Math.min(base.C, 0.08), h: base.h });
+      }
+
+      /* Chinese Traditional Pigment Atlas (for live nearest-color matching) */
+      const TRAD_PIGMENTS = [
+        { n:'宣纸白', h:'#FAF7F0' }, { n:'素绢白', h:'#F1ECE2' }, { n:'焦墨', h:'#141615' },
+        { n:'松烟墨', h:'#1C1F1D' }, { n:'浓墨', h:'#232524' }, { n:'远山黛', h:'#3F4B56' },
+        { n:'石绿', h:'#1F544A' }, { n:'石青', h:'#1D495C' }, { n:'竹青', h:'#365846' },
+        { n:'苍筤', h:'#295750' }, { n:'松柏绿', h:'#264739' }, { n:'翠微', h:'#3C6658' },
+        { n:'天青', h:'#2F5861' }, { n:'官窑青', h:'#3A5E63' }, { n:'影青', h:'#3E6272' },
+        { n:'秘色', h:'#475D57' }, { n:'苏麻离青', h:'#1D3E63' }, { n:'花青', h:'#244A6E' },
+        { n:'靛蓝', h:'#1A3654' }, { n:'绀青', h:'#262F54' }, { n:'赭石', h:'#8A452C' },
+        { n:'沉香褐', h:'#5E3E2A' }, { n:'古茶', h:'#664B36' }, { n:'紫檀', h:'#4E242B' },
+        { n:'秋香', h:'#675B2B' }, { n:'琥珀褐', h:'#7C4B1F' }, { n:'朱砂', h:'#B83227' },
+        { n:'印泥红', h:'#A62C22' }, { n:'丹砂', h:'#B63E2E' }, { n:'胭脂', h:'#8F293B' }
+      ];
+      function nearestPigment(hex) {
+        let best = TRAD_PIGMENTS[0], dMin = 99;
+        TRAD_PIGMENTS.forEach(p => { const d = oklabDeltaE(hex, p.h); if (d < dMin) { dMin = d; best = p; } });
         return best;
       }
-      function deriveCustomTokens(hex) {
-        const brand = normalizeHex(hex) || '#3D473C';
-        const hsl = rgbToHsl(hexToRgb(brand));
-        const ns = Math.min(hsl.s, 10);
-        const dark = rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 24), l: 11 }));
-        const floor = rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 24), l: 7 }));
-        const brandHover = rgbToHex(hslToRgb({ h: hsl.h, s: hsl.s, l: hsl.l > 22 ? Math.max(8, hsl.l - 9) : Math.min(40, hsl.l + 10) }));
-        const brandSoft = tuneContrast(rgbToHex(hslToRgb({ h: hsl.h, s: Math.max(Math.min(hsl.s, 28), 16), l: 80 })), dark, 7.0, true);
-        const brandFg = contrast('#FFFFFF', brand) >= contrast('#111111', brand) ? '#FFFFFF' : '#111111';
-        const brandText = tuneContrast(brand, '#FFFFFF', 4.5, false);
-        const darkBg = rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 16), l: 10 }));
-        const darkBrand = tuneContrast(rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(Math.max(hsl.s, 22), 68), l: 66 })), darkBg, 5.2, true);
-        const darkBrandHover = tuneContrast(rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(Math.max(hsl.s, 22), 68), l: 74 })), darkBg, 6.5, true);
-        const darkBrandFg = contrast('#111111', darkBrand) >= contrast('#FFFFFF', darkBrand) ? '#111111' : '#FFFFFF';
+
+      /* Deterministic PRNG */
+      function hashStr(s) {
+        let h = 2166136261 >>> 0;
+        const str = String(s || 'brand-vi');
+        for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+        return h >>> 0;
+      }
+      function seededRng(seed) {
+        let a = typeof seed === 'number' ? seed >>> 0 : hashStr(seed);
+        return function () {
+          a |= 0; a = (a + 0x6D2B79F5) | 0;
+          let t = Math.imul(a ^ (a >>> 15), 1 | a);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      function deriveOklchTokens(rawHex, opts) {
+        const o = opts || {};
+        const brandIn = normalizeHex(rawHex) || '#1F544A';
+        const base = hexToOklch(brandIn);
+        const cScale = Number.isFinite(o.chromaScale) ? o.chromaScale : 1;
+        const brand = cScale === 1 ? brandIn : oklchToHex({ L: base.L, C: Math.min(0.21, base.C * cScale), h: base.h });
+        const b = hexToOklch(brand);
+        const temp = o.surfaceTemp || 'xuan';
+        const harmony = o.harmony || 'shanshui';
+
+        let nH = b.h, bg = '#FFFFFF', sL = 0.968, sC = Math.min(0.012, b.C * 0.14);
+        if (temp === 'xuan') { nH = 78; bg = '#FAF7F0'; sL = 0.942; sC = 0.014; }
+        else if (temp === 'warm') { nH = 70; bg = '#FDFBF7'; sL = 0.954; sC = 0.013; }
+        else if (temp === 'cool') { nH = 225; bg = '#F9FBFD'; sL = 0.962; sC = 0.010; }
+        else if (temp === 'tinted') { bg = oklchToHex({ L: 0.988, C: Math.min(0.008, b.C * 0.09), h: nH }); sL = 0.958; sC = Math.min(0.016, b.C * 0.18); }
+
+        const surface = oklchToHex({ L: sL, C: sC, h: nH });
+        const surface2 = oklchToHex({ L: sL - 0.044, C: sC * 1.25, h: nH });
+        const darkH = (nH + 354) % 360;
+        const dark = oklchToHex({ L: 0.205, C: Math.min(0.028, b.C * 0.28 + 0.006), h: darkH });
+        const floor = oklchToHex({ L: 0.145, C: Math.min(0.022, b.C * 0.22 + 0.005), h: darkH });
+        const ink = solveOklchContrast({ L: 0.20, C: Math.min(0.022, b.C * 0.2), h: darkH }, bg, 12.5, false);
+        const inkBody = solveOklchContrast({ L: 0.36, C: Math.min(0.018, b.C * 0.16), h: darkH }, bg, 7.2, false);
+        const inkMuted = solveOklchContrast({ L: 0.50, C: Math.min(0.016, b.C * 0.14), h: nH }, bg, 4.7, false);
+        const line = oklchToHex({ L: 0.89, C: sC * 1.1, h: nH });
+        const lineStrong = oklchToHex({ L: 0.68, C: sC * 1.35, h: nH });
+
+        const brandHover = b.L > 0.30
+          ? oklchToHex({ L: Math.max(0.14, b.L - 0.08), C: b.C * 1.04, h: (b.h + 4) % 360 })
+          : oklchToHex({ L: Math.min(0.46, b.L + 0.10), C: Math.max(b.C, 0.05), h: (b.h + 6) % 360 });
+        const brandSoft = solveOklchContrast({ L: 0.84, C: Math.min(0.09, Math.max(b.C * 0.55, 0.03)), h: (b.h + 356) % 360 }, dark, 7.0, true);
+        const brandFg = contrast('#FFFFFF', brand) >= contrast('#141514', brand) ? '#FFFFFF' : '#141514';
+        const brandText = solveOklchContrast(brand, bg, 4.6, false);
+
+        let eyeLight;
+        const expEye = normalizeHex(o.eyeHex || '');
+        if (expEye) eyeLight = solveOklchContrast(expEye, bg, 4.5, false);
+        else if (harmony === 'shanshui') eyeLight = solveOklchContrast('#B83227', bg, 4.8, false);
+        else if (harmony === 'complementary') eyeLight = solveOklchContrast({ L: 0.48, C: Math.max(0.11, Math.min(0.16, b.C + 0.04)), h: (b.h + 180) % 360 }, bg, 4.6, false);
+        else if (harmony === 'split') eyeLight = solveOklchContrast({ L: 0.48, C: Math.max(0.11, Math.min(0.16, b.C + 0.03)), h: (b.h + 150) % 360 }, bg, 4.6, false);
+        else if (harmony === 'analogous') eyeLight = solveOklchContrast({ L: 0.46, C: Math.max(0.09, Math.min(0.15, b.C + 0.02)), h: (b.h + 32) % 360 }, bg, 4.6, false);
+        else eyeLight = brandHover;
+
+        const darkBg = oklchToHex({ L: 0.165, C: Math.min(0.020, b.C * 0.22 + 0.004), h: darkH });
+        const darkBrand = solveOklchContrast({ L: 0.78, C: Math.min(0.115, Math.max(b.C * 0.85, 0.04)), h: (b.h + 356) % 360 }, darkBg, 5.8, true);
+        const darkBrandHover = solveOklchContrast({ L: 0.85, C: Math.min(0.110, Math.max(b.C * 0.80, 0.04)), h: (b.h + 354) % 360 }, darkBg, 7.2, true);
+        const darkBrandFg = contrast('#141514', darkBrand) >= contrast('#FFFFFF', darkBrand) ? '#141514' : '#FFFFFF';
+        const eyeLch = hexToOklch(eyeLight);
+        const eyeDark = solveOklchContrast({ L: 0.74, C: Math.min(0.14, Math.max(eyeLch.C * 0.9, 0.07)), h: eyeLch.h }, darkBg, 5.2, true);
+
         return {
-          light: {
-            bg: '#FFFFFF', surface: rgbToHex(hslToRgb({ h: hsl.h, s: ns, l: 97 })),
-            surface2: rgbToHex(hslToRgb({ h: hsl.h, s: ns, l: 92 })), dark, floor,
-            brand, brandHover, brandSoft, brandFg, brandText,
-            ink: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 18), l: 10 })),
-            inkBody: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 12), l: 25 })),
-            inkMuted: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 10), l: 42 })),
-            line: rgbToHex(hslToRgb({ h: hsl.h, s: ns, l: 86 })),
-            lineStrong: rgbToHex(hslToRgb({ h: hsl.h, s: ns, l: 62 }))
-          },
+          light: { bg, surface, surface2, dark, floor, brand, brandHover, brandSoft, brandFg, brandText, eye: eyeLight, ink, inkBody, inkMuted, line, lineStrong },
           dark: {
-            bg: darkBg, surface: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 14), l: 14 })),
-            surface2: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 14), l: 20 })), dark: floor, floor: '#080A08',
-            brand: darkBrand, brandHover: darkBrandHover, brandSoft, brandFg: darkBrandFg, brandText: darkBrand,
-            ink: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 8), l: 95 })),
-            inkBody: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 8), l: 80 })),
-            inkMuted: rgbToHex(hslToRgb({ h: hsl.h, s: Math.min(hsl.s, 8), l: 63 })),
+            bg: darkBg,
+            surface: oklchToHex({ L: 0.215, C: Math.min(0.022, b.C * 0.22 + 0.004), h: darkH }),
+            surface2: oklchToHex({ L: 0.275, C: Math.min(0.024, b.C * 0.22 + 0.005), h: darkH }),
+            dark: floor, floor: '#090A09',
+            brand: darkBrand, brandHover: darkBrandHover, brandSoft, brandFg: darkBrandFg, brandText: darkBrand, eye: eyeDark,
+            ink: solveOklchContrast({ L: 0.945, C: 0.008, h: nH }, darkBg, 13.0, true),
+            inkBody: solveOklchContrast({ L: 0.835, C: 0.010, h: nH }, darkBg, 8.2, true),
+            inkMuted: solveOklchContrast({ L: 0.690, C: 0.012, h: nH }, darkBg, 4.8, true),
             line: 'rgba(255,255,255,0.13)', lineStrong: 'rgba(255,255,255,0.32)'
           }
         };
       }
 
-      /* ==================== CANONICAL PRESET DATA ==================== */
-      const paletteSwatches = {
-        p1: [{ n:'Canvas', h:'#FFFFFF' }, { n:'Plaster', h:'#F6F6F3' }, { n:'Mineral Olive', h:'#3D473C' }, { n:'Basalt', h:'#1A1E19' }],
-        p2: [{ n:'White', h:'#FFFFFF' }, { n:'Limestone', h:'#FAF8F4' }, { n:'Obsidian', h:'#141413' }, { n:'Warm Taupe', h:'#6F5B42' }],
-        p3: [{ n:'White', h:'#FFFFFF' }, { n:'Cloud Slate', h:'#F7F8FA' }, { n:'Deep Teal', h:'#0F766E' }, { n:'Slate 900', h:'#0F172A' }],
-        p4: [{ n:'Warm White', h:'#FDFCFB' }, { n:'Sandstone', h:'#F4F0EA' }, { n:'Terracotta', h:'#9C4D36' }, { n:'Espresso', h:'#231F1D' }],
-        p5: [{ n:'White', h:'#FFFFFF' }, { n:'Ice Grey', h:'#F4F6F9' }, { n:'Oxford Navy', h:'#1E3A5F' }, { n:'Deep Navy', h:'#112238' }],
-        p6: [{ n:'Porcelain', h:'#FCFBF9' }, { n:'Warm Rose', h:'#F6F2EF' }, { n:'Burgundy', h:'#6B1D2A' }, { n:'Deep Plum', h:'#221216' }]
-      };
+      /* ==================== PROCEDURAL SHANSHUI & SEAL SVG RENDERERS ==================== */
+      function escXml(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+      function sealGlyph(name) {
+        const clean = String(name || '印').trim();
+        const cjk = clean.match(/[\u4e00-\u9fff]/);
+        if (cjk) return cjk[0];
+        const a = clean.match(/[A-Za-z]/);
+        return a ? a[0].toUpperCase() : '印';
+      }
+      function buildSealSvg(name, eyeCol, bgCol, size, styleMode) {
+        const clean = String(name || '云溪雅集').trim();
+        const cjk = clean.match(/[\u4e00-\u9fff]/g) || [];
+        let chars;
+        if (cjk.length >= 4) chars = cjk.slice(0, 4);
+        else if (cjk.length === 3) chars = [cjk[0], cjk[1], cjk[2], '印'];
+        else if (cjk.length === 2) chars = [cjk[0], cjk[1], '之', '印'];
+        else if (cjk.length === 1) chars = [cjk[0], '印'];
+        else {
+          const w = clean.replace(/[^A-Za-z0-9]/g, '').toUpperCase() || 'VI';
+          chars = w.length >= 2 ? [w[0], w[1]] : [w[0]];
+        }
+        const isYin = styleMode !== 'yang';
+        const bg = isYin ? eyeCol : bgCol;
+        const fg = isYin ? '#FAF7F0' : eyeCol;
+        let t = '';
+        if (chars.length === 4) {
+          [[30,20,chars[0]],[30,36,chars[1]],[14,20,chars[2]],[14,36,chars[3]]].forEach(p => {
+            t += '<text x="' + p[0] + '" y="' + p[1] + '" text-anchor="middle" fill="' + fg + '" font-size="13" font-weight="700" font-family="\'Noto Serif SC\',\'Songti SC\',Georgia,serif">' + escXml(p[2]) + '</text>';
+          });
+        } else if (chars.length === 2) {
+          t = '<text x="22" y="19" text-anchor="middle" fill="' + fg + '" font-size="14" font-weight="700" font-family="\'Noto Serif SC\',\'Songti SC\',Georgia,serif">' + escXml(chars[0]) + '</text>'
+            + '<text x="22" y="36" text-anchor="middle" fill="' + fg + '" font-size="14" font-weight="700" font-family="\'Noto Serif SC\',\'Songti SC\',Georgia,serif">' + escXml(chars[1]) + '</text>';
+        } else {
+          t = '<text x="22" y="29" text-anchor="middle" fill="' + fg + '" font-size="22" font-weight="700" font-family="\'Noto Serif SC\',\'Songti SC\',Georgia,serif">' + escXml(chars[0]) + '</text>';
+        }
+        return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brand Chop Seal">'
+          + '<rect x="1.5" y="1.5" width="41" height="41" rx="3" fill="' + bg + '" stroke="' + eyeCol + '" stroke-width="2.2"/>'
+          + '<rect x="4.5" y="4.5" width="35" height="35" rx="1.5" fill="none" stroke="' + fg + '" stroke-width="0.9" stroke-opacity="0.72"/>'
+          + t + '</svg>';
+      }
+
+      function buildShanshuiSvg(seed, w, h, tokens, idPfx, dark) {
+        const rng = seededRng('shanshui::' + seed);
+        const uid = idPfx + '_' + Math.floor(rng() * 99999);
+        const layers = [
+          { baseY: h * 0.78, amp: h * 0.40, pk: 0.28 + rng() * 0.22, fr: 1.5, op: dark ? 0.20 : 0.11, fill: tokens.brand, ro: 0.16 },
+          { baseY: h * 0.84, amp: h * 0.48, pk: 0.64 + rng() * 0.18, fr: 2.1, op: dark ? 0.30 : 0.20, fill: tokens.brand, ro: 0.24 },
+          { baseY: h * 0.89, amp: h * 0.34, pk: 0.45 + rng() * 0.24, fr: 2.8, op: dark ? 0.42 : 0.30, fill: tokens.ink, ro: 0.34 },
+          { baseY: h * 0.94, amp: h * 0.22, pk: 0.78 + rng() * 0.14, fr: 3.5, op: dark ? 0.56 : 0.44, fill: tokens.ink, ro: 0.44 }
+        ];
+        const defs = [], shapes = [];
+        layers.forEach((ly, li) => {
+          const p1 = rng() * 6.28, p2 = rng() * 6.28, p3 = rng() * 6.28;
+          const gid = uid + '_g' + li;
+          defs.push('<linearGradient id="' + gid + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="' + ly.fill + '" stop-opacity="' + ly.op + '"/><stop offset="68%" stop-color="' + ly.fill + '" stop-opacity="' + (ly.op * 0.34).toFixed(3) + '"/><stop offset="100%" stop-color="' + tokens.bg + '" stop-opacity="0"/></linearGradient>');
+          const pts = [];
+          for (let i = 0; i <= 48; i++) {
+            const t = i / 48;
+            const x = (t * w).toFixed(1);
+            const env = Math.exp(-((t - ly.pk) ** 2) / (0.048 + li * 0.012));
+            const sec = 0.42 * Math.exp(-((t - (1 - ly.pk * 0.82)) ** 2) / 0.075);
+            const ridge = (env + sec) * (0.55 + 0.42 * (Math.sin(t * Math.PI * ly.fr + p1) * 0.5 + 0.5) + 0.22 * (Math.sin(t * Math.PI * ly.fr * 2.3 + p2) * 0.5 + 0.5) + 0.09 * Math.cos(t * Math.PI * ly.fr * 5.1 + p3));
+            const y = Math.max(8, Math.min(h - 4, ly.baseY - ridge * ly.amp)).toFixed(1);
+            pts.push(x + ' ' + y);
+          }
+          const lineD = 'M' + pts.join(' L');
+          shapes.push('<path d="' + lineD + ' L' + w + ' ' + h + ' L0 ' + h + ' Z" fill="url(#' + gid + ')"/>');
+          shapes.push('<path d="' + lineD + '" fill="none" stroke="' + ly.fill + '" stroke-opacity="' + ly.ro + '" stroke-width="' + (li === 3 ? 1.3 : 0.85) + '"/>');
+          if (li === 1) {
+            shapes.push('<ellipse cx="' + (w * 0.48).toFixed(1) + '" cy="' + (h * 0.72).toFixed(1) + '" rx="' + (w * 0.44).toFixed(1) + '" ry="' + (h * 0.09).toFixed(1) + '" fill="' + tokens.bg + '" fill-opacity="' + (dark ? 0.30 : 0.58) + '"/>');
+          }
+        });
+        shapes.push('<circle cx="' + (w * (0.56 + rng() * 0.14)).toFixed(1) + '" cy="' + (h * 0.24).toFixed(1) + '" r="' + Math.max(8, Math.round(h * 0.07)) + '" fill="' + tokens.eye + '" fill-opacity="' + (dark ? 0.42 : 0.16) + '"/>');
+        shapes.push('<path d="M' + (w * 0.06).toFixed(1) + ' ' + (h * 0.93).toFixed(1) + ' Q' + (w * 0.22).toFixed(1) + ' ' + (h * 0.91).toFixed(1) + ' ' + (w * 0.38).toFixed(1) + ' ' + (h * 0.93).toFixed(1) + '" fill="none" stroke="' + tokens.ink + '" stroke-opacity="0.20" stroke-width="0.9"/>');
+        return '<svg viewBox="0 0 ' + w + ' ' + h + '" width="100%" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Procedural Shanshui Landscape"><defs>' + defs.join('') + '</defs><rect width="' + w + '" height="' + h + '" fill="' + tokens.bg + '"/>' + shapes.join('') + '</svg>';
+      }
+
+      /* ==================== CANONICAL PRESET DATA & I18N ==================== */
       const voiceMeta = {
+        v6: { cta: '预约雅集 · 展卷详询', err: '劳烦核对联络邮箱格式，以便为您奉上完整图录。' },
         v1: { cta: 'Request FOB Spec Sheet', err: 'Enter a valid business email (e.g. name@company.com).' },
         v2: { cta: 'Book Private Viewing', err: 'Please provide an email address so our advisor can reply.' },
         v3: { cta: 'Start Free Workspace', err: 'Email format invalid — missing domain suffix.' },
-        v4: { cta: 'Order Material Samples', err: 'That email does not look quite right — please double-check it.' },
+        v4: { cta: 'Order Material Samples', err: 'That email does not look quite right — please check it.' },
         v5: { cta: 'Read Executive Briefing', err: 'Work email required to access the research PDF.' }
       };
       const i18nDict = {
         zh: {
           fitTitle: '真品牌实时试穿', resetHex: '恢复预设色', exportBtn: '定稿导出', exitSim: '退出模拟',
-          sideFoot: '真品牌试穿 · Light/Dark · 直出 DESIGN.md & DTCG',
-          nav_palette: '色彩与自定义主色 (6+)', nav_font: '排印与字阶 (6)', nav_motif: '标志上传与辅助图形 (5)',
-          nav_buttons: '栅格·动效·按钮 (5)', nav_voice: '品牌声线与微文案 (5)', nav_header: '全局导航栏 Header (6)',
-          nav_hero: '首屏构图 Hero (6)', nav_commercial: '商业模块与 PDP (5)', nav_form: '表单与校验体系 (6)',
+          sideFoot: '东方水墨山水 · 无限不撞色 OKLCH · DESIGN.md',
+          nav_palette: '水墨传统色与 OKLCH (12+∞)', nav_font: '排印字阶与竖排题跋 (8)', nav_motif: '山水辅助图形与朱砂印 (9)',
+          nav_buttons: '卷轴几何·动效·按钮 (7)', nav_voice: '品牌声线与诗意微文案 (6)', nav_header: '全局导航栏 Header (6)',
+          nav_hero: '首屏与山水卷轴 Hero (7)', nav_commercial: '商业模块与 PDP (5)', nav_form: '表单与校验体系 (6)',
           nav_feedback: '系统反馈·弹窗·客服', nav_footer: '全局页脚 Footer (5)', nav_post: '文章 Post + GEO (5)',
           nav_404: '404 错误恢复页 (5)', nav_ty: '提交确认页 Thank You (5)', nav_media: '跨媒介四画幅与 PPT (4)',
           nav_signoff: '审阅定稿 · DESIGN.md & DTCG',
-          h1_palette: '为您的品牌，定义每一处视觉与交互标准。',
-          desc_palette: '内置 6 套经 WCAG 2.2 亮/暗双模校验的高对比色板，亦支持输入任意品牌主色 Hex 自动推导全套色阶并实时核验对比度。',
-          customHexTitle: '自有品牌主色试穿（Custom Brand Hex Engine）',
-          customHexDesc: '输入已有品牌主色，自动生成 Light/Dark 完整色阶并即时计算 WCAG 2.2 对比度。',
-          applyHex: '应用主色'
+          h1_palette: '墨分五色，千里江山；一品牌一色域，永不撞色。',
+          desc_palette: '融合 6 套中国传统水墨山水色板（宋韵/青绿/浅绛/天青/青花/沉香）、6 套国际现代色板，以及无限不撞色 OKLCH 参数工坊与 Logo 自动取色，实时输出 WCAG 2.2 + APCA 双指标。',
+          customHexTitle: '无限不撞色 OKLCH 色彩工坊（防多客户撞色 + 图像取色）',
+          customHexDesc: '基于当前品牌名种子或上传 Logo/山水图实时推演 6 套专属不撞色方案，按目标对比度在 OKLCH 空间精准求解亮/暗双模。',
+          applyHex: '应用'
         },
         en: {
           fitTitle: 'Live Brand Fitting', resetHex: 'Reset Preset', exportBtn: 'Export VI', exitSim: 'Exit Sim',
-          sideFoot: 'Live Fitting · Light/Dark · DESIGN.md & DTCG',
-          nav_palette: 'Color & Custom Hex (6+)', nav_font: 'Typography Scale (6)', nav_motif: 'Logo & Supergraphic (5)',
-          nav_buttons: 'Grid · Motion · Buttons (5)', nav_voice: 'Brand Voice & Copy (5)', nav_header: 'Global Header (6)',
-          nav_hero: 'Hero Architecture (6)', nav_commercial: 'Commercial & PDP (5)', nav_form: 'Forms & Validation (6)',
+          sideFoot: 'Oriental Shanshui · Infinite OKLCH · DESIGN.md',
+          nav_palette: 'Ink-Wash & OKLCH (12+∞)', nav_font: 'Typography & Colophon (8)', nav_motif: 'Shanshui Motifs & Seal (9)',
+          nav_buttons: 'Scroll Geometry & Motion (7)', nav_voice: 'Brand Voice & Poetry (6)', nav_header: 'Global Header (6)',
+          nav_hero: 'Hero & Shanshui Scroll (7)', nav_commercial: 'Commercial & PDP (5)', nav_form: 'Forms & Validation (6)',
           nav_feedback: 'Feedback · Dialog · Chat', nav_footer: 'Global Footer (5)', nav_post: 'Article Post + GEO (5)',
           nav_404: '404 Error Recovery (5)', nav_ty: 'Thank You Confirmation (5)', nav_media: '4-Ratio Cross-Media (4)',
           nav_signoff: 'Sign-Off · DESIGN.md & DTCG',
-          h1_palette: 'Define every visual & interaction standard for your brand.',
-          desc_palette: '6 WCAG 2.2 Light/Dark palettes plus a custom Hex engine that derives accessible ramps and grades contrast live.',
-          customHexTitle: 'Custom Brand Primary Hex Engine',
-          customHexDesc: 'Enter your existing brand hex to auto-derive Light/Dark ramps with live WCAG 2.2 contrast scores.',
-          applyHex: 'Apply Hex'
+          h1_palette: 'Five shades of ink, infinite non-colliding OKLCH brand worlds.',
+          desc_palette: '6 Song ink-wash & Shanshui traditional palettes, 6 modern global palettes, plus an infinite OKLCH parametric & image-extraction engine with live WCAG 2.2 + APCA grades.',
+          customHexTitle: 'Infinite Non-Colliding OKLCH Color Studio & Image Extractor',
+          customHexDesc: 'Synthesize 6 brand-unique non-colliding palettes from your brand seed or uploaded Logo/photo with contrast-target OKLCH solving.',
+          applyHex: 'Apply'
         }
       };
 
       const defaultKeys = {
-        palette:'p1', font:'f1', motif:'m1', btn:'b1', voice:'v1',
-        header:'h1', hero:'hr1', commercial:'cm1', form:'fm1',
+        palette:'p7', font:'f7', motif:'m6', btn:'b6', voice:'v6',
+        header:'h1', hero:'hr7', commercial:'cm1', form:'fm1',
         footer:'ft1', post:'ps1', p404:'e1', ty:'ty1', media:'md1'
       };
       const state = {
-        palette: 'V1 建筑矿物绿(75/15/10)', font: 'V1 轻字重建筑无衬线(Inter Tight+Inter)',
-        motif: 'V1 正交蓝图折线格(5线折角)', btn: 'V1 0px尖锐直角零投影',
-        voice: 'V1 克制工程风(精准·数据·零废话)', header: 'V1 极简单行悬浮Header',
-        hero: 'V1 全出血沉浸左下锚定Hero', commercial: 'V1 B2B工程参数台账+MOQ阶梯',
+        palette: 'V7 宋韵水墨·宣纸朱砂(82/14/4)', font: 'V7 宋韵古籍宋体(Noto Serif SC+思源黑体)',
+        motif: 'V6 千里远山层峦烟岚(算法矢量山水)', btn: 'V6 宋式卷轴双细线+朱砂方印',
+        voice: 'V6 东方雅致诗意风(宋韵留白·含蓄·点到为止)', header: 'V1 极简单行悬浮Header',
+        hero: 'V7 东方水墨山水卷轴首屏(远山烟岚+竖排题跋+朱砂印)', commercial: 'V1 B2B工程参数台账+MOQ阶梯',
         form: 'V1 双列框式商务表单', footer: 'V1 深底4列权威商业页脚',
         post: 'V1 三栏TOC+GEO直答盒专业文档Post', p404: 'V1 极简巨型排印404页',
         ty: 'V1 回执号+3步预期时间轴ThankYou页', media: 'V1 全套四画幅(16:9+3:4+9:16+A4)'
       };
       const labelsMap = {
-        palette:'色彩', font:'排印', motif:'辅助图形', btn:'按钮与几何', voice:'品牌声线',
+        palette:'色彩', font:'排印', motif:'辅助图形', btn:'卷轴与几何', voice:'品牌声线',
         header:'导航栏', hero:'首屏构图', commercial:'商业/PDP', form:'表单体系',
         footer:'页脚', post:'文章详情', p404:'404页面', ty:'确认页', media:'跨媒介四画幅'
       };
 
-      const STORAGE_KEY = 'brand_vi_architect_v7_review';
+      const STORAGE_KEY = 'brand_vi_architect_v8_review';
       const pickedKeys = Object.assign({}, defaultKeys);
       let customBrandHex = '';
+      let customEyeHex = '';
+      let oklchOpts = { chromaScale: 0.85, harmony: 'shanshui', surfaceTemp: 'xuan', eyeHex: '' };
       let customLogoDataUrl = '';
+      let paperTexture = true;
+      let shanshuiSalt = 1;
+      let seedSalt = 0;
+      let generatedBatch = [];
+      let activeSeedIdx = -1;
       let activeOutTab = 'handoff';
       let currentTheme = 'light';
       let currentDir = 'ltr';
@@ -1282,9 +1761,119 @@
         toastTimer = setTimeout(() => toast.classList.remove('is-show'), 2200);
       }
 
+      function getCurrentComputedTokens() {
+        const cs = getComputedStyle(document.documentElement);
+        const g = k => cs.getPropertyValue(k).trim();
+        return {
+          bg: g('--bg'), surface: g('--surface'), surface2: g('--surface-2'),
+          dark: g('--dark'), floor: g('--floor'),
+          brand: g('--brand'), brandHover: g('--brand-hover'), brandSoft: g('--brand-soft'),
+          brandFg: g('--brand-fg'), brandText: g('--brand-text'),
+          eye: g('--eye') || '#B83227',
+          ink: g('--ink'), inkBody: g('--ink-body'), inkMuted: g('--ink-muted'),
+          line: g('--line'), lineStrong: g('--line-strong'),
+          fontH1: g('--font-h1'), fontH2: g('--font-h2'), fontBody: g('--font-body'),
+          wH1: g('--w-h1'), wH2: g('--w-h2'),
+          btnR: g('--btn-r'), cardR: g('--card-r'), shadow: g('--shadow')
+        };
+      }
+
+      function getDisplayBrand() {
+        return (liveBrandInput.value || '').trim() || '云溪雅集';
+      }
+
+      function renderOrientalArtwork() {
+        const t = getCurrentComputedTokens();
+        const bName = getDisplayBrand();
+        const seed = bName + '::' + shanshuiSalt;
+        const dark = currentTheme === 'dark';
+
+        const bannerArt = document.getElementById('liveShanshuiBanner');
+        if (bannerArt) bannerArt.innerHTML = buildShanshuiSvg(seed, 840, 175, t, 'bnr', dark);
+
+        const motifArt = document.getElementById('motifShanshuiStage');
+        if (motifArt) motifArt.innerHTML = buildShanshuiSvg(seed + '::m', 440, 195, t, 'mtf', dark);
+
+        const heroArt = document.getElementById('heroShanshuiBg');
+        if (heroArt) heroArt.innerHTML = buildShanshuiSvg(seed + '::h', 880, 320, t, 'hro', dark);
+
+        const sealSmall = buildSealSvg(bName, t.eye, t.bg, 40, 'yin');
+        const bannerSeal = document.getElementById('bannerSealSlot');
+        if (bannerSeal) bannerSeal.innerHTML = sealSmall;
+        const fontSeal = document.getElementById('fontSealSlot');
+        if (fontSeal) fontSeal.innerHTML = sealSmall;
+        const heroSeal = document.getElementById('heroSealSlot');
+        if (heroSeal) heroSeal.innerHTML = buildSealSvg(bName, t.eye, t.bg, 44, 'yin');
+        const motifPair = document.getElementById('motifSealPair');
+        if (motifPair) {
+          motifPair.innerHTML =
+            '<div style="text-align:center;">' + buildSealSvg(bName, t.eye, t.bg, 52, 'yin') + '<div style="font-size:10.5px; color:var(--ink-muted); margin-top:4px;">阴文白字印</div></div>' +
+            '<div style="text-align:center;">' + buildSealSvg(bName, t.eye, t.bg, 52, 'yang') + '<div style="font-size:10.5px; color:var(--ink-muted); margin-top:4px;">阳文朱字印</div></div>';
+        }
+      }
+
       function applyBrandNameEverywhere(name) {
-        const display = (name || '').trim() || 'BRAND';
+        const display = (name || '').trim() || '云溪雅集';
         document.querySelectorAll('[data-brand-slot]').forEach(el => { el.textContent = display; });
+        renderOrientalArtwork();
+      }
+
+      /* Zero-Dependency Browser Canvas Image/Logo Color Quantizer */
+      function extractColorsFromImageUrl(dataUrl) {
+        const img = new Image();
+        img.onload = () => {
+          try {
+            const c = document.createElement('canvas');
+            const size = 40;
+            c.width = size; c.height = size;
+            const ctx = c.getContext('2d');
+            ctx.drawImage(img, 0, 0, size, size);
+            const data = ctx.getImageData(0, 0, size, size).data;
+            const buckets = new Map();
+            for (let i = 0; i < data.length; i += 4) {
+              if (data[i + 3] < 140) continue;
+              const r = data[i], g = data[i + 1], b = data[i + 2];
+              // Skip near pure white/black background pixels
+              if (r > 242 && g > 242 && b > 242) continue;
+              if (r < 12 && g < 12 && b < 12) continue;
+              const qr = Math.round(r / 18) * 18, qg = Math.round(g / 18) * 18, qb = Math.round(b / 18) * 18;
+              const key = qr + ',' + qg + ',' + qb;
+              const cur = buckets.get(key) || { r: 0, g: 0, b: 0, n: 0 };
+              cur.r += r; cur.g += g; cur.b += b; cur.n += 1;
+              buckets.set(key, cur);
+            }
+            const candidates = Array.from(buckets.values()).map(v => {
+              const hex = rgbToHex({ r: v.r / v.n, g: v.g / v.n, b: v.b / v.n });
+              const lch = hexToOklch(hex);
+              const score = v.n * (0.45 + lch.C * 6.5);
+              return { hex, score, lch };
+            }).sort((a, b) => b.score - a.score);
+
+            const picked = [];
+            for (const cand of candidates) {
+              if (picked.every(p => oklabDeltaE(p.hex, cand.hex) >= 0.10)) {
+                picked.push(cand);
+                if (picked.length >= 5) break;
+              }
+            }
+            if (picked.length > 0) {
+              const bar = document.getElementById('extractedColorsBar');
+              const wrap = document.getElementById('extractedChips');
+              bar.hidden = false;
+              wrap.innerHTML = picked.map(p => {
+                const pig = nearestPigment(p.hex);
+                return '<button type="button" class="extract-chip tabular" data-ext-hex="' + p.hex + '"><i style="background:' + p.hex + ';"></i>' + p.hex + ' · 近' + pig.n + '</button>';
+              }).join('');
+              wrap.querySelectorAll('[data-ext-hex]').forEach(btn => btn.addEventListener('click', () => {
+                const hx = btn.getAttribute('data-ext-hex');
+                applyCustomHex(hx, false);
+                generateSeedGrid(hx, false);
+              }));
+              showToast('已从图片提取 ' + picked.length + ' 个主色，点击任意色片即可派生 OKLCH 色板！');
+            }
+          } catch (e) {}
+        };
+        img.src = dataUrl;
       }
 
       function applyLogoEverywhere(dataUrl) {
@@ -1301,6 +1890,7 @@
           p68.innerHTML = '<img src="' + customLogoDataUrl + '" alt="Logo 50%" style="width:50%; height:50%; object-fit:contain;" />';
           p32.innerHTML = '<img src="' + customLogoDataUrl + '" alt="Favicon 75%" style="width:75%; height:75%; object-fit:contain;" />';
           clearBtn.hidden = false;
+          extractColorsFromImageUrl(customLogoDataUrl);
         } else {
           p68.innerHTML = '<svg width="34" height="34" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="2.5"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="2.6"/></svg>';
           p32.innerHTML = '<svg width="24" height="24" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" fill="none" stroke="#FFF" stroke-width="3.6"/><path d="M12 28L20 11L28 28" fill="none" stroke="#FFF" stroke-width="3.8"/></svg>';
@@ -1308,16 +1898,17 @@
         }
       }
 
-      const customCssVars = ['--bg','--surface','--surface-2','--dark','--floor','--brand','--brand-hover','--brand-soft','--brand-fg','--brand-text','--ink','--ink-body','--ink-muted','--line','--line-strong'];
+      const customCssVars = ['--bg','--surface','--surface-2','--dark','--floor','--brand','--brand-hover','--brand-soft','--brand-fg','--brand-text','--eye','--ink','--ink-body','--ink-muted','--line','--line-strong'];
       function applyCustomHexStyling() {
         const rootStyle = document.documentElement.style;
         const clearBtn = document.getElementById('clearCustomHexBtn');
         if (!customBrandHex) {
           customCssVars.forEach(v => rootStyle.removeProperty(v));
-          clearBtn.hidden = true;
+          if (customEyeHex) rootStyle.setProperty('--eye', customEyeHex);
+          clearBtn.hidden = !customEyeHex;
           return;
         }
-        const derived = deriveCustomTokens(customBrandHex);
+        const derived = deriveOklchTokens(customBrandHex, oklchOpts);
         const mode = currentTheme === 'dark' ? derived.dark : derived.light;
         rootStyle.setProperty('--bg', mode.bg);
         rootStyle.setProperty('--surface', mode.surface);
@@ -1329,6 +1920,7 @@
         rootStyle.setProperty('--brand-soft', mode.brandSoft);
         rootStyle.setProperty('--brand-fg', mode.brandFg);
         rootStyle.setProperty('--brand-text', mode.brandText);
+        rootStyle.setProperty('--eye', mode.eye);
         rootStyle.setProperty('--ink', mode.ink);
         rootStyle.setProperty('--ink-body', mode.inkBody);
         rootStyle.setProperty('--ink-muted', mode.inkMuted);
@@ -1337,76 +1929,149 @@
         clearBtn.hidden = false;
       }
 
-      function getCurrentComputedTokens() {
-        const cs = getComputedStyle(document.documentElement);
-        const g = k => cs.getPropertyValue(k).trim();
-        return {
-          bg: g('--bg'), surface: g('--surface'), surface2: g('--surface-2'),
-          dark: g('--dark'), floor: g('--floor'),
-          brand: g('--brand'), brandHover: g('--brand-hover'), brandSoft: g('--brand-soft'),
-          brandFg: g('--brand-fg'), brandText: g('--brand-text'),
-          ink: g('--ink'), inkBody: g('--ink-body'), inkMuted: g('--ink-muted'),
-          line: g('--line'), lineStrong: g('--line-strong'),
-          fontH1: g('--font-h1'), fontH2: g('--font-h2'), fontBody: g('--font-body'),
-          wH1: g('--w-h1'), wH2: g('--w-h2'),
-          btnR: g('--btn-r'), cardR: g('--card-r'), shadow: g('--shadow')
-        };
-      }
-
       function renderPaletteCards() {
         const box = document.getElementById('paletteCards');
-        let swatches;
-        if (customBrandHex) {
-          const d = deriveCustomTokens(customBrandHex);
-          const m = currentTheme === 'dark' ? d.dark : d.light;
-          swatches = [
-            { n: 'Canvas', h: m.bg },
-            { n: 'Surface', h: m.surface },
-            { n: 'Custom Brand', h: m.brand },
-            { n: 'Deep Anchor', h: m.dark }
-          ];
-        } else {
-          const t = getCurrentComputedTokens();
-          if (currentTheme === 'dark') {
-            swatches = [
-              { n: 'Dark Canvas', h: t.bg },
-              { n: 'Dark Surface', h: t.surface },
-              { n: 'Brand Dark', h: t.brand },
-              { n: 'Ink Light', h: t.ink }
-            ];
-          } else {
-            swatches = paletteSwatches[pickedKeys.palette];
-          }
-        }
         const t = getCurrentComputedTokens();
-        const brandHex = normalizeHex(t.brand) || '#3D473C';
-        const bgHex = normalizeHex(t.bg) || '#FFFFFF';
-        const fgHex = normalizeHex(t.brandFg) || '#FFFFFF';
-        const btnRatio = contrast(fgHex, brandHex);
-        const badge = document.getElementById('liveWcagBadge');
-        const grade = wcagLabel(btnRatio);
-        badge.textContent = grade + ' · ' + btnRatio + ':1 (CTA)';
-        badge.className = 'badge tabular ' + (btnRatio >= 4.5 ? 'badge--ok' : btnRatio >= 3 ? 'badge--warn' : 'badge--err');
+        const brandHex = normalizeHex(t.brand) || '#232524';
+        const bgHex = normalizeHex(t.bg) || '#FAF7F0';
+        const surfHex = normalizeHex(t.surface) || '#F1ECE2';
+        const fgHex = normalizeHex(t.brandFg) || '#FAF7F0';
+        const eyeHex = normalizeHex(t.eye) || '#B83227';
+        const inkHex = normalizeHex(t.ink) || '#171918';
+        const darkHex = normalizeHex(t.dark) || '#191B1A';
 
-        box.innerHTML = swatches.map((s, idx) => {
-          const sh = normalizeHex(s.h) || '#1A1E19';
-          const cr = contrast(sh, bgHex);
-          const meta = idx === 0 ? 'Primary Canvas' : idx === 1 ? 'Secondary Surface' : wcagLabel(cr) + ' · ' + cr + ':1';
+        const pig = nearestPigment(brandHex);
+        const pigBadge = document.getElementById('nearestPigmentBadge');
+        if (pigBadge) pigBadge.textContent = '近传统色 · ' + pig.n + ' (' + brandHex + ')';
+        const oklchLbl = document.getElementById('oklchReadout');
+        if (oklchLbl) oklchLbl.textContent = formatOklch(brandHex);
+
+        const btnRatio = contrast(fgHex, brandHex);
+        const btnApca = Math.abs(apcaContrast(fgHex, brandHex));
+        const badge = document.getElementById('liveWcagBadge');
+        badge.textContent = wcagLabel(btnRatio) + ' · ' + btnRatio + ':1 (CTA)';
+        badge.className = 'badge tabular ' + (btnRatio >= 4.5 ? 'badge--ok' : btnRatio >= 3 ? 'badge--warn' : 'badge--err');
+        const apcaEl = document.getElementById('liveApcaBadge');
+        if (apcaEl) apcaEl.textContent = 'APCA Lc ' + btnApca;
+
+        const sixSlots = [
+          { slot: '场 · Canvas', n: currentTheme === 'dark' ? '松烟夜底' : '宣纸主底', h: bgHex, role: 'Primary Canvas' },
+          { slot: '面 · Surface', n: currentTheme === 'dark' ? '深墨次面' : '素绢次面', h: surfHex, role: 'Secondary Surface' },
+          { slot: '骨 · Brand', n: '主色 · 近' + pig.n, h: brandHex, role: 'measure' },
+          { slot: '眼 · Seal Eye', n: '朱砂 / 点睛辅色', h: eyeHex, role: 'measure' },
+          { slot: '墨 · Ink', n: '正文主墨', h: inkHex, role: 'measure' },
+          { slot: '镇 · Anchor', n: '深锚 / 页脚底', h: darkHex, role: 'measure' }
+        ];
+
+        box.innerHTML = sixSlots.map((s) => {
+          const cr = contrast(s.h, bgHex);
+          const lc = Math.abs(apcaContrast(s.h, bgHex));
+          const meta = s.role === 'measure' ? wcagLabel(cr) + ' ' + cr + ':1 · Lc' + lc : s.role;
           return (
-            '<button type="button" class="card" data-copy="' + sh + '" style="padding:0; text-align:start; cursor:pointer; overflow:hidden;">' +
-            '<div style="height:56px; background:' + sh + '; border-bottom:1px solid var(--line);"></div>' +
-            '<div style="padding:10px 12px;"><strong style="display:block; font-size:13px;">' + s.n + '</strong>' +
+            '<button type="button" class="card" data-copy="' + s.h + '" style="padding:0; text-align:start; cursor:pointer; overflow:hidden;">' +
+            '<div style="height:48px; background:' + s.h + '; border-bottom:1px solid var(--line); display:flex; align-items:flex-end; justify-content:space-between; padding:4px 10px;">' +
+            '<span style="font-size:10px; font-weight:700; padding:1px 5px; background:rgba(0,0,0,0.45); color:#FFF;">' + s.slot + '</span></div>' +
+            '<div style="padding:9px 11px;"><strong style="display:block; font-size:12.5px;">' + s.n + '</strong>' +
             '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-top:2px;">' +
-            '<span class="tabular" style="font-size:12px; color:var(--brand-text);">' + sh + '</span>' +
-            '<span class="tabular" style="font-size:10.5px; color:var(--ink-muted);">' + meta + '</span></div></div></button>'
+            '<span class="tabular" style="font-size:11.5px; color:var(--brand-text);">' + s.h + '</span>' +
+            '<span class="tabular" style="font-size:10.5px; color:var(--ink-muted);">' + meta + '</span></div>' +
+            '<div class="tabular" style="font-size:10px; color:var(--ink-muted); margin-top:2px;">' + formatOklch(s.h) + '</div></div></button>'
           );
         }).join('');
 
         box.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
           const hex = b.getAttribute('data-copy');
           if (navigator.clipboard) navigator.clipboard.writeText(hex).catch(() => {});
-          showToast('已复制色值 ' + hex);
+          showToast('已复制色值 ' + hex + ' (' + formatOklch(hex) + ')');
         }));
+
+        renderOrientalArtwork();
+      }
+
+      /* ==================== INFINITE NON-COLLIDING 6-STRATEGY SEED GENERATOR ==================== */
+      function generateSeedGrid(seedPrimaryHex, notify) {
+        const style = document.getElementById('seedStyleSelect').value;
+        const seedKey = getDisplayBrand() + '::' + style + '::' + seedSalt + '::' + (seedPrimaryHex || '');
+        const rng = seededRng(seedKey);
+        const baseHex = normalizeHex(seedPrimaryHex || '');
+        const baseHue = baseHex ? hexToOklch(baseHex).h : Math.round(rng() * 360);
+        const baseC = baseHex ? Math.max(0.055, Math.min(0.135, hexToOklch(baseHex).C)) : 0.082;
+        const used = [];
+
+        const specs = style === 'oriental' ? [
+          { short:'S1', name:'宣纸松烟 · 朱砂印', temp:'xuan', harm:'shanshui', L:0.32, C:0.060, dh:0, eye:'#B83227' },
+          { short:'S2', name:'千里青绿 · 矿物石绿', temp:'xuan', harm:'split', L:0.39, C:0.088, dh:baseHex ? 28 : 162 - baseHue, eye:'#B63E2E' },
+          { short:'S3', name:'富春浅绛 · 古纸赭石', temp:'warm', harm:'analogous', L:0.43, C:0.092, dh:baseHex ? -38 : 42 - baseHue, eye:'#244C54' },
+          { short:'S4', name:'宋瓷天青 · 江南烟雨', temp:'cool', harm:'shanshui', L:0.40, C:0.068, dh:baseHex ? 64 : 206 - baseHue, eye:'#A62C22' },
+          { short:'S5', name:'景德青花 · 黛蓝书院', temp:'cool', harm:'complementary', L:0.35, C:0.088, dh:baseHex ? 116 : 246 - baseHue, eye:'#9C4D36' },
+          { short:'S6', name:'古茶沉香 · 漆器雅集', temp:'xuan', harm:'shanshui', L:0.37, C:0.066, dh:baseHex ? -108 : 54 - baseHue, eye:'#A62C22' }
+        ] : style === 'modern' ? [
+          { short:'S1', name:'原标秩序 · 单色微偏', temp:'tinted', harm:'mono', L:0.38, C:baseC, dh:0, eye:'' },
+          { short:'S2', name:'互补双色 · 高转化 CTA', temp:'neutral', harm:'complementary', L:0.41, C:Math.min(0.135, baseC * 1.15), dh:14, eye:'' },
+          { short:'S3', name:'邻近人文 · 温暖编辑', temp:'warm', harm:'analogous', L:0.42, C:Math.min(0.10, baseC * 0.95), dh:36, eye:'' },
+          { short:'S4', name:'静奢低饱 · 画廊高对', temp:'warm', harm:'mono', L:0.26, C:0.032, dh:-18, eye:'' },
+          { short:'S5', name:'冷峻精密 · 深邃工程', temp:'cool', harm:'split', L:0.35, C:0.088, dh:145, eye:'' },
+          { short:'S6', name:'分裂互补 · 活力消费', temp:'neutral', harm:'split', L:0.44, C:0.128, dh:-132, eye:'' }
+        ] : [
+          { short:'S1', name:'新中式水墨 · 朱砂点睛', temp:'xuan', harm:'shanshui', L:0.33, C:0.072, dh:0, eye:'#B83227' },
+          { short:'S2', name:'青绿山水 · 现代融合', temp:'xuan', harm:'split', L:0.40, C:0.092, dh:38, eye:'#B63E2E' },
+          { short:'S3', name:'汝窑天青 · 克制科技', temp:'cool', harm:'analogous', L:0.41, C:0.082, dh:95, eye:'' },
+          { short:'S4', name:'富春赭石 · 温润匠心', temp:'warm', harm:'analogous', L:0.43, C:0.094, dh:-52, eye:'' },
+          { short:'S5', name:'玄墨静奢 · 国际画廊', temp:'warm', harm:'mono', L:0.24, C:0.028, dh:-16, eye:'' },
+          { short:'S6', name:'互补破圈 · 商业活力', temp:'neutral', harm:'complementary', L:0.42, C:0.122, dh:168, eye:'' }
+        ];
+
+        generatedBatch = specs.map((sp, i) => {
+          const jitter = Math.round((rng() - 0.5) * 28);
+          const bgRef = sp.temp === 'xuan' ? '#FAF7F0' : sp.temp === 'warm' ? '#FDFBF7' : '#FFFFFF';
+          let h = ((baseHue + sp.dh + jitter) % 360 + 360) % 360;
+          let bHex = i === 0 && baseHex ? solveOklchContrast(baseHex, bgRef, 4.6, false) : solveOklchContrast({ L: sp.L, C: sp.C, h }, bgRef, 4.8, false);
+          for (let tries = 0; tries < 12; tries++) {
+            if (used.every(u => oklabDeltaE(u, bHex) >= 0.11)) break;
+            h = (h + 27) % 360;
+            bHex = solveOklchContrast({ L: sp.L, C: sp.C, h }, bgRef, 4.8, false);
+          }
+          used.push(bHex);
+          const tokens = deriveOklchTokens(bHex, { chromaScale: 1, harmony: sp.harm, surfaceTemp: sp.temp, eyeHex: sp.eye });
+          const pig = nearestPigment(tokens.light.brand);
+          return { short: sp.short, name: sp.name, pigment: pig.n, temp: sp.temp, harm: sp.harm, brandHex: tokens.light.brand, eyeHex: tokens.light.eye, tokens };
+        });
+
+        const grid = document.getElementById('generatedSeedGrid');
+        grid.innerHTML = generatedBatch.map((g, idx) => {
+          const cr = contrast(g.tokens.light.brandFg, g.tokens.light.brand);
+          return (
+            '<button type="button" class="seed-card" data-seed-idx="' + idx + '" aria-pressed="' + (idx === activeSeedIdx) + '">' +
+            '<div class="seed-strip">' +
+            '<span style="background:' + g.tokens.light.bg + ';"></span>' +
+            '<span style="background:' + g.tokens.light.surface + ';"></span>' +
+            '<span style="background:' + g.tokens.light.brand + ';"></span>' +
+            '<span style="background:' + g.tokens.light.eye + ';"></span></div>' +
+            '<div style="display:flex; justify-content:space-between; align-items:baseline; gap:6px;">' +
+            '<strong style="font-size:12px; color:var(--ink);">' + g.short + ' ' + g.name + '</strong>' +
+            '<span class="tabular" style="font-size:10.5px; color:var(--brand-text);">' + wcagLabel(cr) + '</span></div>' +
+            '<div class="tabular" style="font-size:11px; color:var(--ink-muted); margin-top:2px;">骨 ' + g.brandHex + ' (近' + g.pigment + ') · 眼 ' + g.eyeHex + '</div>' +
+            '</button>'
+          );
+        }).join('');
+
+        grid.querySelectorAll('[data-seed-idx]').forEach(btn => btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-seed-idx'));
+          const g = generatedBatch[idx];
+          if (!g) return;
+          activeSeedIdx = idx;
+          oklchOpts = { chromaScale: 1, harmony: g.harm, surfaceTemp: g.temp, eyeHex: g.eyeHex };
+          document.getElementById('oklchChromaSlider').value = '100';
+          document.getElementById('chromaValLbl').textContent = '1.00x';
+          document.getElementById('oklchHarmonySel').value = g.harm;
+          document.getElementById('oklchTempSel').value = g.temp;
+          document.getElementById('liveEyePicker').value = g.eyeHex;
+          customEyeHex = g.eyeHex;
+          applyCustomHex(g.brandHex, false, g.short + ' ' + g.name + ' (' + g.brandHex + ' · 近' + g.pigment + ')');
+          grid.querySelectorAll('[data-seed-idx]').forEach(x => x.setAttribute('aria-pressed', String(Number(x.getAttribute('data-seed-idx')) === idx)));
+        }));
+
+        if (notify) showToast('已按「' + getDisplayBrand() + '」种子 #' + seedSalt + ' 生成 6 套专属不撞色 OKLCH 方案！');
       }
 
       /* ==================== NAVIGATION & SIMULATORS ==================== */
@@ -1444,6 +2109,15 @@
       document.querySelectorAll('[data-vp]').forEach(b => b.addEventListener('click', () => setViewport(b.getAttribute('data-vp'))));
       document.getElementById('vpExitBtn').addEventListener('click', () => setViewport('desktop'));
 
+      function setPaperTexture(on, skipSave) {
+        paperTexture = !!on;
+        document.documentElement.setAttribute('data-paper', paperTexture ? 'on' : 'off');
+        const btn = document.getElementById('paperToggleBtn');
+        if (btn) btn.setAttribute('aria-pressed', String(paperTexture));
+        if (!skipSave) { syncSummary(false); showToast(paperTexture ? '已开启宣纸微纤维肌理' : '已切换为平滑无纹画布'); }
+      }
+      document.getElementById('paperToggleBtn').addEventListener('click', () => setPaperTexture(!paperTexture, false));
+
       function setTheme(mode, skipSave) {
         currentTheme = mode === 'dark' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', currentTheme);
@@ -1474,11 +2148,16 @@
       }
       document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.getAttribute('data-lang'))));
 
-      /* ==================== CUSTOM BRAND FITTING CONTROLS ==================== */
+      /* ==================== CUSTOM BRAND FITTING & OKLCH STUDIO CONTROLS ==================== */
       const liveBrandInput = document.getElementById('liveBrandInput');
       const brandNameInput = document.getElementById('brandNameInput');
       const liveHexPicker = document.getElementById('liveHexPicker');
+      const liveEyePicker = document.getElementById('liveEyePicker');
       const panelHexInput = document.getElementById('panelHexInput');
+      const hueSlider = document.getElementById('oklchHueSlider');
+      const chromaSlider = document.getElementById('oklchChromaSlider');
+      const harmonySel = document.getElementById('oklchHarmonySel');
+      const tempSel = document.getElementById('oklchTempSel');
 
       function setBrandName(val, skipSave) {
         liveBrandInput.value = val;
@@ -1489,25 +2168,103 @@
       liveBrandInput.addEventListener('input', () => setBrandName(liveBrandInput.value, false));
       brandNameInput.addEventListener('input', () => setBrandName(brandNameInput.value, false));
 
-      function applyCustomHex(rawHex, skipSave) {
+      function applyCustomHex(rawHex, skipSave, customLabel) {
         const hex = normalizeHex(rawHex);
-        if (!hex) { showToast('请输入有效 6 位 Hex 色值（如 #1E3A5F）'); return; }
+        if (!hex) { showToast('请输入有效 6 位 Hex 色值（如 #1F544A）'); return; }
         customBrandHex = hex;
         liveHexPicker.value = hex;
         panelHexInput.value = hex;
-        state.palette = 'Custom Brand Hex (' + hex + ')';
+        const lch = hexToOklch(hex);
+        hueSlider.value = String(Math.round(lch.h));
+        document.getElementById('hueValLbl').textContent = Math.round(lch.h) + '°';
+        const pig = nearestPigment(hex);
+        state.palette = customLabel || ('OKLCH Custom (' + hex + ' · 近' + pig.n + ')');
         const badge = document.querySelector('[data-badge="palette"]');
-        if (badge) badge.textContent = 'HEX';
+        if (badge) badge.textContent = 'OKLCH';
         document.querySelectorAll('[data-pick="palette"]').forEach(b => b.setAttribute('aria-pressed', 'false'));
         applyCustomHexStyling();
         renderPaletteCards();
-        if (!skipSave) { syncSummary(false); showToast('已应用自定义主色 ' + hex + ' 并推导亮/暗色阶'); }
+        if (!skipSave) { syncSummary(false); showToast('已按 OKLCH 推演 ' + hex + '（近传统色·' + pig.n + '）亮/暗双模'); }
       }
-      liveHexPicker.addEventListener('input', () => applyCustomHex(liveHexPicker.value, false));
-      document.getElementById('applyHexBtn').addEventListener('click', () => applyCustomHex(panelHexInput.value, false));
+
+      liveHexPicker.addEventListener('input', () => { activeSeedIdx = -1; applyCustomHex(liveHexPicker.value, false); });
+      liveEyePicker.addEventListener('input', () => {
+        customEyeHex = normalizeHex(liveEyePicker.value) || '';
+        oklchOpts.eyeHex = customEyeHex;
+        applyCustomHexStyling();
+        renderPaletteCards();
+        syncSummary(false);
+      });
+      document.getElementById('applyHexBtn').addEventListener('click', () => { activeSeedIdx = -1; applyCustomHex(panelHexInput.value, false); generateSeedGrid(panelHexInput.value, false); });
+
+      hueSlider.addEventListener('input', () => {
+        const h = Number(hueSlider.value);
+        document.getElementById('hueValLbl').textContent = h + '°';
+        const cur = hexToOklch(customBrandHex || getCurrentComputedTokens().brand);
+        const nextHex = oklchToHex({ L: Math.max(0.28, Math.min(0.46, cur.L || 0.38)), C: Math.max(0.06, cur.C || 0.085), h });
+        activeSeedIdx = -1;
+        applyCustomHex(nextHex, true);
+        syncSummary(false);
+      });
+      chromaSlider.addEventListener('input', () => {
+        const sc = Number(chromaSlider.value) / 100;
+        oklchOpts.chromaScale = sc;
+        document.getElementById('chromaValLbl').textContent = sc.toFixed(2) + 'x';
+        const seedHex = customBrandHex || getCurrentComputedTokens().brand;
+        applyCustomHex(seedHex, true);
+        syncSummary(false);
+      });
+      harmonySel.addEventListener('change', () => {
+        oklchOpts.harmony = harmonySel.value;
+        oklchOpts.eyeHex = '';
+        customEyeHex = '';
+        const seedHex = customBrandHex || getCurrentComputedTokens().brand;
+        applyCustomHex(seedHex, true);
+        syncSummary(false);
+      });
+      tempSel.addEventListener('change', () => {
+        oklchOpts.surfaceTemp = tempSel.value;
+        setPaperTexture(tempSel.value === 'xuan', true);
+        const seedHex = customBrandHex || getCurrentComputedTokens().brand;
+        applyCustomHex(seedHex, true);
+        syncSummary(false);
+      });
+
+      document.getElementById('shuffleSeedBtn').addEventListener('click', () => {
+        seedSalt += 1;
+        activeSeedIdx = -1;
+        generateSeedGrid('', true);
+      });
+      document.getElementById('seedStyleSelect').addEventListener('change', () => {
+        activeSeedIdx = -1;
+        generateSeedGrid(customBrandHex, false);
+      });
+
+      const extractImgFile = document.getElementById('extractImgFile');
+      document.getElementById('extractImgBtn').addEventListener('click', () => extractImgFile.click());
+      extractImgFile.addEventListener('change', () => {
+        const f = extractImgFile.files && extractImgFile.files[0];
+        if (!f) return;
+        const reader = new FileReader();
+        reader.onload = () => { extractColorsFromImageUrl(String(reader.result)); extractImgFile.value = ''; };
+        reader.readAsDataURL(f);
+      });
+
+      ['rerollShanshuiBtn', 'motifRerollBtn', 'heroRerollBtn'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', () => {
+          shanshuiSalt += 1;
+          renderOrientalArtwork();
+          showToast('已按山水种子 #' + shanshuiSalt + ' 重绘远山层峦');
+        });
+      });
+
       document.getElementById('clearCustomHexBtn').addEventListener('click', () => {
         customBrandHex = '';
+        customEyeHex = '';
+        oklchOpts.eyeHex = '';
         panelHexInput.value = '';
+        activeSeedIdx = -1;
         applyPick('palette', pickedKeys.palette, false);
         showToast('已恢复预设色板');
       });
@@ -1522,7 +2279,7 @@
         reader.onload = () => {
           applyLogoEverywhere(String(reader.result));
           syncSummary(false);
-          showToast('已载入品牌 Logo 并实时同步至 Header / 四画幅');
+          showToast('已载入品牌 Logo、同步至全站并自动提取主色！');
           uploadLogoFile.value = '';
         };
         reader.readAsDataURL(f);
@@ -1544,7 +2301,6 @@
         document.getElementById('chatPaneWc').hidden = c !== 'wc';
       }));
 
-      // 3-Step Form Wizard (Now properly shows only 1 step at a time!)
       document.querySelectorAll('[data-wiz-go]').forEach(btn => btn.addEventListener('click', () => {
         const step = btn.getAttribute('data-wiz-go');
         ['1','2','3'].forEach(s => {
@@ -1556,7 +2312,6 @@
         });
       }));
 
-      // Native <dialog> fallback for commandForElement AND closedby="any" + returnValue reset
       const quickModal = document.getElementById('quickModal');
       if (!('commandForElement' in HTMLButtonElement.prototype)) {
         document.querySelectorAll('[data-open-dialog]').forEach(b => b.addEventListener('click', () => {
@@ -1682,14 +2437,19 @@
       }
 
       function buildPayload() {
+        const t = getCurrentComputedTokens();
         return {
-          schema: 'brand-vi-architect/handoff-v3',
+          schema: 'brand-vi-architect/handoff-v4',
           savedAt: new Date().toISOString(),
           brandName: brandNameInput.value.trim(),
           reviewer: document.getElementById('rvReviewer').value.trim(),
           deadline: document.getElementById('rvDeadline').value,
           overallNote: document.getElementById('userNote').value.trim(),
           customBrandHex: customBrandHex || '',
+          accentEyeHex: customEyeHex || normalizeHex(t.eye) || '',
+          oklchOptions: Object.assign({}, oklchOpts),
+          paperTexture: paperTexture,
+          shanshuiSeed: getDisplayBrand() + '::' + shanshuiSalt,
           customLogoDataUrl: customLogoDataUrl || '',
           themeMode: currentTheme,
           dir: currentDir,
@@ -1701,13 +2461,15 @@
         };
       }
 
-      /* ==================== IN-BROWSER LIVE STANDARD EXPORTERS ==================== */
+      /* ==================== IN-BROWSER LIVE STANDARD EXPORTERS (v8.0) ==================== */
       function generateHandoffMd(p) {
         const stLabel = { ok: '通过', fix: '需修改', no: '不要', '': '未审' };
-        const lines = ['# Brand VI Architect v7.0 — 审阅定稿与 AI 执行交付单', ''];
+        const lines = ['# Brand VI Architect v8.0 — 东方水墨 × OKLCH 审阅定稿与 AI 执行交付单', ''];
         if (p.brandName) lines.push('- 品牌 / 站点：' + p.brandName);
-        if (p.customBrandHex) lines.push('- 自定义品牌主色：' + p.customBrandHex);
-        lines.push('- 默认主题与方向：' + p.themeMode.toUpperCase() + ' · ' + p.dir.toUpperCase());
+        if (p.customBrandHex) lines.push('- OKLCH 自定义主色（骨）：' + p.customBrandHex + ' (' + formatOklch(p.customBrandHex) + ')');
+        if (p.accentEyeHex) lines.push('- 朱砂/点睛辅色（眼）：' + p.accentEyeHex);
+        lines.push('- 宣纸肌理与默认主题：' + (p.paperTexture ? '宣纸纹 ON' : '平滑画布') + ' · ' + p.themeMode.toUpperCase() + ' · ' + p.dir.toUpperCase());
+        lines.push('- 山水算法种子：`' + p.shanshuiSeed + '`');
         if (p.reviewer) lines.push('- 审阅人：' + p.reviewer);
         if (p.deadline) lines.push('- 期望交付日期：' + p.deadline);
         lines.push('', '## 一、已选定的 14 项视觉与页面结构标准');
@@ -1731,36 +2493,34 @@
 
       function generateDesignMd(p) {
         const t = getCurrentComputedTokens();
-        const bName = p.brandName || 'YOUR BRAND';
+        const bName = p.brandName || '云溪雅集';
+        const pig = nearestPigment(t.brand);
         return [
           '# DESIGN.md — ' + bName + ' Visual Identity & Design System',
           '',
-          '> Generated directly by Brand VI Architect v7.0 (' + p.savedAt.slice(0, 10) + ').',
-          '> Use alongside `AGENTS.md` before building or editing any page.',
+          '> Generated by Brand VI Architect v8.0 (' + p.savedAt.slice(0, 10) + ').',
+          '> Read alongside `AGENTS.md` before building or editing any page.',
           '',
-          '## 1. Visual Theme & Color Tokens',
-          '- **Palette**: ' + state.palette + ' (Default theme: `' + p.themeMode + '`, Direction: `' + p.dir + '`)',
-          '- **Canvas (`--color-bg`)**: `' + t.bg + '`',
-          '- **Surface (`--color-surface`)**: `' + t.surface + '`',
-          '- **Brand Primary (`--color-brand`)**: `' + t.brand + '` (Hover: `' + t.brandHover + '`, On-Brand: `' + t.brandFg + '`)',
-          '- **Ink Primary (`--color-ink`)**: `' + t.ink + '` · Body: `' + t.inkBody + '` · Muted: `' + t.inkMuted + '`',
+          '## 1. Visual Theme, Oriental Six-Slot Roles & OKLCH Tokens',
+          '- **Palette**: ' + state.palette + ' (Nearest traditional pigment: `' + pig.n + '`, OKLCH: `' + formatOklch(t.brand) + '`)',
+          '- **Material**: ' + (p.paperTexture ? 'Subtle Xuan Paper grain (`data-paper="on"`, opacity <= 4.5%)' : 'Smooth matte architectural canvas') + ' · Default `' + p.themeMode + '` · Direction `' + p.dir + '`',
+          '- **场 Canvas (`--color-bg`)**: `' + t.bg + '` · **面 Surface (`--color-surface`)**: `' + t.surface + '`',
+          '- **骨 Brand Primary (`--color-brand`)**: `' + t.brand + '` (Hover: `' + t.brandHover + '`, On-Brand: `' + t.brandFg + '`)',
+          '- **眼 Seal Eye Accent (`--color-eye`)**: `' + t.eye + '` (Strict `<= 2%–5%` focal area)',
+          '- **墨 Ink (`--color-ink`)**: `' + t.ink + '` · Body: `' + t.inkBody + '` · Muted: `' + t.inkMuted + '`',
           '',
-          '## 2. Typography & Brand Voice',
+          '## 2. Typography, Vertical Colophon & Brand Voice',
           '- **Font Pairing**: ' + state.font,
-          '- **Display**: `' + t.fontH1 + '` (weight `' + t.wH1 + '`) · **Body**: `' + t.fontBody + '` (max-width `65ch`, mandatory `tabular-nums`)',
+          '- **Display**: `' + t.fontH1 + '` (weight `' + t.wH1 + '`) · **Body**: `' + t.fontBody + '` (max-width `65ch`, `tabular-nums`)',
           '- **Brand Voice**: ' + state.voice,
           '',
-          '## 3. Geometry, Supergraphic & Page Grammar',
+          '## 3. Shanshui Supergraphic, Geometry & Page Grammar',
+          '- **Supergraphic**: ' + state.motif + ' (Shanshui seed: `' + p.shanshuiSeed + '`, keep >= 45% sky negative space)',
           '- **Geometry**: ' + state.btn + ' (`--radius-control: ' + t.btnR + '`, `--radius-card: ' + t.cardR + '`)',
           '- **Motion**: `cubic-bezier(0.22, 1, 0.36, 1)` · No `transition: all` · Mandatory `prefers-reduced-motion`',
-          '- **Supergraphic**: ' + state.motif + ' (scale `0.85–1.5x`, bleed outside frame, max 1 group/view)',
-          '- **Header**: ' + state.header,
-          '- **Hero**: ' + state.hero,
-          '- **Commercial / PDP**: ' + state.commercial,
-          '- **Forms**: ' + state.form,
-          '- **Footer**: ' + state.footer,
-          '- **Post + GEO**: ' + state.post,
-          '- **404 / Thank You**: ' + state.p404 + ' / ' + state.ty,
+          '- **Header / Hero**: ' + state.header + ' / ' + state.hero,
+          '- **Commercial / Forms / Footer**: ' + state.commercial + ' / ' + state.form + ' / ' + state.footer,
+          '- **Post + GEO / 404 / Thank You**: ' + state.post + ' / ' + state.p404 + ' / ' + state.ty,
           '- **Cross-Media**: ' + state.media,
           p.overallNote ? '\n## 4. Redlines & Directives\n- ' + p.overallNote : ''
         ].join('\n');
@@ -1769,15 +2529,16 @@
       function generateTokensCss(p) {
         const t = getCurrentComputedTokens();
         return [
-          '/* ' + (p.brandName || 'BRAND') + ' — Tokens exported by Brand VI Architect v7.0 */',
+          '/* ' + (p.brandName || 'BRAND') + ' — Tokens exported by Brand VI Architect v8.0 (OKLCH + Oriental Six-Slot) */',
           ':root {',
           '  --color-bg: ' + t.bg + ';',
           '  --color-surface: ' + t.surface + ';',
           '  --color-surface-alt: ' + t.surface2 + ';',
-          '  --color-brand: ' + t.brand + ';',
+          '  --color-brand: ' + t.brand + '; /* ' + formatOklch(t.brand) + ' */',
           '  --color-brand-hover: ' + t.brandHover + ';',
           '  --color-brand-soft: ' + t.brandSoft + ';',
           '  --color-on-brand: ' + t.brandFg + ';',
+          '  --color-eye: ' + t.eye + ';',
           '  --color-ink: ' + t.ink + ';',
           '  --color-ink-body: ' + t.inkBody + ';',
           '  --color-ink-muted: ' + t.inkMuted + ';',
@@ -1792,6 +2553,7 @@
           '  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);',
           '}',
           '[hidden] { display: none !important; }',
+          '[dir="rtl"] * { letter-spacing: 0 !important; }',
           '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }'
         ].join('\n');
       }
@@ -1800,13 +2562,14 @@
         const t = getCurrentComputedTokens();
         return JSON.stringify({
           $schema: 'https://tr.designtokens.org/format/',
-          $description: (p.brandName || 'BRAND') + ' — W3C DTCG Tokens (Brand VI Architect v7.0)',
+          $description: (p.brandName || 'BRAND') + ' — W3C DTCG Tokens (Brand VI Architect v8.0)',
           primitive: {
             color: {
               canvas: { $type: 'color', $value: t.bg },
               surface: { $type: 'color', $value: t.surface },
-              brand: { $type: 'color', $value: t.brand },
+              brand: { $type: 'color', $value: t.brand, $extensions: { oklch: formatOklch(t.brand) } },
               brandHover: { $type: 'color', $value: t.brandHover },
+              sealEye: { $type: 'color', $value: t.eye, $extensions: { oklch: formatOklch(t.eye) } },
               ink: { $type: 'color', $value: t.ink },
               inkBody: { $type: 'color', $value: t.inkBody },
               inkMuted: { $type: 'color', $value: t.inkMuted }
@@ -1824,6 +2587,7 @@
             background: { $type: 'color', $value: '{primitive.color.canvas}' },
             surface: { $type: 'color', $value: '{primitive.color.surface}' },
             accent: { $type: 'color', $value: '{primitive.color.brand}' },
+            sealEye: { $type: 'color', $value: '{primitive.color.sealEye}' },
             onAccent: { $type: 'color', $value: t.brandFg },
             textPrimary: { $type: 'color', $value: '{primitive.color.ink}' }
           }
@@ -1881,11 +2645,24 @@
 
         if (group === 'palette') {
           customBrandHex = '';
+          customEyeHex = '';
+          oklchOpts.eyeHex = '';
           panelHexInput.value = '';
+          activeSeedIdx = -1;
+          document.querySelectorAll('[data-seed-idx]').forEach(x => x.setAttribute('aria-pressed', 'false'));
           document.documentElement.setAttribute('data-palette', val);
+          setPaperTexture(['p7','p8','p9','p10','p12'].includes(val), true);
           applyCustomHexStyling();
-          const sw = paletteSwatches[val];
-          if (sw && sw[2]) liveHexPicker.value = sw[2].h;
+          const t = getCurrentComputedTokens();
+          const bHex = normalizeHex(t.brand);
+          const eHex = normalizeHex(t.eye);
+          if (bHex) {
+            liveHexPicker.value = bHex;
+            const lch = hexToOklch(bHex);
+            hueSlider.value = String(Math.round(lch.h));
+            document.getElementById('hueValLbl').textContent = Math.round(lch.h) + '°';
+          }
+          if (eHex) liveEyePicker.value = eHex;
           renderPaletteCards();
         } else if (group === 'font') {
           document.documentElement.setAttribute('data-font', val);
@@ -1908,7 +2685,18 @@
       function applyPayload(data) {
         if (!data) return;
         if (data.selectedKeys) Object.keys(data.selectedKeys).forEach(k => applyPick(k, data.selectedKeys[k], true));
+        if (typeof data.paperTexture === 'boolean') setPaperTexture(data.paperTexture, true);
+        if (data.oklchOptions) {
+          oklchOpts = Object.assign(oklchOpts, data.oklchOptions);
+          if (oklchOpts.harmony) harmonySel.value = oklchOpts.harmony;
+          if (oklchOpts.surfaceTemp) tempSel.value = oklchOpts.surfaceTemp;
+          if (Number.isFinite(oklchOpts.chromaScale)) {
+            chromaSlider.value = String(Math.round(oklchOpts.chromaScale * 100));
+            document.getElementById('chromaValLbl').textContent = oklchOpts.chromaScale.toFixed(2) + 'x';
+          }
+        }
         if (data.themeMode) setTheme(data.themeMode, true);
+        if (data.accentEyeHex) { customEyeHex = data.accentEyeHex; oklchOpts.eyeHex = data.accentEyeHex; }
         if (data.customBrandHex) applyCustomHex(data.customBrandHex, true);
         if (typeof data.brandName === 'string') setBrandName(data.brandName, true);
         if (typeof data.customLogoDataUrl === 'string') applyLogoEverywhere(data.customLogoDataUrl);
@@ -1953,12 +2741,22 @@
 
       document.getElementById('saveNowBtn').addEventListener('click', () => persistDraft(true));
 
-      // Fixed Reset All: resets visual picks, custom hex/logo, theme, panel verdicts, key decisions AND rollout scopes!
       document.getElementById('resetAllBtn').addEventListener('click', () => {
         try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
         customBrandHex = '';
+        customEyeHex = '';
+        activeSeedIdx = -1;
+        seedSalt = 0;
+        shanshuiSalt = 1;
+        oklchOpts = { chromaScale: 0.85, harmony: 'shanshui', surfaceTemp: 'xuan', eyeHex: '' };
+        chromaSlider.value = '85';
+        document.getElementById('chromaValLbl').textContent = '0.85x';
+        harmonySel.value = 'shanshui';
+        tempSel.value = 'xuan';
+        document.getElementById('extractedColorsBar').hidden = true;
         applyLogoEverywhere('');
         setTheme('light', true);
+        setPaperTexture(true, true);
         Object.keys(defaultKeys).forEach(k => applyPick(k, defaultKeys[k], true));
         reviewPanels.forEach(p => {
           panelVerdicts[p.id] = { st: '', note: '' };
@@ -1984,6 +2782,7 @@
         document.getElementById('rvReviewer').value = '';
         document.getElementById('rvDeadline').value = '';
         document.getElementById('userNote').value = '';
+        generateSeedGrid('', false);
         syncSummary(true);
         document.getElementById('saveStatus').textContent = '已清空并恢复全部默认状态';
         showToast('已清空所有选项、决策与上线范围并恢复默认。');
@@ -2062,6 +2861,7 @@
       });
       document.querySelectorAll('[data-toast]').forEach(b => b.addEventListener('click', () => showToast(b.getAttribute('data-toast'))));
 
+      generateSeedGrid('', false);
       renderPaletteCards();
       restoreDraft();
       syncSummary(true);

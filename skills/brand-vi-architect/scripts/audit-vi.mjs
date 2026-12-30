@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { contrastRatio, wcagGrade, normalizeHex } from './lib/color-math.mjs';
+import { contrastRatio, wcagGrade, apcaContrast, apcaGrade, normalizeHex } from './lib/color-math.mjs';
 
 const IGNORE_DIRS = new Set(['node_modules', '.git', '.next', 'dist', 'build', '_backup_pre_vi']);
 const SCAN_EXTS = new Set(['.html', '.htm', '.css', '.scss', '.jsx', '.tsx', '.vue', '.php']);
@@ -24,6 +24,8 @@ const AI_SLOP_NEON_HEXES = new Set([
   '#6366F1', '#8B5CF6', '#A855F7', '#9333EA', '#7C3AED',
   '#EC4899', '#D946EF', '#06B6D4', '#38BDF8', '#4F46E5'
 ]);
+const CLICHE_RED_HEXES = new Set(['#FF0000', '#EE0000', '#DC2626', '#E11D48', '#D90000', '#FF1E1E']);
+const CLICHE_GOLD_HEXES = new Set(['#FFD700', '#FFFF00', '#FACC15', '#FFE600', '#FFC700']);
 
 function walkFiles(targetPath) {
   const stat = fs.statSync(targetPath);
@@ -61,7 +63,7 @@ export function resolveDtcgAlias(dtcg, val, depth = 0) {
 }
 
 export function collectDtcgHexWhitelist(dtcg) {
-  const set = new Set(['#FFFFFF', '#000000', '#111111']);
+  const set = new Set(['#FFFFFF', '#000000', '#111111', '#141514', '#FAF7F0']);
   function visit(node) {
     if (!node || typeof node !== 'object') return;
     if ('$value' in node && typeof node.$value === 'string') {
@@ -109,7 +111,8 @@ export function auditDtcgTokens(dtcg, fileLabel = 'tokens.dtcg.json') {
       }
       const ratio = contrastRatio(p.fg, p.bg);
       const grade = wcagGrade(ratio);
-      metrics.push({ pair: p.label, fg: p.fg, bg: p.bg, ratio, grade });
+      const apca = apcaContrast(p.fg, p.bg);
+      metrics.push({ pair: p.label, fg: p.fg, bg: p.bg, ratio, grade, apca, apcaLabel: apcaGrade(apca) });
       if (ratio == null || ratio < p.min) {
         issues.push({
           severity: 'error',
@@ -231,7 +234,7 @@ export function auditFileContent(content, filePath, options = {}) {
     });
   }
 
-  // 8. Anti-Slop: classic AI purple/cyan/pink neon gradients
+  // 8. Anti-Slop: classic AI purple/cyan/pink neon gradients & cliché red+gold Chinese gradients
   const gradRe = /(?:linear|radial|conic)-gradient\(([^)]+)\)/gi;
   while ((m = gradRe.exec(withoutScripts)) !== null) {
     const hexes = (m[1].match(/#[0-9a-fA-F]{3,6}\b/g) || []).map(h => normalizeHex(h)).filter(Boolean);
@@ -243,6 +246,17 @@ export function auditFileContent(content, filePath, options = {}) {
         file: filePath,
         line: getLineNumber(content, m.index),
         message: `Detected cliché AI neon gradient stop (${neonHits.join(', ')}); use restrained brand tokens instead.`
+      });
+    }
+    const hasRed = hexes.some(h => CLICHE_RED_HEXES.has(h));
+    const hasGold = hexes.some(h => CLICHE_GOLD_HEXES.has(h));
+    if (hasRed && hasGold) {
+      issues.push({
+        severity: 'warning',
+        rule: 'ANTI_SLOP_CHINESE_CLICHE',
+        file: filePath,
+        line: getLineNumber(content, m.index),
+        message: 'Detected gaudy red+gold cliché gradient; authentic Oriental VI uses Xuan paper negative space, five-shade ink, and <=2% mineral vermilion seal accents.'
       });
     }
   }
@@ -366,7 +380,7 @@ function parseCliArgs(argv) {
   return args;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = parseCliArgs(process.argv.slice(2));
   if (args.help || !args.target) {
     console.log(
@@ -378,11 +392,11 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (args.format === 'json') {
     console.log(JSON.stringify(report, null, 2));
   } else {
-    console.log(`\nBrand VI Architect v7.0 — Audit Gate (${report.scannedFiles} file(s) scanned)`);
+    console.log(`\nBrand VI Architect v8.0 — Audit Gate (${report.scannedFiles} file(s) scanned)`);
     if (report.contrastMetrics.length > 0) {
-      console.log('\nWCAG 2.2 Contrast Measurements:');
+      console.log('\nWCAG 2.2 + APCA Contrast Measurements:');
       for (const m of report.contrastMetrics) {
-        console.log(`  [${m.grade.padEnd(8)}] ${m.pair}: ${m.fg} on ${m.bg} (${m.ratio}:1)`);
+        console.log(`  [${m.grade.padEnd(8)}] ${m.pair}: ${m.fg} on ${m.bg} (${m.ratio}:1 · ${m.apcaLabel})`);
       }
     }
     if (report.issues.length > 0) {
