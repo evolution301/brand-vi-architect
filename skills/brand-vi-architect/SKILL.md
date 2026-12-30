@@ -1,109 +1,132 @@
 ---
 name: brand-vi-architect
 description: >-
-  Interactive Brand VI 2.0 & Saturated UI Component System architect for new
-  websites and legacy site redesigns. Guides the user through a structured
-  multi-turn brand interview (audience, existing assets, visual direction,
-  sister-site separation, business modules), generates a self-contained
-  interactive HTML workbench where the user previews and selects visual
-  directions, logos/supergraphics, color ratios, typography, components, and
-  PPT layouts, and freezes the approved choices into production tokens, a
-  dedicated site Skill, and synced AGENTS.md / CLAUDE.md rules.
+  Full-loop Brand Visual Operating System & Interactive VI 2.0 Architect (v7.0)
+  for new websites and legacy site redesigns. Runs automated Stage 0 legacy DNA
+  extraction, guided brand & voice interviews, generates a self-contained 16-panel
+  live brand-fitting HTML workbench (custom brand name, custom Hex with live
+  WCAG 2.2 contrast, Logo upload, Light/Dark, Desktop/768/390, RTL, ZH/EN, 74
+  options), deterministically compiles DESIGN.md + W3C DTCG 3-layer tokens +
+  tokens.css + Tailwind/WordPress adapters + dedicated site Skill + AGENTS.md,
+  enforces zero-LLM automated audit gates, and equips Stage 5 steering verbs.
 ---
 
-# Brand VI Architect — 交互式品牌 VI 2.0 与组件库架构师
+# Brand VI Architect v7.0 — 交互式品牌视觉操作系统与组件库架构师
 
-> **核心理念**：不要在没有 VI 与组件规范前直接让 AI 写页面——否则首页、内页、表单、博客、PPT 会迅速退化成“每页一个样的廉价 AI 模板”。本技能强制执行 **「先访谈摸底 → 出可交互 HTML 让用户亲眼挑 → 用户签字定稿 → 冻结成专属 Skill 锁死整站审美」** 四段式闭环。
+> **核心理念**：不要在没有视觉宪法前让 AI 直接写页面——否则写到第 5 页就会退化成廉价拼凑模板。v7.0 强制执行 **「Stage 0 逆向体检 → Stage 1 渐进访谈 → Stage 2 真品牌试穿工作台拍板 → Stage 3 确定性编译标准资产（`DESIGN.md` + W3C DTCG）→ Stage 4 自动化硬门禁验货 → Stage 5 全生命周期精修治理」** 六段式闭环。
 
 ---
 
 ## 何时触发本技能
 
-- 用户准备**从零搭建新官网 / 品牌独立站 / 落地页 / 内部应用**，希望建立统一高级的品牌视觉识别（VI）与 UI 组件库；
-- 用户准备**改造、升级、规范化已有旧网站**，解决颜色乱、字体杂、页面风格割裂、移动端错位等问题；
-- 用户说：“先帮我定一下网站 VI / 设计系统”、“改造旧站前先统一风格”、“做一套组件库和 PPT 模板给 AI 长期复用”。
+- 用户准备**从零搭建新官网 / 品牌独立站 / 落地页 / 应用界面**，需要确立唯一高级的视觉识别（VI）与设计系统；
+- 用户准备**改造、升级、规范化已有旧网站**，需要自动盘点旧站颜色/字体/圆角冲突并平滑收敛；
+- 用户说：“先帮我定一下网站 VI / `DESIGN.md` / 设计系统”、“改造旧站前先统一风格”、“做一套防 AI 跑偏的视觉规范和组件库”。
 
 ---
 
 ## 执行铁律（不可跳过）
 
-1. **绝不盲写代码**：未完成 **Stage 1 交互式访谈** 并拿到用户核心偏好前，禁止直接输出最终定稿 VI。
-2. **逐模块多方案自主选型原则（禁止单一固定版式）**：
-   - 在 Stage 2 产出的交互式 HTML 工作台（基于 [interactive-vi-workbench.html](./templates/interactive-vi-workbench.html) 按用户真实行业定制）中，**禁止仅换配色而所有模块共用同一套固定布局**；
-   - 必须为以下每个核心模块提供 **5–6 套结构各异的专业候选方案（V1–V5/V6）**，支持用户逐项独立选定并自由组合：
-     - 色彩方向（6 套） · 字体声线（6 套） · 辅助图形（5 套） · 按钮与几何语言（5 套）
-     - **Header 导航**（6 套：极简单行 / 居中双层杂志 / 商业导购搜索 / 悬浮岛屿 / 极简抽屉触发 / 企业双排双 CTA）
-     - **Hero 首屏**（6 套：全出血左下 / 居中宽舞台 / 左文右视觉 / 上文下三格 / 居中搜索直达 / 左图右策展）
-     - **表单体系**（6 套：双列框式 / 建筑下划线 / 左右分栏转化 / 居中单列聚焦 / 三步交互向导 / 单行快捷转化）
-     - **Footer 页脚**（5 套：深底多列权威 / 纯白极简杂志 / 双层全宽 CTA 增长 / 巨型品牌字标宣言 / 紧凑单行）
-     - **文章详情 Post Demo**（5 套：三栏 TOC 文档 / 单栏居中社论 / 双栏内容营销 / 深底杂志封面头 / 摘要卡+长文）
-     - **404 错误页**（5 套：极简大数字 / 搜索+恢复卡 / 左右分栏直达 / 工程坐标诊断 / 深色画廊兜底）
-     - **Thank You 确认页**（5 套：回执+3步轴 / 居中+资料下载 / 双栏+即时预约 / 摘要核对收据单 / 案例推荐延展）
-   - 严禁套用无关行业的写死文案，所有示例标题、产品词、字段名必须结合 Stage 1 访谈结果按用户真实行业现写！
-3. **多站/多品牌严格零串台**：若用户同一公司有多个站点面向不同客户群体，必须按受众做彻底风格区隔（色彩比例、字体声线、几何圆角/投影、辅助图形、组件重心、PPT 句型全部区隔，绝不换色套皮）。
-4. **必须闭环成 AI 可执行的项目资产**：用户签字确认后，必须把定稿打包成项目专属 Skill 并同步写入目标仓库的 `AGENTS.md`（及 `CLAUDE.md` / 角色规范），杜绝 VI 做完放网盘吃灰。
+1. **绝不盲写页面**：未完成 **Stage 1 交互式访谈** 并经用户在 **Stage 2 工作台** 拍板前，禁止直接输出最终定稿 VI 或盲写整站页面。
+2. **真品牌试穿与多方案结构选型（禁止单版式换皮）**：
+   - 基于 [interactive-vi-workbench.html](./templates/interactive-vi-workbench.html) 为用户交付定制工作台，必须覆盖 **4 大章 16 面板、74 套结构方案**，并支持**实时自定义品牌名、自定义品牌主色 Hex（自动推导 Light/Dark 色阶并标注实时 WCAG 2.2 对比度）、本地上传 Logo 校验 `<48px` 75% 补偿**：
+     - 基础层：色彩与自定义主色（6+）· 排印声线（6）· 标志上传与辅助图形（5）· 栅格/阻尼动效/按钮几何（5）· **品牌声线与微文案（5）**
+     - 壳体与商业层：Header（6）· Hero（6）· **商业模块与 PDP 骨架（5）**· 表单含三步向导（6）· 系统反馈/弹窗/双通道客服（STD）· Footer（5）
+     - 整页与跨媒介层：Post + GEO 直答盒与 E-E-A-T（5）· 404（5）· Thank You（5）· **跨媒介四画幅与 PPT 句型（4）**
+     - 审阅与直出层：第 16 面板（逐页结论、4 项关键决策、10 项 `P0/P1/P2` 范围、浏览器内实时预览与导出 `DESIGN.md` / `tokens.css` / `tokens.dtcg.json` / `brand-vi-handoff.json`）
+   - 严禁套用无关行业写死文案，所有示例标题、产品参数与字段必须贴合用户真实行业。
+3. **多站 / 姐妹站严格零串台**：同公司多站点必须从色彩比例、字体声线、几何圆角、辅助图形、品牌声线到商业骨架彻底区隔，严禁换色套皮。
+4. **确定性编译 + 实测门禁（禁止口头宣称达标）**：
+   - Stage 3 优先调用内置零依赖编译器 [compile-handoff.mjs](./scripts/compile-handoff.mjs) 确定性产出 `DESIGN.md`、W3C DTCG 三层 Token 与 `tokens.css`，消除手工抄写色值错误；
+   - Stage 4 必须运行 [audit-vi.mjs](./scripts/audit-vi.mjs) 输出真实对比度比值与扫描结果；**未运行脚本实测前，禁止宣称“已通过 WCAG”或“零防坑问题”**。
 
 ---
 
-## Stage 0：场景分流（新站冷启动 vs 旧站规范改造）
+## Stage 0：场景分流与旧站 DNA 自动体检
 
-在第一轮回复中先确认模式并给出简短价值说明：
+先确认是**全新建站**还是**旧站规范改造**：
 - **若是改造旧站**：
-  1. 先读取目标仓库现有的全局 CSS、字体声明、Logo 路径、旧设计文档与线上核心页面（**严禁凭记忆猜颜色和字体**）；
-  2. 输出一份简明的 **《旧站视觉资产与冲突诊断表》**：列出「必须保留的品牌资产（如 Logo、核心品牌色）」vs「必须清理的冲突/屎山（如 3 套以上混用字体、低对比度文字、多份打架的旧设计文档）」。
-- **若是新建网站**：直接进入 Stage 1 交互式访谈。
+  1. 立即运行内置提取脚本扫描目标仓库（严禁凭记忆猜旧站颜色与字体）：
+     ```bash
+     node ./scripts/extract-site-dna.mjs <项目根目录> --brand "<品牌名>" \
+       --out-report ./vi-system/legacy-audit-report.md \
+       --out-baseline ./vi-system/v0-baseline.json
+     ```
+  2. 向用户展示 **《旧站视觉资产与冲突诊断表》**（保留的核心主色/Logo vs 需清理的近似色碎片、混用字体、杂乱圆角与冲突旧文档），并告知可将 `v0-baseline.json` 直接导入 Stage 2 工作台对照选型。
+- **若是新建网站**：直接进入 Stage 1 渐进式访谈。
 
 ---
 
 ## Stage 1：渐进式交互品牌访谈（Guided Brand Interview）
 
-详细话术与选项库见 [references/brand-interview-playbook.md](./references/brand-interview-playbook.md)。
-**严禁一次性甩出 20 道大问卷吓跑用户！** 按 **2–3 轮、每轮 2–3 个清晰选择题（附推荐项）** 的节奏推进，拿齐以下 6 维核心信息：
-
-| 维度 | 必须问清的决策点 |
-|---|---|
-| **1. 业务模式与买家画像** | 面向谁？（B2B 制造大厂 / 展厅与定制服务 / B2C 消费品牌 / 科技 SaaS / 专业咨询）——决定整套组件库重心 |
-| **2. 既有资产与隔离要求** | 是否有现成 Logo 与必须保留的品牌主色？是否有同公司姐妹站需要彻底区隔？ |
-| **3. 气质方向与禁用红线** | 偏好哪种视觉性格（建筑冷峻 / 黑白画廊 / 克制科技 / 温润自然 / 杂志编辑），或给出 1–3 个对标网站？**最讨厌什么元素**（如不要金色、不要大圆角、不要蓝紫渐变）？ |
-| **4. 饱和业务组件需求** | 你的买家在网站上最常看、最常点什么？（如参数规格表、材质色卡、装柜/起订量核算、案例灯箱、多附件询盘弹窗、SKU 选择器、多语言 RTL、数据看板等） |
-| **5. 跨媒介延展范围** | 除了网页，是否需要同步生成 `16:9 提案 PPT`、`3:4 社媒卡片`、`9:16 短视频封面`、`A4 规格书/报价单` 版式规范？ |
-| **6. 技术栈与发布环境** | WordPress / Next.js / Shopify / 纯静态 HTML？是否含多语言（特别是阿拉伯语等 RTL）？ |
+话术与选项库见 [brand-interview-playbook.md](./references/brand-interview-playbook.md) 与 [brand-voice-microcopy.md](./references/brand-voice-microcopy.md)。
+**严禁一次性抛出长问卷！** 按 **2–3 轮、每轮 2–3 个带推荐项的选择题** 拿齐 6 维决策：
+1. **业务模式与买家画像**（B2B 制造 / 展厅定制 / B2C 消费 / 科技 SaaS / 专业咨询）
+2. **既有资产与隔离要求**（现成 Logo / 必留主色 Hex / 同公司姐妹站隔离）
+3. **视觉性格、品牌声线与黑名单**（视觉方向 + 微文案声线 + 绝对禁用的设计元素）
+4. **核心商业转化模块**（B2B 工程台账+MOQ、材质色卡、PDP+SKU、SaaS 定价、案例索引等）
+5. **跨媒介范围**（`16:9 PPT` / `3:4` 社媒 / `9:16` 短视频 / `A4` 规格书）
+6. **技术栈与多语种**（CSS / Tailwind v4 / WordPress `theme.json` / Next.js / 是否含暗色模式及阿语 RTL）
 
 ---
 
-## Stage 2：生成 Storybook 级可交互选型工作台（Interactive HTML Workbench）
+## Stage 2：交付 v7.0 真品牌试穿工作台（16 面板 · 74 方案）
 
-拿到访谈答案后，结合 [industry-archetypes.md](./references/industry-archetypes.md)、[supergraphic-math-rules.md](./references/supergraphic-math-rules.md) 与 [frontend-system-checklist.md](./references/frontend-system-checklist.md)，生成 **`vi-system/index.html`**（单文件独立可双击打开，零构建、零裂图）。
+结合 [industry-archetypes.md](./references/industry-archetypes.md)、[supergraphic-math-rules.md](./references/supergraphic-math-rules.md)、[brand-voice-microcopy.md](./references/brand-voice-microcopy.md) 与 [frontend-system-checklist.md](./references/frontend-system-checklist.md)，基于 [interactive-vi-workbench.html](./templates/interactive-vi-workbench.html) 生成行业定制版 **`vi-system/index.html`**（单文件零构建、双击即开）。
 
-**⛔ v6.0 旗舰工作台强制标准（严禁退回粗糙单页长表）**：
-- **Storybook 双栏壳体 + CSS `@container` 容器查询**：左侧固定 4 大章目录 Sidebar（每个面板实时显示当前所选版本徽标 `V1–V6` + **审阅状态圆点：绿=通过 / 棕=需修改 / 红=不要**）+ 右侧沉浸单面板画布 + 底部 `Prev / Next` 章节翻页 + 真实窗口与 `768px / 390px` 模拟器完全同构的 `@container` 响应式坍缩（含窄屏自动转卡片表格）；
-- **每页底部内联审阅条（`.rv-strip`）**：用户在任意面板底端可随时标记「通过 / 需修改 / 不要」并填写单页备注，实时同步到总表与左侧状态点；
-- **顶部真视口与方向模拟器**：内置 **`Desktop / 768px / 390px`** 真实响应式画布塌缩模拟 + **`LTR / AR RTL`** 一键切换；
-- **每模块 5–6 套结构各异方案（共 60 套）**：色彩（6）、排印（6）、辅助图形（5）、栅格·动效曲线对比器·按钮几何（5）、Header（6）、Hero（6）、表单含三步向导（6）、系统反馈·弹窗·双通道悬浮客服、Footer（5）、Post + GEO 直答盒 & E-E-A-T（5）、404（5）、Thank You（5）；
-- **第 13 面板「审阅决策与 AI 交付中心」**：四步上手导览 + 审阅进度条 + 审阅人/期望日期 + 逐页结论总表 + 关键项目决策单选（带「推荐」徽标）+ 上线范围与 `P0 / P1 / P2` 优先级矩阵 + 吸底工具栏（`localStorage` 保存进度 / 复制交付指令 / 导出 `.md` / 导出 `.json` / **导入 `.json` 跨端续审** / 清空重来）。
-
-> **交付给用户确认时的引导话术**：明确告知 HTML 文件路径（或本地预览命令），邀请用户在浏览器中切换 A/B/C 方向、点测弹窗/Tabs/色卡，并勾选底部的确认项把定稿指令发回，或直接提出想微调的细节（如“保留方案 A 的配色，但把圆角改成 4px”）。
+邀请用户在浏览器中完成：
+1. 左侧输入真实品牌名、试穿自有主色 Hex（核验实时 WCAG 徽章）或上传 Logo；
+2. 顶部切换 **`Desktop / 768px / 390px`**、**`Light / Dark`**、**`LTR / RTL`**、**`中 / EN`** 逐页检视；
+3. 在每页底部审阅条标记「通过 / 需修改 / 不要 + 备注」，在第 16 面板导出 `brand-vi-handoff.json`（或直接复制交付指令发回）。
 
 ---
 
-## Stage 3：用户签字定稿 & 冻结为 AI 长期资产
+## Stage 3：确定性编译与全套标准资产冻结
 
-收到用户在 HTML 工作台复制回传的定稿指令，**或直接读取用户放进项目目录的 `brand-vi-handover.json` / `brand-vi-checklist.md` 确认单文件**后，严格按其选定的 11 项视觉方案与 Checklist 已勾选清单，一次性完成 **5 件交付物落盘**：
+收到用户回传的 `brand-vi-handoff.json`（或 `brand-vi-handoff.md` / 复制指令）后：
 
-1. **归档旧冲突文档（改造旧站必做）**：将历史过时设计规范移入 `_backup_pre_vi/`，确保仓库只留 1 份唯一真理源（SSOT）。
-2. **输出 `vi-system/BRAND_VI_SYSTEM.md`**：将用户签字的数学比例、色值、排印、辅助图形 5 铁律、组件选型表与禁用红线固化为唯一权威文档。
-3. **输出 `vi-system/tokens.css`**：可直接被生产环境引入的 `:root` CSS 变量与基础组件样式（含语义色、字号尺、动效缓动与 `prefers-reduced-motion`）。
-4. **冻结最终版 `vi-system/index.html`（4 大章 15 面板单文件终极审阅版）**：按用户选定组合生成自包含单文件 HTML（支持将品牌 Logo 等核心资产 Base64 内嵌实现零断链分发），保留左侧目录、顶部 `Desktop / 768px / 390px` 视口模拟、`LTR / RTL` 切换、真实品牌情绪板、动效曲线对比器、逐字段校验表单、悬浮客服挂件、双端抽屉并排对比、GEO + E-E-A-T 3 栏 Post、404、Thank You 与 PPT 句型矩阵。
-5. **打包站点专属 Skill 并强制同步目标项目认知层**：
-   - 创建项目专属 Skill：`.agents/skills/<brand-slug>-vi-ui/SKILL.md`（及本机全局镜像 `~/.agents/skills/<brand-slug>-vi-ui/SKILL.md`）；
-   - **强制同步项目根目录 `AGENTS.md`（以及项目若使用 `CLAUDE.md` 或角色 `AGENT.md`）**：新增醒目的「品牌 VI 2.0 与组件库唯一真理源」章节，确保今后任何 AI 助手进入该项目都会自动读取并执行，绝不失忆或跑偏。
+1. **归档旧冲突文档（改造旧站必做）**：将过时设计文档移入 `_backup_pre_vi/`，确保仓库仅存唯一真理源。
+2. **运行确定性编译引擎**（零幻觉一键生成全部标准文件）：
+   ```bash
+   node ./scripts/compile-handoff.mjs brand-vi-handoff.json \
+     --root . --out ./vi-system --stack all --sync-claude
+   ```
+   自动落盘以下 8+ 件生产资产：
+   - **`DESIGN.md`**（兼容 Google Stitch / Claude Design / Cursor / Codex / Antigravity 的开放标准视觉规范，含实测 WCAG 2.2 对比度表、品牌声线、页面模式与 Do/Don't）
+   - **`vi-system/BRAND_VI_SYSTEM.md`**（完整数学规则、16 面板锁定矩阵、逐页审阅记录与 P0/P1/P2 优先级台账）
+   - **`vi-system/pages/_override-template.md`**（`Master + Page Overrides` 单页合法覆盖机制，防止活动页污染全局规范）
+   - **`vi-system/tokens.dtcg.json`**（W3C Design Tokens Community Group 三层架构：`primitive` → `semantic.light/dark` → `component`）
+   - **`vi-system/tokens.css`**（三层 CSS 变量 + `[data-theme="dark"]` + `[dir="rtl"]` 阿拉伯语连笔保护 + `prefers-reduced-motion` + 防坑基线）
+   - **`vi-system/brand-book.html`**（确定性直出的单文件冻结品牌手册：亮/暗与 RTL 切换、WCAG 2.2 实测对比度表、内嵌 Logo 50%/75% 补偿、8 类 PPT 句型与一键复制 `DESIGN.md` / `tokens.css` / DTCG）
+   - **技术栈适配器**：`vi-system/tailwind-theme.css`（Tailwind v4 `@theme`）与 `vi-system/wp-theme-tokens.json`（WordPress `theme.json` v3）
+   - **站点专属防失忆 Skill**：`.agents/skills/<brand-slug>-vi-ui/SKILL.md`（内置 Stage 5 精修动词）
+   - **认知层强制同步**：幂等写入目标仓库 `AGENTS.md`（及 `CLAUDE.md`），用 `<!-- BRAND-VI-ARCHITECT:START/END -->` 安全更新，绝不破坏已有规则。
 
 ---
 
-## Stage 4：独立真浏览器验收门禁（必跑）
+## Stage 4：自动化硬门禁 + 真浏览器双视口验收（必跑）
 
-严格按 [references/web-pitfall-checklist.md](./references/web-pitfall-checklist.md) 执行实测验收，全部清零方可交付：
-- [ ] **现代 Web 防坑检查**：共用 `grid-area: 1/1` 的 `hidden="until-found"` Tab 面板已加 `[hidden] { pointer-events: none; z-index: 0; }` 与 `:not([hidden]) { position: relative; z-index: 1; }`；`<summary>` 内未嵌套 `<h3>`；`<dialog>` 未加冗余 `role="dialog"` / `aria-modal`；无 `transition: all`；
-- [ ] **零 Console 报错 & 零裂图**：包含内联 75% 补偿版 SVG Favicon（避免 `/favicon.ico` 404）；全部本地资源加载成功；
-- [ ] **双视口实测（桌面 `1440×900` + 手机 `390×844`）**：`scrollWidth <= innerWidth` 零横向溢出，全部交互（预设切换、Tabs、弹窗、复制、签字导出）真实点击验证通过；
-- [ ] **视觉截图人工/多模态复核**：确认辅助图形不压主文字、顶栏单行不挤压裁切、卡片文字无异常折行。
+严格按 [web-pitfall-checklist.md](./references/web-pitfall-checklist.md) 执行双重验货：
+
+1. **运行本地零 LLM 自动化门禁（必跑，零报错方可过关）**：
+   ```bash
+   node ./scripts/audit-vi.mjs ./vi-system --tokens ./vi-system/tokens.dtcg.json --strict
+   ```
+   实测校验：WCAG 2.2 亮/暗全色对对比度、`0` `transition: all`、`0` `<summary>` 内嵌标题、`0` `<dialog>` 冗余 ARIA、`0` `[hidden]` 与内联 `display` 冲突、`prefers-reduced-motion`、内联 Favicon、反 AI 塑料味（霓虹渐变、圆角失控、Token 漂移）以及（加 `--wordpress` 时）内联 `<script>` 裸 `&&`。
+2. **真浏览器双视口 + 双模实测**：
+   - 桌面 `1440×900` 与手机 `390×844`（及 Light/Dark、RTL）满足 `scrollWidth <= innerWidth` 零横向溢出；
+   - `0` Console Error、`0` PageError、`0` 裂图；
+   - 真实点击验证全部核心交互，并目视复查截图确认无文字遮挡、无顶栏挤压、无大号数字异常折行。
+
+---
+
+## Stage 5：建站后全生命周期视觉治理（Steering Verbs）
+
+定稿冻结并非终点。所有后续新页面开发与老页面迭代，均可直接调用写入站点专属 Skill 的 6 个标准动词：
+
+- **`vi-audit`**：运行 `audit-vi.mjs` 并结合页面截图检查，抓出 Token 漂移、对比度退化与 AI 塑料味；
+- **`vi-polish`**：不改信息架构，统一 8pt/4pt 间距节奏、字阶、聚焦环、悬浮对比度与慢阻尼动效；
+- **`vi-quieter`**：面向 `Operate / Read` 页面（表格、表单、文章、后台）降噪收敛，剥离多余边框与装饰；
+- **`vi-bolder`**：面向 `Persuade / Showcase` 页面（首页 Hero、专题页）在锁定色板内增强排印尺度对比与单组辅助图形张力；
+- **`vi-override <page>`**：复制 `vi-system/pages/_override-template.md` 为特定营销页建立合法的局部覆盖契约，不破坏全局 `DESIGN.md`；
+- **`vi-drift-check`**：发版前比对业务代码与 `vi-system/tokens.dtcg.json`，清除所有散落硬编码色值。

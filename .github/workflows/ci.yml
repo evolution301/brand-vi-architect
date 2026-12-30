@@ -1,0 +1,30 @@
+name: Brand VI Architect CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify single-source repository sync
+        run: node skills/brand-vi-architect/scripts/sync-repo.mjs --check
+
+      - name: Run zero-dependency test suite
+        run: node --test skills/brand-vi-architect/scripts/test-suite.mjs
+
+      - name: Run strict VI audit gate on workbench & demo
+        run: |
+          node skills/brand-vi-architect/scripts/audit-vi.mjs skills/brand-vi-architect/templates/interactive-vi-workbench.html --strict
+          node skills/brand-vi-architect/scripts/audit-vi.mjs demo/index.html --strict
