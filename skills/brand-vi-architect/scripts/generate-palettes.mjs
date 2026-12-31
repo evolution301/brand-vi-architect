@@ -43,7 +43,7 @@ export function buildPalettePack(options = {}) {
     schema: 'brand-vi-architect/palettes-v1',
     generatedAt: new Date().toISOString(),
     seed: options.seed || 'Brand',
-    style: options.style || 'oriental',
+    style: options.style || 'modern',
     salt: Number(options.salt || 0),
     avoidedHexes: options.avoidHexes || [],
     palettes
@@ -52,8 +52,8 @@ export function buildPalettePack(options = {}) {
 
 function parseCliArgs(argv) {
   const args = {
-    seed: '云溪雅集',
-    style: 'oriental',
+    seed: 'Brand Studio',
+    style: 'modern',
     salt: 0,
     primaryHex: '',
     secondaryHex: '',
@@ -81,7 +81,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const args = parseCliArgs(process.argv.slice(2));
   if (args.help) {
     console.log(
-      'Usage: node generate-palettes.mjs --seed "<Brand>" [--style oriental|modern|mixed] [--primary "#HEX"] [--secondary "#HEX"] [--avoid "#HEX1,#HEX2"] [--salt 0] [--out palettes.json] [--format text|json]'
+      'Usage: node generate-palettes.mjs --seed "<Brand>" [--style modern|oriental|mixed] [--primary "#HEX"] [--secondary "#HEX"] [--avoid "#HEX1,#HEX2"] [--salt 0] [--out palettes.json] [--format text|json]'
     );
     process.exit(0);
   }
@@ -100,10 +100,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     if (pack.avoidedHexes.length) console.log(`Avoided sibling hexes: ${pack.avoidedHexes.join(', ')}`);
     console.log('');
     for (const p of pack.palettes) {
+      const slotLine =
+        pack.style === 'modern'
+          ? `     Canvas ${p.light.bg} · Surface ${p.light.surface} · Primary ${p.light.brand} (${formatOklch(p.light.brand)}) · Accent ${p.light.eye}`
+          : `     场 ${p.light.bg} · 面 ${p.light.surface} · 骨 ${p.light.brand} (${formatOklch(p.light.brand)}, 近「${p.nearestTraditional.brand.nameZh}」) · 眼 ${p.light.eye}`;
       console.log(
         `  ${p.short} ${p.nameZh} (${p.ratio})\n` +
-        `     场 ${p.light.bg} · 面 ${p.light.surface} · 骨 ${p.light.brand} (${formatOklch(p.light.brand)}, 近「${p.nearestTraditional.brand.nameZh}」) · 眼 ${p.light.eye}\n` +
-        `     Dark: 底 ${p.dark.bg} · 骨 ${p.dark.brand} · 眼 ${p.dark.eye} | CTA ${p.metrics.fgOnBrand}:1 (${p.metrics.fgOnBrandGrade}, ${apcaGrade(p.metrics.fgOnBrandApca)})`
+        `${slotLine}\n` +
+        `     Dark: Bg ${p.dark.bg} · Primary ${p.dark.brand} · Accent ${p.dark.eye} | CTA ${p.metrics.fgOnBrand}:1 (${p.metrics.fgOnBrandGrade}, ${apcaGrade(p.metrics.fgOnBrandApca)})`
       );
     }
     if (args.out) console.log(`\n✓ Written to ${args.out}`);

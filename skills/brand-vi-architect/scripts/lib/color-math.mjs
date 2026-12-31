@@ -654,7 +654,7 @@ export function generateBrandPalettes({
   salt = 0,
   primaryHex = '',
   secondaryHex = '',
-  style = 'oriental', // 'oriental' | 'modern' | 'mixed'
+  style = 'modern', // 'modern' | 'oriental' | 'mixed'
   avoidHexes = [],
   minDeltaE = 0.12
 } = {}) {

@@ -28,16 +28,19 @@ description: >-
 ## 执行铁律（不可跳过）
 
 1. **绝不盲写页面**：未完成 **Stage 1 交互式访谈** 并经用户在 **Stage 2 工作台** 拍板前，禁止直接输出最终定稿 VI 或盲写整站页面。
-2. **严禁多人/多客户撞色（禁止沿用模板写死 6 色）**：
-   - 在为任何真实客户生成 Stage 2 工作台之前，**禁止直接原封不动抄用固定演示 Hex**。必须先调用 [generate-palettes.mjs](./skills/brand-vi-architect/scripts/generate-palettes.mjs)（结合 `--seed "<品牌名>"`、`--style oriental|modern|mixed`、既有 `--primary` 主色以及 `--avoid` 姐妹站禁用色），或在工作台 OKLCH 工坊中按品牌种子/Logo 自动取色实时派生专属 6 套策略色板！
-3. **真品牌试穿与东西方双轨选型（16 面板 · 90+ 方案）**：
-   - 基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 交付定制工作台，覆盖 **4 大章 16 面板、90+ 套方案**，内置**宣纸微纤维质感开关、实时 OKLCH 滑块、Logo/意境图自动取色、算法矢量远山重绘与动态朱砂品牌刻印**：
-     - 基础层：水墨传统色 (6) + 国际现代色 (6) + 无限不撞色 OKLCH 工坊 (`12+∞`) · 东西排印与竖排题跋 (8) · 算法山水/枯笔水墨/动态朱砂闲章/宋式窗棂与几何辅助图形 (9) · 卷轴双细线/玉角几何与慢阻尼动效 (7) · 东方诗意与现代品牌声线 (6)
-     - 壳体与商业层：Header (6) · 首屏含水墨山水卷轴 Hero (7) · 商业模块与 PDP (5) · 表单含三步向导 (6) · 系统反馈/弹窗/双通道客服 (STD) · Footer (5)
+2. **山水归山水，行业归行业（严格按需选配，严禁默认强加装饰背景）**：
+   - 默认起手为 **干净、无纹理、无背景图** 的通用现代画布（`p1`/`f1`/`m1`/`b1`/`v1`/`hr1`，`data-paper="off"`），适配 B2B 工业、SaaS、医疗、建筑、时尚、消费品等一切行业；
+   - **东方水墨山水元素（`p7`–`p12` 传统色板、`f7`–`f8` 宋体/书画与竖排题跋、`m6`–`m9` 远山/飞白/朱砂印/窗棂、`b6`–`b7` 卷轴几何、`hr7` 山水卷轴首屏、顶栏 `宣纸纹`）一律严格按需启用** —— 仅在访谈明确品牌属于中式美学/茶器/文旅/康养/国风高定、或用户主动点选东方轨时开启；**绝对禁止把山水背景图、宣纸纹、红印章默认强塞给不搭的现代/工业/科技品牌！**
+3. **严禁多人/多客户撞色（禁止沿用模板写死 6 色）**：
+   - 在为任何真实客户生成 Stage 2 工作台之前，**禁止直接原封不动抄用固定演示 Hex**。必须先调用 [generate-palettes.mjs](./skills/brand-vi-architect/scripts/generate-palettes.mjs)（结合 `--seed "<品牌名>"`、`--style modern|oriental|mixed`、既有 `--primary` 主色以及 `--avoid` 姐妹站禁用色），或在工作台 OKLCH 工坊中按品牌种子/Logo 自动取色实时派生专属 6 套策略色板！
+4. **真品牌试穿与国际/东方双轨选型（16 面板 · 89 方案）**：
+   - 基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 交付定制工作台，覆盖 **4 大章 16 面板、89 套方案**，内置**无限不撞色 OKLCH 滑块、Logo/图片自动取色、可选宣纸纹开关、按需东方山水模块**：
+     - 基础层：国际现代色 (6 · 默认轨) + 东方水墨传统色 (6 · 按需轨) + 无限不撞色 OKLCH 工坊 (`12+∞`) · 排印与可选竖排题跋 (8) · 几何与可选山水/飞白/朱砂印辅助图形 (9) · 几何/卷轴圆角与慢阻尼动效 (7) · 品牌声线 (6)
+     - 壳体与商业层：Header (6) · 首屏含可选山水卷轴 Hero (7) · 商业模块与 PDP (5) · 表单含三步向导 (6) · 系统反馈/弹窗/双通道客服 (STD) · Footer (5)
      - 整页与跨媒介层：Post + GEO 直答盒与 E-E-A-T (5) · 404 (5) · Thank You (5) · 跨媒介四画幅与 PPT (4)
      - 审阅与直出层：第 16 面板（逐页结论、4 项关键决策、10 项 `P0/P1/P2` 范围、浏览器内直出 `DESIGN.md` / `tokens.css` / W3C DTCG / `handoff-v4` JSON）
-4. **确定性编译 + 双重实测门禁（禁止口头宣称达标）**：
-   - Stage 3 必须调用 [compile-handoff.mjs](./skills/brand-vi-architect/scripts/compile-handoff.mjs) 确定性产出 `DESIGN.md`、W3C DTCG（含 OKLCH 与六槽扩展）、`tokens.css`、`brand-book.html` 等资产；
+5. **确定性编译 + 双重实测门禁（禁止口头宣称达标）**：
+   - Stage 3 必须调用 [compile-handoff.mjs](./skills/brand-vi-architect/scripts/compile-handoff.mjs) 确定性产出 `DESIGN.md`、W3C DTCG（含 OKLCH 扩展）、`tokens.css`、`brand-book.html` 等资产（非东方品牌绝不注入宣纸噪点与山水封面）；
    - Stage 4 必须运行 [audit-vi.mjs](./skills/brand-vi-architect/scripts/audit-vi.mjs) 实测 **WCAG 2.2 + APCA (Lc)** 对比度、Web 防坑项以及**反中西塑料味检查**（拦截蓝紫霓虹渐变 + 廉价红配金渐变）；未运行脚本实测前禁止宣称达标。
 
 ---
@@ -56,11 +59,12 @@ description: >-
 - **所有项目（含新建站与矩阵站群）必跑防撞色生成**：
   ```bash
   node ./skills/brand-vi-architect/scripts/generate-palettes.mjs \
-    --seed "<品牌名>" --style oriental \
+    --seed "<品牌名>" --style modern \
     --primary "<可选既有主色Hex>" --avoid "<可选兄弟站已用Hex逗号分隔>" \
     --out ./vi-system/palettes.json
   ```
-  算法会在 OKLCH 感知均匀空间内以最小 ΔE 隔离所有 `--avoid` 色值，自动匹配最近中国传统色名，并确保亮/暗（宣纸底 / 松烟夜墨底）全套色对通过 WCAG 2.2 + APCA。
+  - 通用商业/工业/科技/消费项目默认使用 `--style modern`；仅当项目定位为中式美学/水墨山水/茶器文旅时显式传入 `--style oriental`（或 `--style mixed`）。
+  - 算法会在 OKLCH 感知均匀空间内以最小 ΔE 隔离所有 `--avoid` 色值，并确保亮/暗双模全套色对通过 WCAG 2.2 + APCA。
 
 ---
 
@@ -68,23 +72,23 @@ description: >-
 
 话术与选项库见 [brand-interview-playbook.md](./skills/brand-vi-architect/references/brand-interview-playbook.md) 与 [brand-voice-microcopy.md](./skills/brand-vi-architect/references/brand-voice-microcopy.md)。
 **严禁一次性抛出长问卷！** 按 **2–3 轮、每轮 2–3 个带推荐项的选择题** 拿齐 6 维决策：
-1. **美学宇宙与气质**：东方水墨山水（宋韵水墨 / 千里青绿 / 富春浅绛 / 汝窑天青 / 青花 / 沉香）/ 国际现代（建筑 / 静奢 / 科技 / 工艺 / 出版）/ 东西融合；
-2. **业务模式与买家画像**（东方茶器文旅 / B2B 制造 / 展厅定制 / B2C 消费 / 科技 SaaS / 专业咨询）；
+1. **美学方向（严格按行业匹配）**：国际现代（建筑 / 静奢 / 科技 / 工艺 / 学院 / 出版，无装饰背景）/ 按需东方水墨山水（宋韵水墨 / 千里青绿 / 富春浅绛 / 汝窑天青 / 青花 / 沉香）/ 东西融合；
+2. **业务模式与买家画像**（B2B 制造 / 展厅定制 / B2C 消费 / 科技 SaaS / 专业咨询 / 东方茶器文旅）；
 3. **既有资产与防撞色隔离**（现成 Logo / 必留主色 Hex / 同公司姐妹站需 `--avoid` 隔离的色值）；
-4. **品牌声线与黑名单**（含 V6 东方雅致诗意风 + 绝对禁用廉价红配金、蓝紫霓虹渐变等）；
+4. **品牌声线与黑名单**（5 套通用声线 + 可选 V6 东方雅致诗意风；禁用蓝紫霓虹渐变与廉价红配金）；
 5. **核心商业模块与跨媒介范围**（PDP/参数台账/材质色卡 + `16:9 PPT` / `3:4` / `9:16` / `A4`）；
-6. **技术栈与多语种**（CSS / Tailwind v4 / WordPress `theme.json` / Dark Mode 松烟夜墨 / 阿语 RTL）。
+6. **技术栈与多语种**（CSS / Tailwind v4 / WordPress `theme.json` / Dark Mode / 阿语 RTL）。
 
 ---
 
-## Stage 2：交付 v8.0 水墨山水 × OKLCH 真品牌试穿工作台（16 面板 · 90+ 方案）
+## Stage 2：交付 v8.0 双轨真品牌试穿工作台（16 面板 · 89 方案）
 
-结合 [industry-archetypes.md](./skills/brand-vi-architect/references/industry-archetypes.md)、[supergraphic-math-rules.md](./skills/brand-vi-architect/references/supergraphic-math-rules.md) 与 [brand-voice-microcopy.md](./skills/brand-vi-architect/references/brand-voice-microcopy.md)，基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 交付行业定制版 **`vi-system/index.html`**（单文件零构建、双击即开）。
+结合 [industry-archetypes.md](./skills/brand-vi-architect/references/industry-archetypes.md)、[supergraphic-math-rules.md](./skills/brand-vi-architect/references/supergraphic-math-rules.md) 与 [brand-voice-microcopy.md](./skills/brand-vi-architect/references/brand-voice-microcopy.md)，基于 [interactive-vi-workbench.html](./skills/brand-vi-architect/templates/interactive-vi-workbench.html) 交付行业定制版 **`vi-system/index.html`**（单文件零构建、双击即开；默认干净无纹理画布，绝不强加与行业不搭的山水背景图）。
 
 邀请用户在浏览器中完成：
-1. 在左侧输入真实品牌名（实时同步全站文字、动态重刻朱砂印章并更新山水算法种子）；
-2. 在第 01 面板选择东方传统色/国际现代色，或点击 **「换一批专属不撞色」**、拖动 OKLCH 色相/彩度/和谐/宣纸冷暖滑块，或**直接上传 Logo / 山水意境图自动取色**；
-3. 顶部切换 **`Desktop / 768px / 390px`**、**`宣纸纹`**、**`Light / Dark`**、**`LTR / RTL`**、**`中 / EN`** 逐页检视；
+1. 在左侧输入真实品牌名（实时同步全站文字与预览）；
+2. 在第 01 面板选择国际现代色（默认轨）或按需切换东方传统色轨，亦可点击 **「换一批专属不撞色」**、拖动 OKLCH 色相/彩度/和谐/画布冷暖滑块，或**直接上传 Logo / 参考图自动取色**；
+3. 顶部切换 **`Desktop / 768px / 390px`**、**`Light / Dark`**、**`LTR / RTL`**、**`中 / EN`**（以及按需开关 **`宣纸纹`**）逐页检视；
 4. 在每页底部审阅条打标，并在第 16 面板导出 `brand-vi-handoff.json`（`handoff-v4`）。
 
 ---
@@ -99,11 +103,11 @@ description: >-
      --root . --out ./vi-system --stack all --sync-claude
    ```
    自动落盘全套生产资产：
-   - **`DESIGN.md`**（含东方六槽色表、OKLCH 锚点、WCAG 2.2 + APCA 双实测表、宣纸与山水规范、品牌声线与 Do/Don't）
+   - **`DESIGN.md`**（含 OKLCH 锚点、WCAG 2.2 + APCA 双实测表、排印与品牌声线、Do/Don't；仅在东方项目写入六槽与山水规范）
    - **`vi-system/BRAND_VI_SYSTEM.md`** & **`vi-system/pages/_override-template.md`**
-   - **`vi-system/tokens.dtcg.json`**（W3C DTCG 三层架构 + `sealEye` 眼色 + `$extensions.oklch` + `material` 宣纸/山水种子）
-   - **`vi-system/tokens.css`**（含 `--color-eye`、`[data-paper="on"]` 宣纸微纤维、`.vi-colophon` 竖排题跋、`[data-theme="dark"]` 松烟夜墨、`[dir="rtl"]` 连笔保护、`prefers-reduced-motion`）
-   - **`vi-system/brand-book.html`**（冻结单文件品牌手册：东方模式下自带算法远山卷轴封面与品牌朱砂方印、宣纸纹/亮暗/RTL 切换、OKLCH+WCAG+APCA 表与一键复制代码）
+   - **`vi-system/tokens.dtcg.json`**（W3C DTCG 三层架构 + `$extensions.oklch`）
+   - **`vi-system/tokens.css`**（通用项目保持纯净无噪点 CSS；仅东方项目按需注入 `[data-paper="on"]` 与 `.vi-colophon`）
+   - **`vi-system/brand-book.html`**（冻结单文件品牌手册：现代项目采用极简深锚封面，无山水图无宣纸按钮；东方项目自动启用算法远山封面与品牌刻印）
    - **技术栈适配器**：`vi-system/tailwind-theme.css` 与 `vi-system/wp-theme-tokens.json`
    - **站点专属防失忆 Skill**：`.agents/skills/<brand-slug>-vi-ui/SKILL.md`
    - **认知层强制同步**：幂等更新目标仓库 `AGENTS.md`（及 `CLAUDE.md`）。

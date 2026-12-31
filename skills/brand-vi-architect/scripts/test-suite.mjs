@@ -212,6 +212,47 @@ test('compile-handoff: compiles Oriental Shanshui handoff-v4 cleanly and passes 
   }
 });
 
+test('compile-handoff: Modern non-Oriental handoff stays 100% free of Shanshui backgrounds, Xuan paper & colophons', () => {
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'bva-modern-'));
+  try {
+    const handoff = {
+      schema: 'brand-vi-architect/handoff-v4',
+      brandName: 'Kronos Industrial',
+      selectedKeys: {
+        palette: 'p3', font: 'f1', motif: 'm1', btn: 'b1', voice: 'v1',
+        header: 'h1', hero: 'hr1', commercial: 'cm1', form: 'fm1',
+        footer: 'ft1', post: 'ps1', p404: 'e1', ty: 'ty1', media: 'md1'
+      }
+    };
+    const { spec } = compileHandoff(handoff, {
+      rootDir: tmpRoot,
+      outDir: path.join(tmpRoot, 'vi-system'),
+      stack: 'css',
+      syncAgents: false,
+      write: true
+    });
+    assert.equal(spec.isOriental, false, 'Modern brand must NOT trigger isOriental');
+    assert.equal(spec.paperTexture, false, 'Modern brand must NOT enable Xuan paper texture');
+
+    const css = fs.readFileSync(path.join(tmpRoot, 'vi-system', 'tokens.css'), 'utf8');
+    assert.ok(!css.includes('[data-paper="on"]'), 'Modern tokens.css must not inject Xuan paper noise');
+    assert.ok(!css.includes('.vi-colophon'), 'Modern tokens.css must not inject Oriental colophon');
+
+    const bookHtml = fs.readFileSync(path.join(tmpRoot, 'vi-system', 'brand-book.html'), 'utf8');
+    assert.ok(bookHtml.includes('data-paper="off"'), 'Modern brand-book must set data-paper="off"');
+    assert.ok(!bookHtml.includes('Procedural Shanshui Ink Landscape'), 'Modern brand-book must NOT inject Shanshui cover');
+    assert.ok(!bookHtml.includes('宣纸纹'), 'Modern brand-book must NOT display Xuan paper button');
+
+    const auditRes = runAudit(path.join(tmpRoot, 'vi-system'), {
+      tokensPath: path.join(tmpRoot, 'vi-system', 'tokens.dtcg.json'),
+      strict: true
+    });
+    assert.equal(auditRes.passed, true, `Modern vi-system failed strict audit: ${JSON.stringify(auditRes.issues)}`);
+  } finally {
+    fs.rmSync(tmpRoot, { recursive: true, force: true });
+  }
+});
+
 test('audit-vi: catches web pitfalls, AI neon slop, Eastern red+gold cliché, WP && without false positives', () => {
   const badHtml = `<!doctype html>
 <html><head><style>

@@ -55,8 +55,11 @@ export function buildTokensDtcg(spec) {
         darkCanvas: { $type: 'color', $value: D.bg },
         darkSurface: { $type: 'color', $value: D.surface },
         darkSurfaceAlt: { $type: 'color', $value: D.surface2 },
+        darkAnchor: { $type: 'color', $value: D.dark },
         darkFloor: { $type: 'color', $value: D.floor },
         brandTextLight: { $type: 'color', $value: L.brandText },
+        brandTextDark: { $type: 'color', $value: D.brandText },
+        brandSoftDark: { $type: 'color', $value: D.brandSoft },
         darkInk: { $type: 'color', $value: D.ink },
         darkInkBody: { $type: 'color', $value: D.inkBody },
         darkInkMuted: { $type: 'color', $value: D.inkMuted }
@@ -311,7 +314,7 @@ export function buildTokensCss(spec) {
   --status-info-line: ${SD.infoLine};
 }
 
-/* Optional Xuan Paper Micro-Fiber Grain (Zero External Assets) */
+${spec.isOriental || spec.paperTexture ? `/* Optional Xuan Paper Micro-Fiber Grain (Zero External Assets) */
 [data-paper="on"] body::before {
   content: "";
   position: fixed;
@@ -323,13 +326,6 @@ export function buildTokensCss(spec) {
 }
 [data-theme="dark"][data-paper="on"] body::before { opacity: 0.025; }
 
-/* Base Contracts, Classical Vertical Colophon & Pitfall Guards */
-[hidden] { display: none !important; }
-[role="tabpanel"][hidden] { pointer-events: none; z-index: 0; }
-[role="tabpanel"]:not([hidden]) { position: relative; z-index: 1; }
-[dir="rtl"] * { letter-spacing: 0 !important; }
-
-.tabular-nums { font-variant-numeric: tabular-nums; }
 .vi-colophon {
   writing-mode: vertical-rl;
   text-orientation: upright;
@@ -337,6 +333,14 @@ export function buildTokensCss(spec) {
   letter-spacing: 0.22em;
   color: var(--color-ink-muted);
 }
+` : ''}
+/* Base Contracts & Pitfall Guards */
+[hidden] { display: none !important; }
+[role="tabpanel"][hidden] { pointer-events: none; z-index: 0; }
+[role="tabpanel"]:not([hidden]) { position: relative; z-index: 1; }
+[dir="rtl"] * { letter-spacing: 0 !important; }
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
 
 .vi-btn {
   display: inline-flex;
@@ -481,43 +485,43 @@ export function buildDesignMd(spec) {
 ## 1. Visual Theme, Materiality & Atmosphere
 - **Brand**: ${spec.brandName} (\`${spec.brandSlug}\`)
 - **Color Architecture**: ${spec.palette.label} — Area Ratio \`${spec.palette.ratio}\`
-- **Perceptual OKLCH Anchor**: \`${spec.palette.oklchBrand}\`${nearest ? ` (Nearest Chinese traditional pigment: **${nearest.nameZh}** / ${nearest.nameEn})` : ''}
-- **Materiality**: ${spec.paperTexture ? 'Subtle Xuan Paper micro-fiber grain (`data-paper="on"`, opacity <= 4.5%, zero external images)' : 'Smooth matte architectural canvas (`data-paper="off"`)'}
+- **Perceptual OKLCH Anchor**: \`${spec.palette.oklchBrand}\`${spec.isOriental && nearest ? ` (Nearest Chinese traditional pigment: **${nearest.nameZh}** / ${nearest.nameEn})` : ''}
+- **Materiality**: ${spec.paperTexture ? 'Subtle Xuan Paper micro-fiber grain (`data-paper="on"`, opacity <= 4.5%, zero external images)' : 'Clean smooth architectural canvas (`data-paper="off"`, zero decorative background textures)'}
 - **Atmosphere**: ${spec.palette.mood}
-- **Default Theme**: \`${spec.defaultTheme}\` (Light + Grounded Night-Ink Dark parity enabled via \`[data-theme="dark"]\`)
+- **Default Theme**: \`${spec.defaultTheme}\` (Light + Dark parity enabled via \`[data-theme="dark"]\`)
 - **Directionality**: ${spec.supportsRtl ? 'LTR + Arabic/Hebrew RTL full logical-property mirroring (`dir="rtl"`)' : 'LTR standard (use CSS logical properties to stay RTL-ready)'}
 
-## 2. Color Palette & Six-Slot Roles (WCAG 2.2 + APCA Verified)
+## 2. Color Palette & Semantic Roles (WCAG 2.2 + APCA Verified)
 
-### Light Theme Core Tokens (场 / 面 / 墨 / 界 / 骨 / 眼)
-- **场 · Canvas (\`--color-bg\`)**: \`${L.bg}\` (\`${formatOklch(L.bg)}\`) — Primary page background
-- **面 · Surface (\`--color-surface\`)**: \`${L.surface}\` — Secondary alternating band & card surface
+### Light Theme Core Tokens${spec.isOriental ? ' (场 / 面 / 墨 / 界 / 骨 / 眼)' : ''}
+- **${spec.isOriental ? '场 · Canvas' : 'Canvas'} (\`--color-bg\`)**: \`${L.bg}\` (\`${formatOklch(L.bg)}\`) — Primary page background
+- **${spec.isOriental ? '面 · Surface' : 'Surface'} (\`--color-surface\`)**: \`${L.surface}\` — Secondary alternating band & card surface
 - **Surface Alt (\`--color-surface-alt\`)**: \`${L.surface2}\` — Chrome bars, table headers, subtle containers
-- **骨 · Brand Primary (\`--color-brand\`)**: \`${L.brand}\` (\`${formatOklch(L.brand)}\`) — Primary CTAs, active borders, focal highlights
+- **${spec.isOriental ? '骨 · Brand Primary' : 'Brand Primary'} (\`--color-brand\`)**: \`${L.brand}\` (\`${formatOklch(L.brand)}\`) — Primary CTAs, active borders, focal highlights
 - **Brand Hover (\`--color-brand-hover\`)**: \`${L.brandHover}\` — Hover / pressed primary state
-- **眼 · Seal Eye Accent (\`--color-eye\`)**: \`${eyeLight}\` — Strict \`<= 2%–5%\` focal accent (vermilion chop seal / key highlight)
+- **${spec.isOriental ? '眼 · Seal Eye Accent' : 'Secondary Accent'} (\`--color-eye\`)**: \`${eyeLight}\` — Strict \`<= 2%–5%\` focal accent${spec.isOriental ? ' (vermilion chop seal / key highlight)' : ''}
 - **Brand Soft (\`--color-brand-soft\`)**: \`${L.brandSoft}\` — Accent ink on dark anchors
-- **墨 · Ink Primary (\`--color-ink\`)**: \`${L.ink}\` — Headlines & primary labels
+- **${spec.isOriental ? '墨 · Ink Primary' : 'Ink Primary'} (\`--color-ink\`)**: \`${L.ink}\` — Headlines & primary labels
 - **Ink Body (\`--color-ink-body\`)**: \`${L.inkBody}\` — Longform prose (max \`65ch\`)
-- **界 · Ink Muted & Hairline (\`--color-ink-muted\` / \`--color-line\`)**: \`${L.inkMuted}\` / \`${L.line}\`
-- **镇 · Deep Anchor (\`--color-dark\`)**: \`${L.dark}\` — Dark hero bands, footer base, modals
+- **${spec.isOriental ? '界 · Ink Muted & Hairline' : 'Ink Muted & Divider'} (\`--color-ink-muted\` / \`--color-line\`)**: \`${L.inkMuted}\` / \`${L.line}\`
+- **${spec.isOriental ? '镇 · Deep Anchor' : 'Deep Anchor'} (\`--color-dark\`)**: \`${L.dark}\` — Dark hero bands, footer base, modals
 
-### Dark Theme Core Tokens (\`[data-theme="dark"]\` — Deep Night-Ink Ground)
-- **Canvas**: \`${D.bg}\` · **Surface**: \`${D.surface}\` · **Brand**: \`${D.brand}\` (on-brand: \`${D.brandFg}\`) · **Seal Eye**: \`${eyeDark}\` · **Ink**: \`${D.ink}\` · **Body**: \`${D.inkBody}\`
+### Dark Theme Core Tokens (\`[data-theme="dark"]\`)
+- **Canvas**: \`${D.bg}\` · **Surface**: \`${D.surface}\` · **Brand**: \`${D.brand}\` (on-brand: \`${D.brandFg}\`) · **Accent**: \`${eyeDark}\` · **Ink**: \`${D.ink}\` · **Body**: \`${D.inkBody}\`
 
 ### Measured Contrast Audit (WCAG 2.2 + APCA)
 | Token Pair | Colors | Ratio | WCAG 2.2 | APCA |
 |---|---|---:|---|---|
 ${wcagRows}
 
-## 3. Typography & Vertical Colophon Rules
+## 3. Typography${spec.font.verticalColophon ? ' & Vertical Colophon Rules' : ' & Measure Rules'}
 - **Pairing**: ${spec.font.nameEn}
 - **Display (H1)**: \`${spec.font.h1}\`, weight \`${spec.font.wH1}\`, \`text-wrap: balance\`, tight display tracking (\`-0.02em\`)
 - **Section Headings (H2/H3)**: \`${spec.font.h2}\`, weight \`${spec.font.wH2}\`
 - **Body & UI**: \`${spec.font.body}\`, \`15px–16px\`, line-height \`1.65\`, reading width \`<= 65ch\`
 - **Numeric Alignment**: Mandatory \`font-variant-numeric: tabular-nums\` on all prices, specs, KPIs, dates, and reference numbers${spec.font.verticalColophon ? '\n- **Classical Colophon**: Decorative short inscriptions (<= 14 chars) may use `.vi-colophon` (`writing-mode: vertical-rl`) paired with a square vermilion seal.' : ''}
 
-## 4. Supergraphic, Shanshui & Logo Math
+## 4. Supergraphic & Logo Math
 - **Motif**: ${spec.motif.nameEn}${spec.isOriental ? ` (Procedural Shanshui Seed: \`${spec.shanshuiSeed}\`)` : ''}
 - **Framing Laws**: Scale \`0.85–1.5x\` of short canvas edge · ${spec.motif.bleed} · Angle locked to ${spec.motif.angle} · Clearance \`>= 1 page margin\` from primary text · Max **1** motif group per viewport
 - **Small-Size Optical Compensation**: Avatars \`>= 64px\` render mark at \`50%\` width; icons \`< 48px\` (32px/16px Favicon) MUST expand single mark to \`75%\` width with reinforced stroke weight
@@ -737,14 +741,14 @@ export function buildFrozenBrandBookHtml(spec, tokensCss, designMd, dtcgJson) {
     .join('');
 
   const pptArchetypes = [
-    ['01 · Cover Manifesto', 'Dark or Xuan paper anchor, 1/4 short-edge logo corner, single bleeding supergraphic'],
+    ['01 · Cover Manifesto', spec.isOriental ? 'Dark or Xuan paper anchor, 1/4 short-edge logo corner, single Shanshui supergraphic' : 'Dark anchor or clean canvas, 1/4 short-edge logo corner, single bleeding supergraphic'],
     ['02 · Executive Thesis', 'Single 14-word headline + 3 tabular proof metrics'],
     ['03 · Problem vs Solution', '2-column contrast split with restrained 1px divider'],
     ['04 · Architecture / Process', '4-step numbered horizontal rail with zero box clutter'],
     ['05 · Data & Benchmark', 'Monochrome brand ramp charts, tabular-nums strictly enforced'],
     ['06 · Product / Case Visual', '60% photography bleed + 40% quiet specification column'],
     ['07 · Commercial Pricing', '3-tier transparent ledger with single highlighted recommended column'],
-    ['08 · Closing & Direct CTA', 'Refreshed brand lockup, vermilion seal accent, direct contact channel']
+    ['08 · Closing & Direct CTA', spec.isOriental ? 'Refreshed brand lockup, vermilion seal accent, direct contact channel' : 'Refreshed brand lockup, secondary focal accent, direct contact channel']
   ]
     .map(([t, d]) => `<div class="card" style="padding:14px;"><strong style="display:block;font-size:13px;margin-bottom:4px;">${escHtml(t)}</strong><span style="font-size:12px;color:var(--color-ink-muted);">${escHtml(d)}</span></div>`)
     .join('');
@@ -805,6 +809,13 @@ export function buildFrozenBrandBookHtml(spec, tokensCss, designMd, dtcgJson) {
       <p style="margin:0;max-width:62ch;opacity:0.86;">${escHtml(spec.palette.label)} · ${escHtml(spec.font.nameEn)} · ${escHtml(spec.geometry.nameEn)} · ${escHtml(spec.voice.nameEn)}</p>
     </section>`;
 
+  const paperControlHtml =
+    spec.isOriental || spec.paperTexture
+      ? `<div class="seg" role="group" aria-label="Paper Texture">
+        <button type="button" id="paperBtn" aria-pressed="${spec.paperTexture}">宣纸纹</button>
+      </div>`
+      : '';
+
   return `<!doctype html>
 <html lang="zh-CN" data-theme="${escHtml(spec.defaultTheme)}" data-paper="${spec.paperTexture ? 'on' : 'off'}">
 <head>
@@ -845,9 +856,7 @@ ${tokensCss}
       <span style="font-size:11.5px;color:var(--color-ink-muted);">FROZEN VI 2.0 (v8.0) · ${escHtml(spec.generatedAt.slice(0, 10))}</span>
     </div>
     <div style="display:flex;gap:8px;align-items:center;">
-      <div class="seg" role="group" aria-label="Paper Texture">
-        <button type="button" id="paperBtn" aria-pressed="${spec.paperTexture}">宣纸纹</button>
-      </div>
+      ${paperControlHtml}
       <div class="seg" role="group" aria-label="Theme">
         <button type="button" data-t="light" aria-pressed="${spec.defaultTheme === 'light'}">Light</button>
         <button type="button" data-t="dark" aria-pressed="${spec.defaultTheme === 'dark'}">Dark</button>

@@ -483,20 +483,40 @@ export function slugifyBrand(name) {
     .replace(/^-+|-+$/g, '');
   // ASCII-safe directory slug fallback if brand is pure CJK
   const ascii = clean.replace(/[^a-z0-9-]+/g, '').replace(/^-+|-+$/g, '');
-  return ascii || 'oriental-brand';
+  return ascii || 'brand-site';
 }
 
 /**
  * Resolves a raw handoff JSON payload into a complete, normalized DesignSpec
- * supporting v2 (v6.0), v3 (v7.0), and v4 (v8.0 OKLCH + Oriental Shanshui) schemas.
+ * supporting v2 (v6.0), v3 (v7.0), and v4 (v8.0 OKLCH + Opt-In Oriental Shanshui) schemas.
  */
 export function resolveDesignSpec(rawHandoff = {}) {
   const keys = rawHandoff.selectedKeys || {};
   const customBrandHex = normalizeHex(rawHandoff.customBrandHex || '');
   const oklchOpts = rawHandoff.oklchOptions || {};
   const customEyeHex = normalizeHex(rawHandoff.accentEyeHex || oklchOpts.eyeHex || '');
-  const paletteKey = keys.palette && PALETTES[keys.palette] ? keys.palette : 'p7';
+  const paletteKey = keys.palette && PALETTES[keys.palette] ? keys.palette : 'p1';
   const basePalette = PALETTES[paletteKey];
+
+  const font = FONTS[keys.font] || FONTS.f1;
+  const motif = MOTIFS[keys.motif] || MOTIFS.m1;
+  const geometry = GEOMETRY[keys.btn] || GEOMETRY.b1;
+  const voice = VOICES[keys.voice] || VOICES.v1;
+
+  const paperTexture =
+    typeof rawHandoff.paperTexture === 'boolean'
+      ? rawHandoff.paperTexture
+      : oklchOpts.surfaceTemp === 'xuan';
+
+  const isOriental =
+    basePalette.track === 'oriental' ||
+    motif.track === 'oriental' ||
+    geometry.track === 'oriental' ||
+    !!font.verticalColophon ||
+    keys.hero === 'hr7' ||
+    oklchOpts.harmony === 'shanshui' ||
+    oklchOpts.surfaceTemp === 'xuan' ||
+    paperTexture;
 
   let lightColors = { ...basePalette.light };
   let darkColors = { ...basePalette.dark };
@@ -518,41 +538,37 @@ export function resolveDesignSpec(rawHandoff = {}) {
     darkColors = derived.dark;
     semanticColors = derived.semantic;
     const nearest = findNearestTraditionalColor(lightColors.brand);
-    paletteLabel = `OKLCH Brand Ramp (${lightColors.brand} · 近「${nearest.nameZh}」)`;
+    paletteLabel = isOriental
+      ? `OKLCH Brand Ramp (${lightColors.brand} · 近「${nearest.nameZh}」)`
+      : `OKLCH Brand Ramp (${lightColors.brand})`;
     paletteKeyResolved = 'custom';
     paletteRatio = '80 / 15 / 5';
-    paletteMood = `Perceptually uniform OKLCH ramp anchored in ${lightColors.brand} (${formatOklch(lightColors.brand)}, nearest traditional pigment: ${nearest.nameZh} / ${nearest.nameEn}) with ${oklchOpts.harmony || 'restrained'} harmony and WCAG 2.2 + APCA verification.`;
-    swatches = [
-      { name: '场 · Canvas', role: 'Primary Background', hex: lightColors.bg },
-      { name: '面 · Surface', role: 'Secondary Surface', hex: lightColors.surface },
-      { name: `骨 · ${nearest.nameZh}`, role: 'OKLCH Brand Primary', hex: lightColors.brand },
-      { name: '眼 · Seal Accent', role: 'Focal Accent', hex: lightColors.eye }
-    ];
+    paletteMood = isOriental
+      ? `Perceptually uniform OKLCH ramp anchored in ${lightColors.brand} (${formatOklch(lightColors.brand)}, nearest traditional pigment: ${nearest.nameZh} / ${nearest.nameEn}) with ${oklchOpts.harmony || 'shanshui'} harmony and WCAG 2.2 + APCA verification.`
+      : `Perceptually uniform OKLCH ramp anchored in ${lightColors.brand} (${formatOklch(lightColors.brand)}) with ${oklchOpts.harmony || 'restrained'} harmony and WCAG 2.2 + APCA verification.`;
+    swatches = isOriental
+      ? [
+          { name: '场 · Canvas', role: 'Primary Background', hex: lightColors.bg },
+          { name: '面 · Surface', role: 'Secondary Surface', hex: lightColors.surface },
+          { name: `骨 · ${nearest.nameZh}`, role: 'OKLCH Brand Primary', hex: lightColors.brand },
+          { name: '眼 · Seal Accent', role: 'Focal Accent', hex: lightColors.eye }
+        ]
+      : [
+          { name: 'Canvas', role: 'Primary Background', hex: lightColors.bg },
+          { name: 'Surface', role: 'Secondary Surface', hex: lightColors.surface },
+          { name: 'Brand Primary', role: 'OKLCH Primary Accent', hex: lightColors.brand },
+          { name: 'Secondary Accent', role: 'Focal Accent', hex: lightColors.eye }
+        ];
   } else if (basePalette.track === 'oriental') {
     const bLch = hexToOklch(lightColors.brand);
     semanticColors = deriveHarmonizedSemantics(bLch ? bLch.h : 150, lightColors.bg, darkColors.bg);
   }
 
-  const font = FONTS[keys.font] || FONTS.f7;
-  const motif = MOTIFS[keys.motif] || MOTIFS.m6;
-  const geometry = GEOMETRY[keys.btn] || GEOMETRY.b6;
-  const voice = VOICES[keys.voice] || VOICES.v6;
-
   const brandName = (rawHandoff.brandName || '').trim() || 'YOUR BRAND';
   const brandSlug = slugifyBrand(brandName);
   const defaultTheme = rawHandoff.themeMode === 'dark' ? 'dark' : 'light';
   const supportsRtl = rawHandoff.decisions?.i18n?.value === 'rtl' || rawHandoff.dir === 'rtl';
-  const paperTexture =
-    typeof rawHandoff.paperTexture === 'boolean'
-      ? rawHandoff.paperTexture
-      : !!(basePalette.paperDefault || oklchOpts.surfaceTemp === 'xuan');
-  const shanshuiSeed = String(rawHandoff.shanshuiSeed || brandName || 'Shanshui-01');
-  const isOriental =
-    basePalette.track === 'oriental' ||
-    motif.track === 'oriental' ||
-    geometry.track === 'oriental' ||
-    !!font.verticalColophon ||
-    paperTexture;
+  const shanshuiSeed = String(rawHandoff.shanshuiSeed || brandName || 'Brand-01');
 
   // Compute live WCAG 2.2 + APCA contrast audit summary
   const wcagChecks = [
